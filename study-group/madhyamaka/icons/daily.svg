@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#2f5d62"/>
+  <rect x="86" y="86" width="340" height="340" rx="18" fill="none" stroke="#e8efe6" stroke-width="7"/>
+  <text x="256" y="296" text-anchor="middle" font-family="PingFang TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-weight="600" font-size="104" letter-spacing="2" fill="#f7faf5">入中論</text>
+  <text x="256" y="378" text-anchor="middle" font-family="PingFang TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-weight="500" font-size="40" letter-spacing="6" fill="#e8efe6">每日讀</text>
+</svg>

@@ -1,0 +1,28 @@
+{
+ "name": "《入中論善顯密意疏》每日閱讀",
+ "short_name": "入中論每日讀",
+ "lang": "zh-Hant",
+ "start_url": "/study-group/madhyamaka/daily/",
+ "scope": "/study-group/madhyamaka/daily/",
+ "display": "browser",
+ "background_color": "#fbf9f5",
+ "theme_color": "#2f5d62",
+ "icons": [
+  {
+   "src": "/study-group/madhyamaka/icons/daily-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/study-group/madhyamaka/icons/daily-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/study-group/madhyamaka/icons/daily-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
