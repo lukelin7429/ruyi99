@@ -1,0 +1,28 @@
+{
+ "name": "《釋量論略解》每日閱讀",
+ "short_name": "釋量論每日讀",
+ "lang": "zh-Hant",
+ "start_url": "/study-group/pramana/daily/",
+ "scope": "/study-group/pramana/daily/",
+ "display": "browser",
+ "background_color": "#fbf9f5",
+ "theme_color": "#34507a",
+ "icons": [
+  {
+   "src": "/study-group/pramana/icons/daily-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/study-group/pramana/icons/daily-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/study-group/pramana/icons/daily-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
