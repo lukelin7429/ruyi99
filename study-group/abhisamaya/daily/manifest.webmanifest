@@ -1,0 +1,28 @@
+{
+ "name": "《現觀莊嚴論略釋》每日閱讀",
+ "short_name": "現觀莊嚴論每日讀",
+ "lang": "zh-Hant",
+ "start_url": "/study-group/abhisamaya/daily/",
+ "scope": "/study-group/abhisamaya/daily/",
+ "display": "browser",
+ "background_color": "#fbf9f5",
+ "theme_color": "#5b4a7a",
+ "icons": [
+  {
+   "src": "/study-group/abhisamaya/icons/daily-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/study-group/abhisamaya/icons/daily-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/study-group/abhisamaya/icons/daily-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
