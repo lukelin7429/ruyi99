@@ -282,6 +282,7 @@ HANDMADE_PAGES=[
     "/column/Yi-cheng/six-animals/",
     "/column/Dom/",
     "/column/Dom/open-hands/",
+    "/column/Dom/stepping-off/",
     "/column/Cai-Ling/",
     "/column/Cai-Ling/notification/",
     "/column/Cai-Ling/neural-pathway/",
