@@ -1,0 +1,28 @@
+{
+ "name": "梵網經菩薩戒．每日一課",
+ "short_name": "梵網經菩薩戒",
+ "lang": "zh-Hant",
+ "start_url": "/study-group/precepts/lessons/",
+ "scope": "/study-group/precepts/lessons/",
+ "display": "browser",
+ "background_color": "#fbf9f5",
+ "theme_color": "#7a3b2e",
+ "icons": [
+  {
+   "src": "/study-group/precepts/lessons/icons/fanwang-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/study-group/precepts/lessons/icons/fanwang-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/study-group/precepts/lessons/icons/fanwang-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
