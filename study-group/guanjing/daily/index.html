@@ -111,7 +111,7 @@
     <p class="lr-kicker">淨土讀書會．公開閱讀版</p>
     <h1>觀無量壽佛經 每日閱讀</h1>
     <p class="lr-meta">劉宋畺良耶舍譯．二十八天讀完全經</p>
-    <p class="lr-lead">每天讀一小段：經文、白話，每段下面有助讀，引智者大師、善導大師、元照律師的古註。不用啟用碼，任何人都可以讀。</p>
+    <p class="lr-lead">每天讀一小段：經文、白話，每段下面有助讀，引智者大師、善導大師、元照律師的古註；讀完有五題小考，點選立刻看到對錯。不用啟用碼，任何人都可以讀，只是不記點數。</p>
     <a id="lrResume" class="lr-resume" href="#" hidden>接著讀　<b></b>　→</a>
   </div></section>
   <div class="lr-tools"><div class="lr-wrap"><span>共 28 天</span><div class="lr-fsbtns"><button type="button" id="fsDown" aria-label="字縮小">A－</button><button type="button" id="fsUp" aria-label="字放大">A＋</button></div></div></div>
@@ -179,7 +179,7 @@
       <li><a href="day27/"><span class="d">第 27 天</span><span class="t">韋提希得忍、經名流通、耆闍會</span><span class="r">§30–32．經文約 351 字</span></a></li>
       <li><a href="day28/"><span class="d">第 28 天</span><span class="t">全經回顧</span><span class="r">全經回顧</span></a></li>
     </ol>
-    <div class="gj-app"><b>讀書會成員：</b>每天的小考和點數在「觀無量壽佛經」點數 App（<a href="https://guanjing.ruyi99.org/" target="_blank" rel="noopener">guanjing.ruyi99.org</a>），需要每人一組的啟用碼，請向如意精舍索取。這個公開閱讀版不用啟用碼，任何人都可以讀，但不記點數、不放小考。</div>
+    <div class="gj-app"><b>讀書會成員：</b>每天的小考和點數在「觀無量壽佛經」點數 App（<a href="https://guanjing.ruyi99.org/" target="_blank" rel="noopener">guanjing.ruyi99.org</a>），需要每人一組的啟用碼，請向如意精舍索取。這個公開閱讀版不用啟用碼，任何人都可以讀、做小考，只是不記點數。</div>
     <p class="lr-license">經文：劉宋畺良耶舍譯《佛說觀無量壽佛經》（大正藏 T0365），依 CBETA 電子佛典一字不改；助讀所引智者大師《觀經疏》（T1750）、善導《觀經疏》（T1753）、元照《觀經義疏》（T1754）也都逐字出自 CBETA。CBETA 以 CC BY-NC-SA 4.0 授權非營利使用。白話與助讀是如意精舍淨土讀書會的研讀整理，一切以經文為準；本頁同樣以 CC BY-NC-SA 4.0 分享。</p>
   </div></main>
   <style>
@@ -190,6 +190,7 @@
   .lr-days .r{color:var(--lr-muted);font-size:.85em}
   .lr-resume{display:inline-flex;align-items:center;min-height:48px;margin-top:16px;padding:0 20px;border-radius:999px;background:var(--lr-leaf);color:#fff;text-decoration:none;font-weight:700}
   .lr-resume[hidden]{display:none}
+  .lr-days .qz-done{color:var(--lr-leaf);font-size:.85em;font-weight:700}
   .wl-install{margin:0 0 6px;background:var(--lr-card);border:1px solid var(--lr-line);border-radius:14px;box-shadow:0 4px 18px rgba(40,30,20,.05);scroll-margin-top:120px}
   .wl-install summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 16px;min-height:60px}
   .wl-install summary::-webkit-details-marker{display:none}
@@ -227,6 +228,19 @@
     var go=document.getElementById('lrResume');
     if(go&&last&&!m){var a=document.querySelector('a[href="day'+last+'/"]');
       if(a){go.href='day'+last+'/';go.querySelector('b').textContent='第 '+(+last)+' 天';go.hidden=false}}
+    document.querySelectorAll('.lr-days a').forEach(function(a){var k=a.getAttribute('href').replace(/\W/g,''),sc=null;
+      try{sc=localStorage.getItem(P+'-quiz-'+k)}catch(e){}
+      if(sc!==null){var t=document.createElement('span');t.className='qz-done';t.textContent='✓ 小考 '+sc;a.appendChild(t)}});
+    var qz=document.getElementById('lrQuiz');
+    if(qz){var qs=qz.querySelectorAll('.qz'),out=qz.querySelector('.qz-result'),K=P+'-quiz-'+qz.dataset.day,done=0,good=0;
+      qs.forEach(function(f){var ans=+f.dataset.ans,bs=f.querySelectorAll('button');
+        bs.forEach(function(b,i){b.onclick=function(){bs.forEach(function(x){x.disabled=true});
+          bs[ans].classList.add('ok');if(i!==ans)b.classList.add('ng');else good++;
+          f.querySelector('.qz-why').hidden=false;done++;
+          if(done===qs.length){out.hidden=false;out.querySelector('.qz-score').textContent='答對 '+good+'／'+qs.length;
+            try{localStorage.setItem(K,good+'／'+qs.length)}catch(e){}}}})});
+      qz.querySelector('.qz-reset').onclick=function(){qs.forEach(function(f){f.querySelectorAll('button').forEach(function(b){b.disabled=false;b.classList.remove('ok','ng')});
+        f.querySelector('.qz-why').hidden=true});done=0;good=0;out.hidden=true;qs[0].scrollIntoView({behavior:'smooth',block:'center'})}}
   })();
   </script>
   <script>window.RS_INDEX="/search.json"</script><script src="/assets/js/site.js"></script><script src="/assets/js/search.js"></script>
