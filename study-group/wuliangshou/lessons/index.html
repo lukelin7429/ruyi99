@@ -91,6 +91,11 @@
     .lr-notes{padding:4px 24px 16px}
     .lr-hero{padding:42px 0 30px}
   }
+  .lr-row,#lrQuiz{scroll-margin-top:130px}
+  .lr-pos-pill{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));width:max-content;text-align:center;transform:translateX(-50%);z-index:40;max-width:calc(100% - 32px);
+    min-height:48px;padding:10px 20px;border:0;border-radius:999px;background:var(--lr-leaf);color:#fff;font:inherit;font-weight:700;
+    font-size:1rem;line-height:1.4;box-shadow:0 6px 18px rgba(0,0,0,.22);cursor:pointer}
+  .lr-pos-pill small{display:block;font-weight:400;font-size:.82em;opacity:.9}
   @media(prefers-reduced-motion:reduce){.lr-row{animation:none}}
   .wl-sec{margin:26px 0 0}
   .wl-sec>h2{display:flex;align-items:baseline;gap:10px;margin:0 0 12px;font-size:1.3rem}
@@ -132,6 +137,40 @@
   </div></section>
   <div class="lr-tools"><div class="lr-wrap"><span>已完成 48／48 課</span><div class="lr-fsbtns"><button type="button" id="fsDown" aria-label="字縮小">A－</button><button type="button" id="fsUp" aria-label="字放大">A＋</button></div></div></div>
   <main class="lr-main"><div class="lr-wrap">
+    <details class="wl-install" id="install">
+      <summary><span class="ic" aria-hidden="true"><img src="icons/wuliangshou-180.png" alt="" width="40" height="40"></span><span><b>加到手機主畫面</b><small>放在桌面，以後點一下就能讀</small></span></summary>
+      <div class="wl-inbody">
+        <p class="wl-line" id="wlLine" hidden>你現在是在 LINE 裡面看這一頁，LINE 不能加到主畫面。請先點下面的按鈕，用手機的瀏覽器打開，再照步驟做。<a class="wl-btn" id="wlLineBtn" href="?openExternalBrowser=1">用瀏覽器打開這一頁</a></p>
+        <div class="wl-tabs" role="tablist"><button type="button" role="tab" data-os="ios" aria-selected="true">iPhone／iPad</button><button type="button" role="tab" data-os="android" aria-selected="false">Android 手機</button></div>
+        <ol class="wl-steps" data-os="ios">
+          <li>用 <b>Safari</b> 打開這一頁（就是你現在看的這頁）。</li>
+          <li>點畫面下方的 <b>分享</b> 按鈕：一個方框，上面有向上的箭頭。看不到的話，先點右下角的 <b>⋯</b>，再點 <b>分享</b>。</li>
+          <li>往下滑，點 <b>加入主畫面</b>。</li>
+          <li>右上角點 <b>加入</b>。桌面就會出現咖啡色的「壽」字圖示。</li>
+        </ol>
+        <ol class="wl-steps" data-os="android" hidden>
+          <li>用 <b>Chrome</b> 打開這一頁（就是你現在看的這頁）。</li>
+          <li>點右上角的 <b>⋮</b>（直的三個點）。</li>
+          <li>點 <b>加到主畫面</b>（有的手機寫「新增至主畫面」）。</li>
+          <li>再點 <b>新增</b>。如果問要「安裝」還是「建立捷徑」，選哪一個都可以。桌面就會出現咖啡色的「壽」字圖示。</li>
+          <li class="note">三星手機用內建的 <b>Samsung Internet</b>：點下方的 <b>≡</b> → <b>新增頁面至</b> → <b>主畫面</b>。</li>
+        </ol>
+        <p class="wl-tip">請在<b>這個目錄頁</b>加。以後點圖示會先打開目錄，按「接著讀」就回到上次讀到的那一課。小考成績只存在自己的手機上，換手機或清除瀏覽紀錄就會不見，重新作答就好。</p>
+      </div>
+    </details>
+    <script>
+    (function(){
+      var ua=navigator.userAgent,box=document.getElementById('install');
+      var isAndroid=/Android/i.test(ua),isLine=/\bLine\//i.test(ua);
+      var tabs=box.querySelectorAll('.wl-tabs button'),lists=box.querySelectorAll('.wl-steps');
+      function show(os){tabs.forEach(function(t){t.setAttribute('aria-selected',t.dataset.os===os)});
+        lists.forEach(function(l){l.hidden=l.dataset.os!==os})}
+      tabs.forEach(function(t){t.onclick=function(){show(t.dataset.os)}});
+      show(isAndroid?'android':'ios');
+      if(isLine){document.getElementById('wlLine').hidden=false;box.open=true}
+      if(location.hash==='#install')box.open=true;
+    })();
+    </script>
     <section class="wl-part"><h2>序分<small>第一～三品．法會緣起：與會聖眾、說經因緣</small></h2><ol class="lr-days">
       <li><a href="p01/"><span class="d">第 1 課</span><span class="t">法會聖眾第一</span><span class="r">序分．約 94 字．小考 5 題</span></a></li>
       <li><a href="p02/"><span class="d">第 2 課</span><span class="t">德遵普賢第二</span><span class="r">序分．約 580 字．小考 10 題</span></a></li>
@@ -213,6 +252,24 @@
   .lr-resume[hidden]{display:none}
   .lr-days .qz-done{color:var(--lr-leaf);font-size:.85em;font-weight:700}
   @media(min-width:900px){.lr-days{grid-template-columns:1fr 1fr}}
+  .wl-install{margin:0 0 6px;background:var(--lr-card);border:1px solid var(--lr-line);border-radius:14px;box-shadow:0 4px 18px rgba(40,30,20,.05);scroll-margin-top:120px}
+  .wl-install summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 16px;min-height:60px}
+  .wl-install summary::-webkit-details-marker{display:none}
+  .wl-install summary::after{content:"▸";margin-left:auto;color:var(--lr-saffron);transition:transform .2s}
+  .wl-install[open] summary::after{transform:rotate(90deg)}
+  .wl-install .ic img{display:block;border-radius:10px}
+  .wl-install summary b{display:block;font-size:1.08rem}
+  .wl-install summary small{display:block;color:var(--lr-muted);font-size:.88rem}
+  .wl-inbody{padding:0 16px 16px;font-size:calc(1.05rem*var(--lr-fs));line-height:1.8}
+  .wl-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:4px;border-radius:12px;background:var(--lr-wash);margin:4px 0 12px}
+  .wl-tabs button{min-height:44px;border:0;border-radius:9px;background:transparent;font:inherit;font-weight:700;color:var(--lr-muted);cursor:pointer}
+  .wl-tabs button[aria-selected=true]{background:#fff;color:var(--lr-ink);box-shadow:0 1px 4px rgba(0,0,0,.08)}
+  .wl-steps{margin:0;padding-left:1.4em;display:grid;gap:8px}
+  .wl-steps[hidden]{display:none}
+  .wl-steps .note{list-style:none;margin-left:-1.4em;color:var(--lr-muted);font-size:.92em}
+  .wl-tip{margin:14px 0 0;padding:10px 14px;border-radius:10px;background:var(--lr-wash);font-size:.92em;color:#4a4238}
+  .wl-line{margin:0 0 12px;padding:12px 14px;border-radius:10px;background:#fbefe0;border:1px solid #e8c89c}
+  .wl-btn{display:flex;justify-content:center;align-items:center;min-height:48px;margin-top:10px;border-radius:999px;background:var(--lr-leaf);color:#fff;text-decoration:none;font-weight:700}
   </style>
   <script>
   (function(){
