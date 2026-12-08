@@ -226,8 +226,64 @@ def group_of(d):
     n = d["no"]
     return "輕1" if n <= 10 else "輕2" if n <= 20 else "輕3" if n <= 30 else "輕4" if n <= 39 else "輕5"
 
+# 「加到手機主畫面」說明（與無量壽經四十八品、觀經每日閱讀同一套；2026-12-09）
+INSTALL = """    <details class="wl-install" id="install">
+      <summary><span class="ic" aria-hidden="true"><img src="icons/fanwang-180.png" alt="" width="40" height="40"></span><span><b>加到手機主畫面</b><small>放在桌面，以後點一下就能讀</small></span></summary>
+      <div class="wl-inbody">
+        <p class="wl-line" id="wlLine" hidden>您現在是在 LINE 裡面看這一頁，LINE 不能加到主畫面。請先點下面的按鈕，用手機的瀏覽器打開，再照步驟做。<a class="wl-btn" href="?openExternalBrowser=1">用瀏覽器打開這一頁</a></p>
+        <div class="wl-tabs" role="tablist"><button type="button" role="tab" data-os="ios" aria-selected="true">iPhone／iPad</button><button type="button" role="tab" data-os="android" aria-selected="false">Android 手機</button></div>
+        <ol class="wl-steps" data-os="ios">
+          <li>用 <b>Safari</b> 打開這一頁（就是您現在看的這頁）。</li>
+          <li>點畫面下方的 <b>分享</b> 按鈕：一個方框，上面有向上的箭頭。看不到的話，先點右下角的 <b>⋯</b>，再點 <b>分享</b>。</li>
+          <li>往下滑，點 <b>加入主畫面</b>。</li>
+          <li>右上角點 <b>加入</b>。桌面就會出現深紅色的「戒」字圖示。</li>
+        </ol>
+        <ol class="wl-steps" data-os="android" hidden>
+          <li>用 <b>Chrome</b> 打開這一頁（就是您現在看的這頁）。</li>
+          <li>點右上角的 <b>⋮</b>（直的三個點）。</li>
+          <li>點 <b>加到主畫面</b>（有的手機寫「新增至主畫面」）。</li>
+          <li>再點 <b>新增</b>。如果問要「安裝」還是「建立捷徑」，選哪一個都可以。桌面就會出現深紅色的「戒」字圖示。</li>
+          <li class="note">三星手機用內建的 <b>Samsung Internet</b>：點下方的 <b>≡</b> → <b>新增頁面至</b> → <b>主畫面</b>。</li>
+        </ol>
+        <p class="wl-tip">請在<b>這個目錄頁</b>加。以後點圖示會先打開目錄，按「接著讀」就回到上次讀到的那一課。讀書紀錄只存在自己的手機上，換手機或清除瀏覽資料會重新開始。</p>
+      </div>
+    </details>
+    <script>
+    (function(){
+      var ua=navigator.userAgent,box=document.getElementById('install');
+      var tabs=box.querySelectorAll('.wl-tabs button'),lists=box.querySelectorAll('.wl-steps');
+      function show(os){tabs.forEach(function(t){t.setAttribute('aria-selected',t.dataset.os===os)});
+        lists.forEach(function(l){l.hidden=l.dataset.os!==os})}
+      tabs.forEach(function(t){t.onclick=function(){show(t.dataset.os)}});
+      show(/Android/i.test(ua)?'android':'ios');
+      if(/\\bLine\\//i.test(ua)){document.getElementById('wlLine').hidden=false;box.open=true}
+      if(location.hash==='#install')box.open=true;
+    })();
+    </script>
+"""
+
+INSTALL_CSS = """  .wl-install{margin:0 0 6px;background:var(--lr-card);border:1px solid var(--lr-line);border-radius:14px;box-shadow:0 4px 18px rgba(40,30,20,.05);scroll-margin-top:120px}
+  .wl-install summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 16px;min-height:60px}
+  .wl-install summary::-webkit-details-marker{display:none}
+  .wl-install summary::after{content:"▸";margin-left:auto;color:var(--lr-saffron);transition:transform .2s}
+  .wl-install[open] summary::after{transform:rotate(90deg)}
+  .wl-install .ic img{display:block;border-radius:10px}
+  .wl-install summary b{display:block;font-size:1.08rem}
+  .wl-install summary small{display:block;color:var(--lr-muted);font-size:.88rem}
+  .wl-inbody{padding:0 16px 16px;font-size:calc(1.05rem*var(--lr-fs));line-height:1.8}
+  .wl-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:4px;border-radius:12px;background:var(--lr-wash);margin:4px 0 12px}
+  .wl-tabs button{min-height:44px;border:0;border-radius:9px;background:transparent;font:inherit;font-weight:700;color:var(--lr-muted);cursor:pointer}
+  .wl-tabs button[aria-selected=true]{background:#fff;color:var(--lr-ink);box-shadow:0 1px 4px rgba(0,0,0,.08)}
+  .wl-steps{margin:0;padding-left:1.4em;display:grid;gap:8px}
+  .wl-steps[hidden]{display:none}
+  .wl-steps .note{list-style:none;margin-left:-1.4em;color:var(--lr-muted);font-size:.92em}
+  .wl-tip{margin:14px 0 0;padding:10px 14px;border-radius:10px;background:var(--lr-wash);font-size:.92em;color:#4a4238}
+  .wl-line{margin:0 0 12px;padding:12px 14px;border-radius:10px;background:#fbefe0;border:1px solid #e8c89c}
+  .wl-btn{display:flex;justify-content:center;align-items:center;min-height:48px;margin-top:10px;border-radius:999px;background:var(--lr-leaf);color:#fff;text-decoration:none;font-weight:700}
+"""
+
 def index_page(L, ready):
-    css = (TPL / "index.css").read_text(encoding="utf-8")
+    css = (TPL / "index.css").read_text(encoding="utf-8") + INSTALL_CSS
     out = [head("《梵網經菩薩戒》每日一課", "梵網經菩薩戒十重四十八輕，每天一課十幾分鐘：原文、白話、古德講解、名相，最後五題小考。會記得讀到哪裡、答對幾題。", BASE)]
     out.append("  <style>\n" + css + "  </style>\n</head>\n<body>\n" + TOPBAR)
     out.append(f'''  <section class="lr-hero"><div class="lr-wrap">
@@ -242,6 +298,7 @@ def index_page(L, ready):
   <div class="lr-tools"><div class="lr-wrap"><span>已上線 {len(ready)}／62 課</span><div class="lr-fsbtns"><button type="button" id="fsDown" aria-label="字縮小">A－</button><button type="button" id="fsUp" aria-label="字放大">A＋</button></div></div></div>
   <main class="lr-main"><div class="lr-wrap">
 ''')
+    out.append(INSTALL)
     for key, name, sub in GROUPS:
         items = [(i, d) for i, d in enumerate(L, 1) if group_of(d) == key]
         out.append(f'    <section class="wl-part"><h2>{e(name)}<small>{e(sub)}</small></h2><ol class="lr-days">\n')
@@ -252,7 +309,7 @@ def index_page(L, ready):
             else:
                 out.append(f'      <li><span class="off"><span class="d">第 {i} 課．{e(label)}</span><span class="t">{e(d["short"])}</span><span class="r">準備中</span></span></li>\n')
         out.append("    </ol></section>\n")
-    out.append('''    <p class="lr-license">讀書紀錄（讀到哪一課、小考答對幾題）只存在這支手機的瀏覽器裡，不會上傳，也不必登入；換手機或清除瀏覽資料會重新開始。想加到手機桌面：iPhone 用 Safari 開本頁，按「分享」→「加入主畫面」；Android 用 Chrome 開本頁，按右上角「⋮」→「加到主畫面」。</p>
+    out.append('''    <p class="lr-license">讀書紀錄（讀到哪一課、小考答對幾題）只存在這支手機的瀏覽器裡，不會上傳，也不必登入；換手機或清除瀏覽資料會重新開始。想加到手機桌面，請看本頁上方「加到手機主畫面」的說明。</p>
   </div></main>
 ''')
     out.append(INDEX_JS + TAIL)
