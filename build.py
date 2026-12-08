@@ -1622,6 +1622,9 @@ def render_intro(o):
         parts.append('<h2 class="intro-h">%s</h2>'%esc(sec["h"]))
         for p in sec.get("p",[]):
             parts.append('<p>%s</p>'%esc(p))
+    if it.get("daily"):
+        parts.append('<a class="intro-cta" href="%s">%s <span class="arw">→</span></a> '
+                     %(esc(it["daily"]["url"]),esc(it["daily"]["text"])))
     if it.get("link"):
         parts.append('<a class="intro-cta" href="%s" target="_blank" rel="noopener">'
                      '%s <span class="arw">→</span></a>'%(esc(it["link"]["url"]),esc(it["link"]["text"])))
