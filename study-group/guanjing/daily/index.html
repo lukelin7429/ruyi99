@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" sizes="32x32" href="/study-group/guanjing/daily/icons/guanjing-read-32.png">
+  <link rel="icon" type="image/svg+xml" href="/study-group/guanjing/daily/icons/guanjing-read.svg">
+  <link rel="apple-touch-icon" href="/study-group/guanjing/daily/icons/guanjing-read-180.png">
+  <link rel="manifest" href="/study-group/guanjing/daily/manifest.webmanifest">
+  <meta name="apple-mobile-web-app-title" content="觀經閱讀">
+  <meta name="theme-color" content="#2b5a6b">
+  <link rel="canonical" href="https://ruyi99.org/study-group/guanjing/daily/">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/search.css">
+  <title>《觀經》每日閱讀．公開閱讀版 · 如意精舍</title>
+  <meta name="description" content="劉宋畺良耶舍譯《佛說觀無量壽佛經》二十八天每日閱讀：經文、白話、助讀，不需啟用碼。">
+  <style>
+  :root{--lr-ink:#24211d;--lr-muted:#6c6256;--lr-line:#e4dccf;--lr-paper:#fbf9f5;--lr-card:#fff;--lr-wash:#f4efe6;
+    --lr-saffron:#a8611f;--lr-leaf:#4f7460;--lr-src:'Songti TC','STSong','PMingLiU','Noto Serif TC',serif;--lr-fs:1}
+  body{background:var(--lr-paper);color:var(--lr-ink)}
+  .lr-hero{padding:28px 18px 22px;border-bottom:1px solid var(--lr-line);
+    background:radial-gradient(circle at 10% 0%,rgba(168,97,31,.12),transparent 40%),linear-gradient(160deg,rgba(79,116,96,.08),transparent 60%)}
+  .lr-wrap{width:min(1120px,100%);margin:0 auto;padding:0 16px}
+  .lr-crumb{font-size:.9rem;color:var(--lr-muted);display:flex;flex-wrap:wrap;gap:6px}
+  .lr-crumb a{color:var(--lr-muted)}
+  .lr-kicker{margin:14px 0 6px;color:var(--lr-leaf);font-weight:700;letter-spacing:.04em;font-size:1rem}
+  .lr-hero h1{margin:0;font-size:clamp(1.75rem,6vw,2.8rem);line-height:1.3;font-weight:800}
+  .lr-meta{margin:10px 0 0;color:var(--lr-muted);font-size:1rem}
+  .lr-lead{margin:14px 0 0;font-size:calc(1.12rem*var(--lr-fs));line-height:1.85;max-width:820px}
+  .lr-focus{margin:18px 0 0;padding:16px 18px;border-left:4px solid var(--lr-saffron);background:var(--lr-card);border-radius:10px;max-width:820px}
+  .lr-focus b{display:block;margin-bottom:6px;color:var(--lr-saffron)}
+  .lr-focus ol{margin:0;padding-left:1.3em;font-size:calc(1.06rem*var(--lr-fs));line-height:1.8}
+  .lr-tools{position:sticky;top:0;z-index:20;background:rgba(251,249,245,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--lr-line)}
+  .lr-tools .lr-wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:8px;padding-bottom:8px}
+  .lr-tools span{color:var(--lr-muted);font-size:.95rem}
+  .lr-fsbtns{display:flex;gap:8px}
+  .lr-fsbtns button,.lr-toggle{font:inherit;font-size:1rem;min-width:48px;min-height:44px;border:1px solid var(--lr-line);border-radius:10px;background:#fff;color:var(--lr-ink);cursor:pointer}
+  .lr-fsbtns button:active{transform:scale(.96)}
+  main.lr-main{padding:18px 0 60px}
+  .lr-row{margin:0 0 22px;background:var(--lr-card);border:1px solid var(--lr-line);border-radius:14px;overflow:hidden;
+    box-shadow:0 4px 18px rgba(40,30,20,.05);animation:lrUp .6s ease both}
+  .lr-row:nth-child(2){animation-delay:.08s} .lr-row:nth-child(3){animation-delay:.16s}
+  @keyframes lrUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  .lr-pair{display:grid;grid-template-columns:1fr}
+  .lr-src,.lr-plain{padding:18px 18px 16px}
+  .lr-src{background:var(--lr-wash)}
+  .lr-label{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px;font-size:.9rem;color:var(--lr-muted);font-weight:600;letter-spacing:.03em}
+  .lr-label .ln{font-variant-numeric:tabular-nums}
+  .lr-src p{margin:0;font-family:var(--lr-src);font-size:calc(1.3rem*var(--lr-fs));line-height:1.95;letter-spacing:.02em}
+  .lr-plain p{margin:0;font-size:calc(1.18rem*var(--lr-fs));line-height:1.9}
+  .lr-notes{border-top:1px dashed var(--lr-line);padding:4px 18px 14px}
+  .lr-notes summary{list-style:none;cursor:pointer;padding:12px 0;color:var(--lr-saffron);font-weight:700;font-size:1.02rem;display:flex;align-items:center;gap:8px;min-height:44px}
+  .lr-notes summary::-webkit-details-marker{display:none}
+  .lr-notes summary::before{content:"▸";transition:transform .2s}
+  .lr-notes[open] summary::before{transform:rotate(90deg)}
+  .lr-note{margin:4px 0 14px}
+  .lr-note h3{margin:0 0 6px;font-size:calc(1.08rem*var(--lr-fs));color:var(--lr-ink)}
+  .lr-note p{margin:0 0 8px;font-size:calc(1.06rem*var(--lr-fs));line-height:1.85;color:#38322b}
+  .tag{display:inline-block;font-size:.8em;padding:1px 7px;border-radius:999px;margin-right:4px;vertical-align:1px}
+  .tag-lun{background:#f3e3d2;color:#7c4512} .tag-zhu{background:#e3ece6;color:#355443}
+  .lr-end{margin:28px 0 0;padding:20px;border-radius:14px;background:var(--lr-card);border:1px solid var(--lr-line);font-size:calc(1.05rem*var(--lr-fs));line-height:1.85}
+  .lr-end h2{margin:0 0 8px;font-size:1.2rem}
+  .lr-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+  .lr-btns a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--lr-line);background:#fff;color:var(--lr-ink);text-decoration:none;font-weight:600}
+  .lr-btns a.primary{background:var(--lr-leaf);border-color:var(--lr-leaf);color:#fff}
+  .lr-tools a{color:var(--lr-leaf);font-weight:700;text-decoration:none;font-size:.95rem;display:inline-flex;align-items:center;min-height:44px}
+  .lr-daynav{display:flex;justify-content:space-between;gap:10px;margin-top:18px}
+  .lr-daynav a{flex:1;min-height:52px;display:flex;flex-direction:column;justify-content:center;padding:8px 14px;border-radius:12px;border:1px solid var(--lr-line);background:#fff;color:var(--lr-ink);text-decoration:none;line-height:1.4}
+  .lr-daynav a small{color:var(--lr-muted)}
+  .lr-daynav a.nx{text-align:right}
+  .lr-quiz{margin:28px 0 0;padding:20px;border-radius:14px;background:var(--lr-card);border:1px solid var(--lr-line);font-size:calc(1.05rem*var(--lr-fs));line-height:1.75}
+  .lr-quiz h2{margin:0 0 4px;font-size:1.2rem}
+  .lr-quiz .qz-sub{margin:0 0 14px;color:var(--lr-muted);font-size:.9em}
+  .qz{border:0;margin:0 0 22px;padding:0}
+  .qz legend{font-weight:700;margin-bottom:8px;padding:0}
+  .qz-opts{display:grid;gap:8px}
+  .qz-opts button{display:block;width:100%;text-align:left;min-height:48px;padding:10px 14px;border-radius:10px;border:1px solid var(--lr-line);background:#fff;color:var(--lr-ink);font:inherit;line-height:1.6;cursor:pointer}
+  .qz-opts button[disabled]{cursor:default}
+  .qz-opts button.ok{border-color:var(--lr-leaf);background:#e9f2ec}
+  .qz-opts button.ng{border-color:#b5523b;background:#f8e9e5}
+  .qz-opts button.ok::before{content:'✓ ';color:var(--lr-leaf);font-weight:700}
+  .qz-opts button.ng::before{content:'✗ ';color:#b5523b;font-weight:700}
+  .qz-why{margin:10px 0 0;padding:10px 14px;border-radius:10px;background:var(--lr-wash);font-size:.95em}
+  .qz-score{font-weight:700;color:var(--lr-leaf)}
+  .qz-reset{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--lr-line);background:#fff;font:inherit;cursor:pointer}
+  .lr-license{margin-top:22px;font-size:.9rem;color:var(--lr-muted);line-height:1.7}
+  @media(min-width:900px){
+    .lr-pair{grid-template-columns:1fr 1fr}
+    .lr-src{border-right:1px solid var(--lr-line)}
+    .lr-src,.lr-plain{padding:22px 24px}
+    .lr-notes{padding:4px 24px 16px}
+    .lr-hero{padding:42px 0 30px}
+  }
+  .lr-row,#lrQuiz{scroll-margin-top:130px}
+  .lr-pos-pill{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));width:max-content;text-align:center;transform:translateX(-50%);z-index:40;max-width:calc(100% - 32px);
+    min-height:48px;padding:10px 20px;border:0;border-radius:999px;background:var(--lr-leaf);color:#fff;font:inherit;font-weight:700;
+    font-size:1rem;line-height:1.4;box-shadow:0 6px 18px rgba(0,0,0,.22);cursor:pointer}
+  .lr-pos-pill small{display:block;font-weight:400;font-size:.82em;opacity:.9}
+  @media(prefers-reduced-motion:reduce){.lr-row{animation:none}}
+  .gj-cite{display:block;margin-top:4px;color:var(--lr-muted);font-size:.86em}
+  .gj-review .lr-src{display:none}
+  .gj-app{margin:22px 0 0;padding:16px 18px;border-radius:14px;background:#eef3f5;border:1px solid #cfdde2;font-size:calc(1rem*var(--lr-fs));line-height:1.8}
+  .gj-app b{color:#2b5a6b}
+  .gj-app a{color:#2b5a6b;font-weight:700}
+  </style>
+</head>
+<body>
+  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><img class="brand-logo" src="/assets/img/ruyi-logo.png" alt="如意精舍" width="42" height="42"><span>如意精舍<small>RU-YI MEDITATION</small></span></a><nav class="nav"><a href="/">首頁</a><a href="/bhikkhuni/">法師簡介</a><a href="/study-group/" class="active">讀書會</a><a href="/news/">法會資訊</a><a href="/videos/">影音</a><a href="/column/">專欄</a><a href="/learn/">學習園地</a></nav><div class="topbar-actions"><button type="button" class="nav-search-btn" id="siteSearchBtn" aria-label="搜尋本站" title="搜尋（按 /）">搜尋</button></div></div></header>
+  <section class="lr-hero"><div class="lr-wrap">
+    <div class="lr-crumb"><a href="/">首頁</a><span>›</span><a href="/study-group/">讀書會</a><span>›</span><a href="/study-group/guanjing/">觀無量壽佛經</a><span>›</span><span>每日閱讀</span></div>
+    <p class="lr-kicker">淨土讀書會．公開閱讀版</p>
+    <h1>觀無量壽佛經 每日閱讀</h1>
+    <p class="lr-meta">劉宋畺良耶舍譯．二十八天讀完全經</p>
+    <p class="lr-lead">每天讀一小段：經文、白話，每段下面有助讀，引智者大師、善導大師、元照律師的古註。不用啟用碼，任何人都可以讀。</p>
+    <a id="lrResume" class="lr-resume" href="#" hidden>接著讀　<b></b>　→</a>
+  </div></section>
+  <div class="lr-tools"><div class="lr-wrap"><span>共 28 天</span><div class="lr-fsbtns"><button type="button" id="fsDown" aria-label="字縮小">A－</button><button type="button" id="fsUp" aria-label="字放大">A＋</button></div></div></div>
+  <main class="lr-main"><div class="lr-wrap">
+    <details class="wl-install" id="install">
+      <summary><span class="ic" aria-hidden="true"><img src="icons/guanjing-read-180.png" alt="" width="40" height="40"></span><span><b>加到手機主畫面</b><small>放在桌面，以後點一下就能讀</small></span></summary>
+      <div class="wl-inbody">
+        <p class="wl-line" id="wlLine" hidden>你現在是在 LINE 裡面看這一頁，LINE 不能加到主畫面。請先點下面的按鈕，用手機的瀏覽器打開，再照步驟做。<a class="wl-btn" href="?openExternalBrowser=1">用瀏覽器打開這一頁</a></p>
+        <div class="wl-tabs" role="tablist"><button type="button" role="tab" data-os="ios" aria-selected="true">iPhone／iPad</button><button type="button" role="tab" data-os="android" aria-selected="false">Android 手機</button></div>
+        <ol class="wl-steps" data-os="ios">
+          <li>用 <b>Safari</b> 打開這一頁（就是你現在看的這頁）。</li>
+          <li>點畫面下方的 <b>分享</b> 按鈕：一個方框，上面有向上的箭頭。看不到的話，先點右下角的 <b>⋯</b>，再點 <b>分享</b>。</li>
+          <li>往下滑，點 <b>加入主畫面</b>。</li>
+          <li>右上角點 <b>加入</b>。桌面就會出現藍綠色的「觀」字圖示，名稱是「觀經閱讀」。</li>
+        </ol>
+        <ol class="wl-steps" data-os="android" hidden>
+          <li>用 <b>Chrome</b> 打開這一頁（就是你現在看的這頁）。</li>
+          <li>點右上角的 <b>⋮</b>（直的三個點）。</li>
+          <li>點 <b>加到主畫面</b>（有的手機寫「新增至主畫面」）。</li>
+          <li>再點 <b>新增</b>。如果問要「安裝」還是「建立捷徑」，選哪一個都可以。桌面就會出現藍綠色的「觀」字圖示。</li>
+          <li class="note">三星手機用內建的 <b>Samsung Internet</b>：點下方的 <b>≡</b> → <b>新增頁面至</b> → <b>主畫面</b>。</li>
+        </ol>
+        <p class="wl-tip">請在<b>這個目錄頁</b>加。以後點圖示會先打開目錄，按「接著讀」就回到上次讀到的那一天。</p>
+      </div>
+    </details>
+    <script>
+    (function(){
+      var ua=navigator.userAgent,box=document.getElementById('install');
+      var tabs=box.querySelectorAll('.wl-tabs button'),lists=box.querySelectorAll('.wl-steps');
+      function show(os){tabs.forEach(function(t){t.setAttribute('aria-selected',t.dataset.os===os)});
+        lists.forEach(function(l){l.hidden=l.dataset.os!==os})}
+      tabs.forEach(function(t){t.onclick=function(){show(t.dataset.os)}});
+      show(/Android/i.test(ua)?'android':'ios');
+      if(/\bLine\//i.test(ua)){document.getElementById('wlLine').hidden=false;box.open=true}
+      if(location.hash==='#install')box.open=true;
+    })();
+    </script>
+    <ol class="lr-days">
+      <li><a href="day01/"><span class="d">第 1 天</span><span class="t">王舍城的悲劇：阿闍世幽禁父王</span><span class="r">§1．經文約 230 字</span></a></li>
+      <li><a href="day02/"><span class="d">第 2 天</span><span class="t">阿闍世拔劍欲害母</span><span class="r">§2．經文約 262 字</span></a></li>
+      <li><a href="day03/"><span class="d">第 3 天</span><span class="t">韋提希禮佛悲泣：願不聞惡聲</span><span class="r">§3．經文約 301 字</span></a></li>
+      <li><a href="day04/"><span class="d">第 4 天</span><span class="t">光臺現國：韋提希選擇極樂</span><span class="r">§4．經文約 204 字</span></a></li>
+      <li><a href="day05/"><span class="d">第 5 天</span><span class="t">淨業三福</span><span class="r">§5．經文約 158 字</span></a></li>
+      <li><a href="day06/"><span class="d">第 6 天</span><span class="t">佛許說觀：汝是凡夫，心想羸劣</span><span class="r">§6．經文約 209 字</span></a></li>
+      <li><a href="day07/"><span class="d">第 7 天</span><span class="t">第一觀　日想觀</span><span class="r">§7．經文約 109 字</span></a></li>
+      <li><a href="day08/"><span class="d">第 8 天</span><span class="t">第二觀水想、第三觀地想</span><span class="r">§8–9．經文約 379 字</span></a></li>
+      <li><a href="day09/"><span class="d">第 9 天</span><span class="t">第四觀　寶樹觀</span><span class="r">§10．經文約 354 字</span></a></li>
+      <li><a href="day10/"><span class="d">第 10 天</span><span class="t">第五觀寶池、第六觀寶樓（總觀）</span><span class="r">§11–12．經文約 324 字</span></a></li>
+      <li><a href="day11/"><span class="d">第 11 天</span><span class="t">無量壽佛住立空中</span><span class="r">§13．經文約 136 字</span></a></li>
+      <li><a href="day12/"><span class="d">第 12 天</span><span class="t">第七觀　華座觀</span><span class="r">§14．經文約 387 字</span></a></li>
+      <li><a href="day13/"><span class="d">第 13 天</span><span class="t">第八觀　像觀：是心作佛，是心是佛</span><span class="r">§15．經文約 411 字</span></a></li>
+      <li><a href="day14/"><span class="d">第 14 天</span><span class="t">第九觀　真身觀：念佛眾生攝取不捨</span><span class="r">§16．經文約 398 字</span></a></li>
+      <li><a href="day15/"><span class="d">第 15 天</span><span class="t">第十觀　觀世音菩薩（上）：身相、天冠、毫光</span><span class="r">§17 前半．經文約 199 字</span></a></li>
+      <li><a href="day16/"><span class="d">第 16 天</span><span class="t">第十觀　觀世音菩薩（下）：寶手接引眾生</span><span class="r">§17 後半．經文約 278 字</span></a></li>
+      <li><a href="day17/"><span class="d">第 17 天</span><span class="t">第十一觀　大勢至菩薩</span><span class="r">§18．經文約 402 字</span></a></li>
+      <li><a href="day18/"><span class="d">第 18 天</span><span class="t">第十二觀普觀、第十三觀雜想觀</span><span class="r">§19–20．經文約 366 字</span></a></li>
+      <li><a href="day19/"><span class="d">第 19 天</span><span class="t">上品上生：發三種心，即便往生</span><span class="r">§21．經文約 334 字</span></a></li>
+      <li><a href="day20/"><span class="d">第 20 天</span><span class="t">上品中生：於第一義心不驚動</span><span class="r">§22．經文約 272 字</span></a></li>
+      <li><a href="day21/"><span class="d">第 21 天</span><span class="t">上品下生：但發無上道心</span><span class="r">§23．經文約 229 字</span></a></li>
+      <li><a href="day22/"><span class="d">第 22 天</span><span class="t">中品上生、中品中生：持戒往生</span><span class="r">§24–25．經文約 352 字</span></a></li>
+      <li><a href="day23/"><span class="d">第 23 天</span><span class="t">中品下生：孝養父母，行世仁義</span><span class="r">§26．經文約 140 字</span></a></li>
+      <li><a href="day24/"><span class="d">第 24 天</span><span class="t">下品上生：稱佛名故，除五十億劫生死之罪</span><span class="r">§27．經文約 269 字</span></a></li>
+      <li><a href="day25/"><span class="d">第 25 天</span><span class="t">下品中生：地獄猛火化為涼風</span><span class="r">§28．經文約 225 字</span></a></li>
+      <li><a href="day26/"><span class="d">第 26 天</span><span class="t">下品下生：具足十念，稱南無阿彌陀佛</span><span class="r">§29．經文約 235 字</span></a></li>
+      <li><a href="day27/"><span class="d">第 27 天</span><span class="t">韋提希得忍、經名流通、耆闍會</span><span class="r">§30–32．經文約 351 字</span></a></li>
+      <li><a href="day28/"><span class="d">第 28 天</span><span class="t">全經回顧</span><span class="r">全經回顧</span></a></li>
+    </ol>
+    <div class="gj-app"><b>讀書會成員：</b>每天的小考和點數在「觀無量壽佛經」點數 App（<a href="https://guanjing.ruyi99.org/" target="_blank" rel="noopener">guanjing.ruyi99.org</a>），需要每人一組的啟用碼，請向如意精舍索取。這個公開閱讀版不用啟用碼，任何人都可以讀，但不記點數、不放小考。</div>
+    <p class="lr-license">經文：劉宋畺良耶舍譯《佛說觀無量壽佛經》（大正藏 T0365），依 CBETA 電子佛典一字不改；助讀所引智者大師《觀經疏》（T1750）、善導《觀經疏》（T1753）、元照《觀經義疏》（T1754）也都逐字出自 CBETA。CBETA 以 CC BY-NC-SA 4.0 授權非營利使用。白話與助讀是如意精舍淨土讀書會的研讀整理，一切以經文為準；本頁同樣以 CC BY-NC-SA 4.0 分享。</p>
+  </div></main>
+  <style>
+  .lr-days{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+  .lr-days a{display:grid;gap:3px;padding:14px 18px;border-radius:14px;background:var(--lr-card);border:1px solid var(--lr-line);color:var(--lr-ink);text-decoration:none;font-size:calc(1.05rem*var(--lr-fs))}
+  .lr-days .d{color:var(--lr-saffron);font-weight:700;font-size:.88em}
+  .lr-days .t{font-weight:700;font-size:1.12em;line-height:1.45}
+  .lr-days .r{color:var(--lr-muted);font-size:.85em}
+  .lr-resume{display:inline-flex;align-items:center;min-height:48px;margin-top:16px;padding:0 20px;border-radius:999px;background:var(--lr-leaf);color:#fff;text-decoration:none;font-weight:700}
+  .lr-resume[hidden]{display:none}
+  .wl-install{margin:0 0 6px;background:var(--lr-card);border:1px solid var(--lr-line);border-radius:14px;box-shadow:0 4px 18px rgba(40,30,20,.05);scroll-margin-top:120px}
+  .wl-install summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 16px;min-height:60px}
+  .wl-install summary::-webkit-details-marker{display:none}
+  .wl-install summary::after{content:"▸";margin-left:auto;color:var(--lr-saffron);transition:transform .2s}
+  .wl-install[open] summary::after{transform:rotate(90deg)}
+  .wl-install .ic img{display:block;border-radius:10px}
+  .wl-install summary b{display:block;font-size:1.08rem}
+  .wl-install summary small{display:block;color:var(--lr-muted);font-size:.88rem}
+  .wl-inbody{padding:0 16px 16px;font-size:calc(1.05rem*var(--lr-fs));line-height:1.8}
+  .wl-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:4px;border-radius:12px;background:var(--lr-wash);margin:4px 0 12px}
+  .wl-tabs button{min-height:44px;border:0;border-radius:9px;background:transparent;font:inherit;font-weight:700;color:var(--lr-muted);cursor:pointer}
+  .wl-tabs button[aria-selected=true]{background:#fff;color:var(--lr-ink);box-shadow:0 1px 4px rgba(0,0,0,.08)}
+  .wl-steps{margin:0;padding-left:1.4em;display:grid;gap:8px}
+  .wl-steps[hidden]{display:none}
+  .wl-steps .note{list-style:none;margin-left:-1.4em;color:var(--lr-muted);font-size:.92em}
+  .wl-tip{margin:14px 0 0;padding:10px 14px;border-radius:10px;background:var(--lr-wash);font-size:.92em;color:#4a4238}
+  .wl-line{margin:0 0 12px;padding:12px 14px;border-radius:10px;background:#fbefe0;border:1px solid #e8c89c}
+  .wl-btn{display:flex;justify-content:center;align-items:center;min-height:48px;margin-top:10px;border-radius:999px;background:var(--lr-leaf);color:#fff;text-decoration:none;font-weight:700}
+  @media(min-width:900px){.lr-days{grid-template-columns:1fr 1fr}}
+  </style>
+  <script>
+  (function(){
+    var root=document.documentElement,KEY='lr-fs',v=1,P='gjp';
+    try{v=parseFloat(localStorage.getItem(KEY))||1}catch(e){}
+    function set(x){v=Math.min(1.5,Math.max(.85,Math.round(x*100)/100));root.style.setProperty('--lr-fs',v);
+      try{localStorage.setItem(KEY,v)}catch(e){}}
+    set(v);
+    var tb=document.querySelector('.topbar'),tl=document.querySelector('.lr-tools');
+    function pin(){if(tb&&tl&&getComputedStyle(tb).position!=='static')tl.style.top=tb.getBoundingClientRect().height+'px'}
+    pin();window.addEventListener('resize',pin);
+    document.getElementById('fsDown').onclick=function(){set(v-.1)};
+    document.getElementById('fsUp').onclick=function(){set(v+.1)};
+    var m=location.pathname.match(/day(\d+)\/?$/),last=null;
+    try{if(m)localStorage.setItem(P+'-last',m[1]);last=localStorage.getItem(P+'-last')}catch(e){}
+    var go=document.getElementById('lrResume');
+    if(go&&last&&!m){var a=document.querySelector('a[href="day'+last+'/"]');
+      if(a){go.href='day'+last+'/';go.querySelector('b').textContent='第 '+(+last)+' 天';go.hidden=false}}
+  })();
+  </script>
+  <script>window.RS_INDEX="/search.json"</script><script src="/assets/js/site.js"></script><script src="/assets/js/search.js"></script>
+</body>
+</html>
