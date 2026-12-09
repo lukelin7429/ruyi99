@@ -1,0 +1,21 @@
+{
+ "name": "長阿含經每日閱讀",
+ "short_name": "長阿含每日讀",
+ "start_url": "/study-group/dirgha/daily/",
+ "scope": "/study-group/dirgha/daily/",
+ "display": "standalone",
+ "background_color": "#fbf9f5",
+ "theme_color": "#4f7460",
+ "icons": [
+  {
+   "src": "/study-group/kosha/icons/kosa-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/study-group/kosha/icons/kosa-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
