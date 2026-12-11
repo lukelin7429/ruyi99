@@ -1,0 +1,28 @@
+{
+ "name": "〈勸發菩提心文〉每日閱讀",
+ "short_name": "勸發菩提心每日讀",
+ "lang": "zh-Hant",
+ "start_url": "/study-group/quanfa/daily/",
+ "scope": "/study-group/quanfa/daily/",
+ "display": "browser",
+ "background_color": "#fbf9f5",
+ "theme_color": "#7a3d34",
+ "icons": [
+  {
+   "src": "/study-group/quanfa/icons/quanfa-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/study-group/quanfa/icons/quanfa-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/study-group/quanfa/icons/quanfa-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
