@@ -1,0 +1,28 @@
+{
+ "name": "《成佛之道》每日閱讀",
+ "short_name": "成佛之道每日讀",
+ "lang": "zh-Hant",
+ "start_url": "/study-group/path/daily/",
+ "scope": "/study-group/path/daily/",
+ "display": "browser",
+ "background_color": "#fbf9f5",
+ "theme_color": "#2f5d55",
+ "icons": [
+  {
+   "src": "/study-group/path/icons/chengfo-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/study-group/path/icons/chengfo-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/study-group/path/icons/chengfo-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
