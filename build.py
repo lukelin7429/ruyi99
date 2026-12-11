@@ -284,6 +284,7 @@ HANDMADE_PAGES=[
     "/column/Dom/",
     "/column/Dom/open-hands/",
     "/column/Dom/stepping-off/",
+    "/column/Dom/smoke/",
     "/column/Cai-Ling/",
     "/column/Cai-Ling/notification/",
     "/column/Cai-Ling/neural-pathway/",
