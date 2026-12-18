@@ -72,6 +72,7 @@ def lesson_page(lessons, lesson, no, original):
         for heading, body in lesson["sections"]
     )
     paragraphs = "".join(f"<p>{escape(part)}</p>" for part in original.splitlines())
+    plain = "".join(f"<p>{escape(part)}</p>" for part in lesson["plain"])
     questions = []
     for qno, (prompt, options, answer, why) in enumerate(lesson["quiz"], 1):
         buttons = "".join(
@@ -91,13 +92,17 @@ def lesson_page(lessons, lesson, no, original):
     <h1>{escape(lesson["title"])}</h1>
     <p class="lead">{escape(lesson["summary"])}</p>
     <nav class="jumps" aria-label="本課段落">
-      <a href="#original">原文</a><a href="#guide">導讀</a><a href="#quiz">五題小考</a>
+      <a href="#original">原文</a><a href="#plain">白話</a><a href="#guide">導讀</a><a href="#quiz">五題小考</a>
     </nav>
     <section class="panel original" id="original">
       <h2>原文</h2>
       <p class="source"><a href="{SOURCE_URL}">《大智度論》卷一 · {escape(lesson["source"])}</a></p>
       {('<p class="hint">原文依課程主題節錄，「……」表示中間有省略。</p>' if "excerpts" in lesson else "")}
       <blockquote>{paragraphs}</blockquote>
+    </section>
+    <section class="panel" id="plain">
+      <h2>白話</h2>
+      {plain}
     </section>
     <section class="panel" id="guide">
       <h2>導讀</h2>
@@ -126,7 +131,7 @@ def contents(lessons):
     return page("課程目錄", "./", f"""
     <p class="eyebrow">卷一 · 中文試讀</p>
     <h1>《大智度論》每日一課</h1>
-    <p class="lead">每課讀一段卷一原文，搭配導讀與五題小考。</p>
+    <p class="lead">每課選讀卷一原文，搭配白話、導讀與五題小考。</p>
     <section class="progress" aria-labelledby="progress-title">
       <h2 id="progress-title">我的進度</h2>
       <p id="progress-text">已完成 0／{len(lessons)} 課 · 累計答對 0 題</p>
@@ -157,6 +162,11 @@ def main():
         quiz = lesson["quiz"]
         if not original.startswith(first) or not original.endswith(last):
             raise ValueError(f"第 {no} 課原文範圍不符")
+        plain = lesson.get("plain")
+        if not isinstance(plain, list) or len(plain) != len(original.splitlines()) or not all(
+            isinstance(part, str) and part.strip() for part in plain
+        ):
+            raise ValueError(f"第 {no} 課須依原文段落逐段提供白話")
         if len(quiz) != 5 or any(len(opts) != 4 or not 0 <= ans < 4 for _, opts, ans, _ in quiz):
             raise ValueError(f"第 {no} 課小考格式有誤")
         directory = ROOT / f"day{no:03}"
