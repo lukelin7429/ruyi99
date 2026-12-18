@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="icon" type="image/png" sizes="32x32" href="/study-group/kosha/icons/kosa-32.png">
+  <link rel="icon" type="image/svg+xml" href="/study-group/kosha/icons/kosa.svg">
+  <link rel="apple-touch-icon" href="/study-group/kosha/icons/kosa-180.png">
+  <link rel="manifest" href="/study-group/vibhasha/daily/manifest.webmanifest">
+  <meta name="theme-color" content="#5e4a2a">
+  <meta name="apple-mobile-web-app-title" content="婆沙每日讀">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <title>《大毘婆沙論》每日閱讀 · 如意精舍</title>
+  <meta name="description" content="說一切有部根本論書《阿毘達磨大毘婆沙論》二百卷；每天一千多字原文，附白話、大意、註解與自我檢測。">
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+  :root{--ld-ink:#24211d;--ld-muted:#6c6256;--ld-line:#e4dccf;--ld-paper:#fbf9f5;--ld-card:#fff;--ld-wash:#f5efe5;
+    --ld-accent:#8a5a14;--ld-leaf:#4f7460;--ld-font:'PingFang TC','Apple LiGothic Medium','Microsoft JhengHei',sans-serif;--ld-fs:1}
+  body{background:var(--ld-paper);color:var(--ld-ink);font-family:var(--ld-font)}
+  .ld-wrap{width:min(1120px,100%);margin:0 auto;padding:0 16px}
+  .ld-hero{padding:26px 0 22px;border-bottom:1px solid var(--ld-line);
+    background:radial-gradient(circle at 10% 0%,rgba(154,106,30,.13),transparent 42%),linear-gradient(160deg,rgba(79,116,96,.08),transparent 60%)}
+  .ld-crumb{font-size:.9rem;color:var(--ld-muted);display:flex;flex-wrap:wrap;gap:6px}
+  .ld-crumb a{color:var(--ld-muted)}
+  .ld-kicker{margin:14px 0 6px;color:var(--ld-leaf);font-weight:700;letter-spacing:.04em;font-size:1rem}
+  .ld-hero h1{margin:0;font-size:clamp(1.7rem,6vw,2.7rem);line-height:1.3;font-weight:800}
+  .ld-meta{margin:10px 0 0;color:var(--ld-muted);font-size:1rem}
+  .ld-lead{margin:14px 0 0;font-size:calc(1.12rem*var(--ld-fs));line-height:1.85;max-width:820px}
+  .ld-tools{position:sticky;top:0;z-index:20;background:rgba(251,249,245,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--ld-line)}
+  .ld-tools .ld-wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:6px;padding-bottom:6px}
+  .ld-tools span{color:var(--ld-muted);font-size:.95rem}
+  .ld-tools a{color:var(--ld-leaf);font-weight:700;text-decoration:none;font-size:.95rem;display:inline-flex;align-items:center;min-height:44px}
+  .ld-fsbtns{display:flex;gap:8px}
+  .ld-fsbtns button{font:inherit;font-size:1rem;min-width:48px;min-height:44px;border:1px solid var(--ld-line);border-radius:10px;background:#fff;color:var(--ld-ink);cursor:pointer}
+  main.ld-main{padding:18px 0 70px}
+  .ld-row{margin:0 0 22px;background:var(--ld-card);border:1px solid var(--ld-line);border-radius:14px;overflow:hidden;box-shadow:0 4px 18px rgba(40,30,20,.05)}
+  .ld-pair{display:grid;grid-template-columns:1fr}
+  .ld-src,.ld-plain{padding:18px 18px 16px}
+  .ld-src{background:var(--ld-wash)}
+  .ld-label{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px;font-size:.9rem;color:var(--ld-muted);font-weight:600;letter-spacing:.03em}
+  .ld-label .ln{font-variant-numeric:tabular-nums}
+  .ld-src p{margin:0 0 .6em;font-size:calc(1.26rem*var(--ld-fs));line-height:1.95;letter-spacing:.02em}
+  .ld-src p:last-child{margin-bottom:0}
+  .ld-verse{margin:.2em 0 .8em;padding:8px 0 8px 12px;border-left:3px solid rgba(154,106,30,.45)}
+  .ld-verse:last-child{margin-bottom:0}
+  .ld-verse span{display:block;font-size:calc(1.26rem*var(--ld-fs));line-height:1.9;letter-spacing:.02em;color:#4a3410}
+  .ld-verse i{font-style:normal;display:inline-block;white-space:nowrap}
+  .ld-verse i+i{margin-left:.8em}
+  .ld-src .ld-pinhead{margin:0 0 .7em;font-weight:800;color:var(--ld-accent);letter-spacing:.12em}
+  .ld-plain h2{margin:0 0 8px;font-size:calc(1.12rem*var(--ld-fs));color:var(--ld-accent)}
+  .ld-plain p{margin:0;font-size:calc(1.16rem*var(--ld-fs));line-height:1.9}
+  .ld-notes{border-top:1px dashed var(--ld-line);padding:4px 18px 12px}
+  .ld-notes summary{list-style:none;cursor:pointer;padding:12px 0;color:var(--ld-accent);font-weight:700;font-size:1.02rem;display:flex;align-items:center;gap:8px;min-height:44px}
+  .ld-notes summary::-webkit-details-marker{display:none}
+  .ld-notes summary::before{content:"▸";transition:transform .2s}
+  .ld-notes[open] summary::before{transform:rotate(90deg)}
+  .ld-note{margin:2px 0 14px}
+  .ld-note h3{margin:0 0 4px;font-size:calc(1.06rem*var(--ld-fs))}
+  .ld-note p{margin:0;font-size:calc(1.04rem*var(--ld-fs));line-height:1.85;color:#38322b}
+  .ld-box{margin:26px 0 0;padding:20px;border-radius:14px;background:var(--ld-card);border:1px solid var(--ld-line);font-size:calc(1.05rem*var(--ld-fs));line-height:1.85}
+  .ld-box h2{margin:0 0 8px;font-size:1.2rem}
+  .ld-focus{border-left:4px solid var(--ld-accent)}
+  .ld-focus ol{margin:0;padding-left:1.3em}
+  .ld-focus h2+ol+h2{margin-top:16px}
+  .ld-quiz{line-height:1.75}
+  .ld-quiz .qz-sub{margin:0 0 14px;color:var(--ld-muted);font-size:.9em}
+  .qz{border:0;margin:0 0 22px;padding:0;min-width:0}
+  .qz legend{font-weight:700;margin-bottom:8px;padding:0}
+  .qz-opts{display:grid;gap:8px}
+  .qz-opts button{display:block;width:100%;text-align:left;min-height:48px;padding:10px 14px;border-radius:10px;border:1px solid var(--ld-line);background:#fff;color:var(--ld-ink);font:inherit;line-height:1.6;cursor:pointer}
+  .qz-opts button[disabled]{cursor:default}
+  .qz-opts button.ok{border-color:var(--ld-leaf);background:#e9f2ec}
+  .qz-opts button.ng{border-color:#b5523b;background:#f8e9e5}
+  .qz-opts button.ok::before{content:'✓ ';color:var(--ld-leaf);font-weight:700}
+  .qz-opts button.ng::before{content:'✗ ';color:#b5523b;font-weight:700}
+  .qz-why{margin:10px 0 0;padding:10px 14px;border-radius:10px;background:var(--ld-wash);font-size:.95em}
+  .qz-reset{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--ld-line);background:#fff;font:inherit;cursor:pointer}
+  .ld-daynav{display:flex;justify-content:space-between;gap:10px;margin-top:18px}
+  .ld-daynav a{flex:1;min-height:52px;display:flex;flex-direction:column;justify-content:center;padding:8px 14px;border-radius:12px;border:1px solid var(--ld-line);background:#fff;color:var(--ld-ink);text-decoration:none;line-height:1.4}
+  .ld-daynav a small{color:var(--ld-muted)}
+  .ld-daynav a.nx{text-align:right}
+  .ld-license{margin-top:22px;font-size:.9rem;color:var(--ld-muted);line-height:1.7}
+  .ld-row,#ldFocus,#ldQuiz{scroll-margin-top:130px}
+  .ld-pill{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));width:max-content;max-width:calc(100% - 32px);transform:translateX(-50%);z-index:40;
+    min-height:48px;padding:10px 20px;border:0;border-radius:999px;background:var(--ld-leaf);color:#fff;font:inherit;font-weight:700;font-size:1rem;line-height:1.4;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.22);cursor:pointer}
+  .ld-pill small{display:block;font-weight:400;font-size:.82em;opacity:.9}
+  .ld-juan{margin:26px 0 10px;font-size:1.1rem;color:var(--ld-accent)}
+  .ld-juan:first-child{margin-top:6px}
+  .ld-days{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .ld-days a{display:grid;gap:3px;padding:14px 18px;border-radius:14px;background:var(--ld-card);border:1px solid var(--ld-line);color:var(--ld-ink);text-decoration:none;font-size:calc(1.05rem*var(--ld-fs))}
+  .ld-days .d{color:var(--ld-accent);font-weight:700;font-size:.9em}
+  .ld-days .t{font-weight:700;font-size:1.1em;line-height:1.45}
+  .ld-days .r{color:var(--ld-muted);font-size:.85em}
+  .ld-days a.cur{border-color:var(--ld-leaf);box-shadow:0 0 0 2px rgba(79,116,96,.25)}
+  .ld-resume{display:inline-flex;align-items:center;min-height:48px;margin-top:16px;padding:0 20px;border-radius:999px;background:var(--ld-leaf);color:#fff;text-decoration:none;font-weight:700}
+  .ld-resume[hidden]{display:none}
+  .ag-sutta{margin:30px 0 14px;padding:18px 20px;border-radius:14px;background:linear-gradient(160deg,rgba(79,116,96,.10),rgba(154,106,30,.06));border:1px solid var(--ld-line)}
+  .ag-sutta:first-child{margin-top:4px}
+  .ag-no{margin:0;color:var(--ld-leaf);font-weight:700;font-size:.95rem;letter-spacing:.03em}
+  .ag-sutta h2{margin:4px 0 8px;font-size:calc(1.35rem*var(--ld-fs));color:var(--ld-ink)}
+  .ag-gist{margin:0;font-size:calc(1.1rem*var(--ld-fs));line-height:1.85}
+  .ag-gist b{color:var(--ld-accent)}
+  .ag-par{margin:8px 0 0;font-size:.92rem;color:var(--ld-muted);line-height:1.7}
+  .ag-par a{color:var(--ld-leaf)}
+  .ag-end{margin:-8px 0 22px;text-align:right;color:var(--ld-muted);font-size:.9rem}
+  .hy-visit{margin:10px 0 0;padding:10px 14px;border-left:3px solid var(--ld-accent);background:rgba(154,106,30,.07);border-radius:8px;font-size:.95rem;line-height:1.75}
+  .hy-remind{margin:18px 0;padding:14px 18px;border:1px solid rgba(154,106,30,.45);background:rgba(154,106,30,.08);border-radius:12px;line-height:1.85}
+  .hy-remind h3{margin:0 0 6px;font-size:1rem;color:var(--ld-accent)}
+  .hy-remind p{margin:0}
+  .ag-hb{margin:8px 0 0;font-size:.92rem;color:var(--ld-muted);line-height:1.7}
+  @media(min-width:900px){
+    .ld-pair{grid-template-columns:1fr 1fr}
+    .ld-src{border-right:1px solid var(--ld-line)}
+    .ld-src,.ld-plain{padding:22px 24px}
+    .ld-notes{padding:4px 24px 14px}
+    .ld-hero{padding:40px 0 30px}
+  }
+  </style>
+</head>
+<body>
+  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><img class="brand-logo" src="/assets/img/ruyi-logo.png" alt="如意精舍" width="42" height="42"><span>如意精舍<small>RU-YI MEDITATION</small></span></a><nav class="nav"><a href="/">首頁</a><a href="/bhikkhuni/">法師簡介</a><a href="/study-group/" class="active">讀書會</a><a href="/news/">法會資訊</a><a href="/videos/">影音</a><a href="/column/">專欄</a><a href="/learn/">學習園地</a></nav></div></header>
+  <section class="ld-hero"><div class="ld-wrap">
+    <div class="ld-crumb"><a href="/">首頁</a><span>›</span><a href="/study-group/">讀書會</a><span>›</span><span>大毘婆沙論每日閱讀</span></div>
+    <p class="ld-kicker">《阿毘達磨大毘婆沙論》全論．每日閱讀</p>
+    <h1>大毘婆沙論白話．每日一讀</h1>
+    <p class="ld-lead">《阿毘達磨大毘婆沙論》二百卷，相傳是迦膩色迦王時五百阿羅漢在迦濕彌羅結集，逐句解釋迦多衍尼子的《發智論》，是說一切有部最根本、最龐大的論書，唐玄奘譯。《俱舍論》的骨架大多出自這裡。全論依《發智論》八蘊（雜、結、智、業、大種、根、定、見）四十三納息排列，約 1106 天讀完；長篇論辯在問答交界處分天。每一段都有原文（CBETA，附行號）、白話與註解；論中常列「有說」「復有說者」等各家異說，白話會先講清楚是哪一家、評家最後怎麼定案。每天最後是今日重點、明天預告與五題自我檢測。目前已完成第 1–100 天。同一支手機或電腦會記住你讀到哪一天，按「接著讀」就能回到上次的地方。</p>
+    <a id="ldResume" class="ld-resume" href="#" hidden>接著讀　<b></b>　→</a>
+  </div></section>
+  <div class="ld-tools"><div class="ld-wrap"><span>共 100 天</span><div class="ld-fsbtns"><button type="button" id="fsDown" aria-label="字縮小">A－</button><button type="button" id="fsUp" aria-label="字放大">A＋</button></div></div></div>
+  <main class="ld-main"><div class="ld-wrap">
+    <h2 class="ld-juan">序</h2>
+    <ol class="ld-days">
+      <li><a href="day001/"><span class="d">第 1 天</span><span class="t">誰造此論：佛說與迦多衍尼子纂集</span><span class="r">卷一</span></a></li>
+      <li><a href="day002/"><span class="d">第 2 天</span><span class="t">為什麼造論：點燈照物，渡生死河</span><span class="r">卷一</span></a></li>
+      <li><a href="day003/"><span class="d">第 3 天</span><span class="t">阿毘達磨的自性：無漏慧根</span><span class="r">卷一</span></a></li>
+      <li><a href="day004/"><span class="d">第 4 天</span><span class="t">「阿毘達磨」名義各家說，與「發智」之名</span><span class="r">卷一</span></a></li>
+    </ol>
+    <h2 class="ld-juan">雜蘊第一．世第一法納息第一</h2>
+    <ol class="ld-days">
+      <li><a href="day005/"><span class="d">第 5 天</span><span class="t">為什麼一開頭先說世第一法</span><span class="r">卷二</span></a></li>
+      <li><a href="day006/"><span class="d">第 6 天</span><span class="t">先說世第一法的二十多個理由</span><span class="r">卷二</span></a></li>
+      <li><a href="day007/"><span class="d">第 7 天</span><span class="t">八蘊一環扣一環；世第一法的定義</span><span class="r">卷二</span></a></li>
+      <li><a href="day008/"><span class="d">第 8 天</span><span class="t">五根之辯（下）；法救、覺天之說</span><span class="r">卷二</span></a></li>
+      <li><a href="day009/"><span class="d">第 9 天</span><span class="t">什麼時候算「入」見道；心所怎麼相續</span><span class="r">卷二</span></a></li>
+      <li><a href="day010/"><span class="d">第 10 天</span><span class="t">未來所修、隨轉法與「得」：哪些也算世第一法</span><span class="r">卷二–三</span></a></li>
+      <li><a href="day011/"><span class="d">第 11 天</span><span class="t">念住、四緣；出世第一法；為什麼叫「第一」</span><span class="r">卷三</span></a></li>
+      <li><a href="day012/"><span class="d">第 12 天</span><span class="t">最勝長尊上妙；誰真正捨異生性</span><span class="r">卷三</span></a></li>
+      <li><a href="day013/"><span class="d">第 13 天</span><span class="t">捨三種邪性；什麼是「離生」</span><span class="r">卷三</span></a></li>
+      <li><a href="day014/"><span class="d">第 14 天</span><span class="t">平等位如秤繩；世第一法是哪一界繫</span><span class="r">卷三</span></a></li>
+      <li><a href="day015/"><span class="d">第 15 天</span><span class="t">欲界為什麼沒有斷蓋之道；色界六地的兩種對治</span><span class="r">卷三</span></a></li>
+      <li><a href="day016/"><span class="d">第 16 天</span><span class="t">世第一法為何不斷惑；為何不是無色界繫</span><span class="r">卷三–四</span></a></li>
+      <li><a href="day017/"><span class="d">第 17 天</span><span class="t">定界合觀；現觀與辦事；除色想</span><span class="r">卷四</span></a></li>
+      <li><a href="day018/"><span class="d">第 18 天</span><span class="t">除色想的四種意思；世第一法在哪幾地</span><span class="r">卷四</span></a></li>
+      <li><a href="day019/"><span class="d">第 19 天</span><span class="t">依幾地入見道，就修幾地；見道與世第一法的不同</span><span class="r">卷四</span></a></li>
+      <li><a href="day020/"><span class="d">第 20 天</span><span class="t">上能修下：天軍六陣與山上六池</span><span class="r">卷四</span></a></li>
+      <li><a href="day021/"><span class="d">第 21 天</span><span class="t">尋伺四句；與樂、喜、捨哪一根相應</span><span class="r">卷四</span></a></li>
+      <li><a href="day022/"><span class="d">第 22 天</span><span class="t">一心不是多心；世第一法不退</span><span class="r">卷五</span></a></li>
+      <li><a href="day023/"><span class="d">第 23 天</span><span class="t">壯士渡河，五河入海</span><span class="r">卷五</span></a></li>
+      <li><a href="day024/"><span class="d">第 24 天</span><span class="t">心最迅速；見道為什麼也不退；順決擇分三分</span><span class="r">卷五</span></a></li>
+      <li><a href="day025/"><span class="d">第 25 天</span><span class="t">所緣四句、當得四句、離繫得四句；七門總結</span><span class="r">卷五</span></a></li>
+      <li><a href="day026/"><span class="d">第 26 天</span><span class="t">跳過忍先說頂；為什麼只有忍叫順諦</span><span class="r">卷五</span></a></li>
+      <li><a href="day027/"><span class="d">第 27 天</span><span class="t">減緣減行：從廣觀到只剩一剎那</span><span class="r">卷五</span></a></li>
+      <li><a href="day028/"><span class="d">第 28 天</span><span class="t">頂：於佛法僧生小量信</span><span class="r">卷六</span></a></li>
+      <li><a href="day029/"><span class="d">第 29 天</span><span class="t">對婆羅門說信，對比丘說慧；頂墮</span><span class="r">卷六</span></a></li>
+      <li><a href="day030/"><span class="d">第 30 天</span><span class="t">頂怎樣得、怎樣捨；頂墮有沒有自性</span><span class="r">卷六</span></a></li>
+      <li><a href="day031/"><span class="d">第 31 天</span><span class="t">少分信愛；馬師、井宿兩位比丘</span><span class="r">卷六</span></a></li>
+      <li><a href="day032/"><span class="d">第 32 天</span><span class="t">毒龍的念頭；四種順決擇分的自性</span><span class="r">卷六</span></a></li>
+      <li><a href="day033/"><span class="d">第 33 天</span><span class="t">四善根的品類、差別、得捨與利益</span><span class="r">卷六–七</span></a></li>
+      <li><a href="day034/"><span class="d">第 34 天</span><span class="t">十七門分別；修善根時現在修與未來修</span><span class="r">卷七</span></a></li>
+      <li><a href="day035/"><span class="d">第 35 天</span><span class="t">起煖的作意；退後重得；七十三種</span><span class="r">卷七</span></a></li>
+      <li><a href="day036/"><span class="d">第 36 天</span><span class="t">菩薩、獨覺的四善根；六種種性能否轉</span><span class="r">卷七</span></a></li>
+      <li><a href="day037/"><span class="d">第 37 天</span><span class="t">在哪裡起、依什麼身起</span><span class="r">卷七</span></a></li>
+      <li><a href="day038/"><span class="d">第 38 天</span><span class="t">從十八界濃縮到四聖諦；三種善根</span><span class="r">卷七</span></a></li>
+      <li><a href="day039/"><span class="d">第 39 天</span><span class="t">一摶食也能種解脫；生滅觀；二十句身見</span><span class="r">卷七–八</span></a></li>
+      <li><a href="day040/"><span class="d">第 40 天</span><span class="t">我見五、我所見十五；從一種算到九百三十六種</span><span class="r">卷八</span></a></li>
+      <li><a href="day041/"><span class="d">第 41 天</span><span class="t">一切是哪個一切；我在色中；極微與總緣五蘊</span><span class="r">卷八</span></a></li>
+      <li><a href="day042/"><span class="d">第 42 天</span><span class="t">見趣三事尋求；達臘婆的獅子吼；非常計常</span><span class="r">卷八</span></a></li>
+      <li><a href="day043/"><span class="d">第 43 天</span><span class="t">常計非常、苦計樂、樂計苦</span><span class="r">卷八</span></a></li>
+      <li><a href="day044/"><span class="d">第 44 天</span><span class="t">不淨計淨、淨計不淨、非我計我</span><span class="r">卷八–九</span></a></li>
+      <li><a href="day045/"><span class="d">第 45 天</span><span class="t">非因計因、因計非因、有計無</span><span class="r">卷九</span></a></li>
+      <li><a href="day046/"><span class="d">第 46 天</span><span class="t">邪見不緣虛空；「有」的種類；無計有是邪智</span><span class="r">卷九</span></a></li>
+    </ol>
+    <h2 class="ld-juan">雜蘊第一．智納息第二</h2>
+    <ol class="ld-days">
+      <li><a href="day047/"><span class="d">第 47 天</span><span class="t">智納息開始：有沒有一智知一切法</span><span class="r">卷九</span></a></li>
+      <li><a href="day048/"><span class="d">第 48 天</span><span class="t">俱有法；識與智</span><span class="r">卷九</span></a></li>
+      <li><a href="day049/"><span class="d">第 49 天</span><span class="t">一識了一切法？非我與空</span><span class="r">卷九</span></a></li>
+      <li><a href="day050/"><span class="d">第 50 天</span><span class="t">緣一切法非我行相：體、界、地與諸門分別</span><span class="r">卷十</span></a></li>
+      <li><a href="day051/"><span class="d">第 51 天</span><span class="t">誰得非我行相；聖者為何修；二心相因嗎</span><span class="r">卷十</span></a></li>
+      <li><a href="day052/"><span class="d">第 52 天</span><span class="t">二心不互為因；二心互為所緣</span><span class="r">卷十</span></a></li>
+      <li><a href="day053/"><span class="d">第 53 天</span><span class="t">邪見與聖道互緣；兩個他心智互緣</span><span class="r">卷十</span></a></li>
+      <li><a href="day054/"><span class="d">第 54 天</span><span class="t">為什麼一人不能同時有兩心</span><span class="r">卷十</span></a></li>
+      <li><a href="day055/"><span class="d">第 55 天</span><span class="t">等無間緣的體、相與「等」</span><span class="r">卷十</span></a></li>
+      <li><a href="day056/"><span class="d">第 56 天</span><span class="t">未來有沒有等無間緣</span><span class="r">卷十一</span></a></li>
+      <li><a href="day057/"><span class="d">第 57 天</span><span class="t">色法與不相應行不是等無間緣；心等無間法</span><span class="r">卷十一</span></a></li>
+      <li><a href="day058/"><span class="d">第 58 天</span><span class="t">隔一劫仍是等無間；三種作意</span><span class="r">卷十一</span></a></li>
+      <li><a href="day059/"><span class="d">第 59 天</span><span class="t">各界作意與聖道；十二心的前後相生</span><span class="r">卷十一</span></a></li>
+      <li><a href="day060/"><span class="d">第 60 天</span><span class="t">二十心的前後相生</span><span class="r">卷十一</span></a></li>
+      <li><a href="day061/"><span class="d">第 61 天</span><span class="t">無我怎能記得過去：八種錯誤答案</span><span class="r">卷十一</span></a></li>
+      <li><a href="day062/"><span class="d">第 62 天</span><span class="t">有部的答案：串習力與同分智</span><span class="r">卷十二</span></a></li>
+      <li><a href="day063/"><span class="d">第 63 天</span><span class="t">三事定；滅時取境；受意為因力強</span><span class="r">卷十二</span></a></li>
+      <li><a href="day064/"><span class="d">第 64 天</span><span class="t">忘了又想起、想起又忘</span><span class="r">卷十二</span></a></li>
+      <li><a href="day065/"><span class="d">第 65 天</span><span class="t">誰會忘；意的三種壞；祭祀為何到餓鬼</span><span class="r">卷十二</span></a></li>
+      <li><a href="day066/"><span class="d">第 66 天</span><span class="t">趣的法爾；地獄與傍生的生處得智</span><span class="r">卷十二</span></a></li>
+      <li><a href="day067/"><span class="d">第 67 天</span><span class="t">龍興雲雨；各方勝事；人趣為何沒有生處得智；業的原因</span><span class="r">卷十二</span></a></li>
+      <li><a href="day068/"><span class="d">第 68 天</span><span class="t">不是他作業他受果；一眼見還是二眼見</span><span class="r">卷十二–十三</span></a></li>
+      <li><a href="day069/"><span class="d">第 69 天</span><span class="t">二眼見色；長養眼與異熟眼</span><span class="r">卷十三</span></a></li>
+      <li><a href="day070/"><span class="d">第 70 天</span><span class="t">根的極微怎樣排列；取至境與不至境</span><span class="r">卷十三</span></a></li>
+      <li><a href="day071/"><span class="d">第 71 天</span><span class="t">色處二十種；一識緣一境還是多境</span><span class="r">卷十三</span></a></li>
+      <li><a href="day072/"><span class="d">第 72 天</span><span class="t">味、觸、法處；菩薩六根猛利</span><span class="r">卷十三</span></a></li>
+      <li><a href="day073/"><span class="d">第 73 天</span><span class="t">鄔陀夷讚佛；梵王隱身捉迷藏</span><span class="r">卷十三</span></a></li>
+      <li><a href="day074/"><span class="d">第 74 天</span><span class="t">過去與不現、過去與盡的四句</span><span class="r">卷十三–十四</span></a></li>
+      <li><a href="day075/"><span class="d">第 75 天</span><span class="t">依結斷的盡四句；過去與滅的四句</span><span class="r">卷十四</span></a></li>
+      <li><a href="day076/"><span class="d">第 76 天</span><span class="t">五組四句的總結；疑是一心還是多心</span><span class="r">卷十四</span></a></li>
+      <li><a href="day077/"><span class="d">第 77 天</span><span class="t">三種冥身、五種心栽；名句文身的論題</span><span class="r">卷十四</span></a></li>
+      <li><a href="day078/"><span class="d">第 78 天</span><span class="t">被罵時怎樣觀察；名身與句身的定義</span><span class="r">卷十四</span></a></li>
+      <li><a href="day079/"><span class="d">第 79 天</span><span class="t">句的四滿；文身；名的地與性質</span><span class="r">卷十四–十五</span></a></li>
+      <li><a href="day080/"><span class="d">第 80 天</span><span class="t">誰成就名；佛的語速；名與義哪個多；義可說嗎</span><span class="r">卷十五</span></a></li>
+      <li><a href="day081/"><span class="d">第 81 天</span><span class="t">名的種類；名有沒有邊際；三種言依</span><span class="r">卷十五</span></a></li>
+      <li><a href="day082/"><span class="d">第 82 天</span><span class="t">三種言依；可與語、不可與語</span><span class="r">卷十五</span></a></li>
+      <li><a href="day083/"><span class="d">第 83 天</span><span class="t">可與語的四事；四種記問</span><span class="r">卷十五</span></a></li>
+      <li><a href="day084/"><span class="d">第 84 天</span><span class="t">佛為何不答；默然得勝</span><span class="r">卷十五</span></a></li>
+      <li><a href="day085/"><span class="d">第 85 天</span><span class="t">佛說似煩惱的話；訶責弟子稱為癡人</span><span class="r">卷十六</span></a></li>
+      <li><a href="day086/"><span class="d">第 86 天</span><span class="t">癡人的意思；不隨義行；空無有果</span><span class="r">卷十六</span></a></li>
+      <li><a href="day087/"><span class="d">第 87 天</span><span class="t">六因：為什麼要說；是不是經說；相應因的異說</span><span class="r">卷十六</span></a></li>
+      <li><a href="day088/"><span class="d">第 88 天</span><span class="t">相應因的定義；大地法；相應就是「等」</span><span class="r">卷十六</span></a></li>
+      <li><a href="day089/"><span class="d">第 89 天</span><span class="t">相應的各種意義；俱有因與相應因的差別</span><span class="r">卷十六</span></a></li>
+      <li><a href="day090/"><span class="d">第 90 天</span><span class="t">心與生住異滅；四大種的俱有因；隨心轉</span><span class="r">卷十六</span></a></li>
+      <li><a href="day091/"><span class="d">第 91 天</span><span class="t">哪些戒隨心轉；道俱有戒與定俱有戒</span><span class="r">卷十七</span></a></li>
+      <li><a href="day092/"><span class="d">第 92 天</span><span class="t">得、捨、成就的四句；四種律儀；戒的四種對治</span><span class="r">卷十七</span></a></li>
+      <li><a href="day093/"><span class="d">第 93 天</span><span class="t">有漏戒與無漏戒；佛戒與聲聞戒；諸佛平等</span><span class="r">卷十七</span></a></li>
+      <li><a href="day094/"><span class="d">第 94 天</span><span class="t">俱有因的自性；同類因的定義</span><span class="r">卷十七</span></a></li>
+      <li><a href="day095/"><span class="d">第 95 天</span><span class="t">未來有沒有同類因：五個責難與會通</span><span class="r">卷十七</span></a></li>
+      <li><a href="day096/"><span class="d">第 96 天</span><span class="t">會通諸論；約位不約體；餘師說未來有同類因</span><span class="r">卷十七</span></a></li>
+      <li><a href="day097/"><span class="d">第 97 天</span><span class="t">色法有沒有同類因；胎兒十位之間</span><span class="r">卷十七–十八</span></a></li>
+      <li><a href="day098/"><span class="d">第 98 天</span><span class="t">五蘊、無記、染污與善法的同類因範圍</span><span class="r">卷十八</span></a></li>
+      <li><a href="day099/"><span class="d">第 99 天</span><span class="t">同類因的取果與與果</span><span class="r">卷十八</span></a></li>
+      <li><a href="day100/"><span class="d">第 100 天</span><span class="t">同類因的力量增減；遍行因作論與定義</span><span class="r">卷十八</span></a></li>
+    </ol>
+    <p class="ld-license">原文：五百大阿羅漢等造、唐玄奘譯《阿毘達磨大毘婆沙論》二百卷（T27n1545），依 CBETA 電子佛典 XML 原檔一字不改（原書只用句號斷句），〔　〕內為大正藏行號。CBETA 以 CC BY-NC-SA 4.0 授權非營利使用。白話、大意與註解為讀書會研讀用的自撰整理；對照《俱舍論》、普光《俱舍論記》等處會註明出處，不確定的地方標「存疑」。以原文為準。本頁同樣以 CC BY-NC-SA 4.0 分享。</p>
+  </div></main>
+  <script>
+  (function(){
+    var root=document.documentElement,FK='vb-fs',v=1;
+    try{v=parseFloat(localStorage.getItem(FK))||1}catch(e){}
+    function set(x){v=Math.min(1.5,Math.max(.85,Math.round(x*100)/100));root.style.setProperty('--ld-fs',v);try{localStorage.setItem(FK,v)}catch(e){}}
+    set(v);
+    var tb=document.querySelector('.topbar'),tl=document.querySelector('.ld-tools');
+    function pin(){if(tb&&tl&&getComputedStyle(tb).position!=='static')tl.style.top=tb.getBoundingClientRect().height+'px'}
+    pin();window.addEventListener('resize',pin);
+    document.getElementById('fsDown').onclick=function(){set(v-.1)};
+    document.getElementById('fsUp').onclick=function(){set(v+.1)};
+    function off(){return (tl?(parseFloat(tl.style.top)||0)+tl.offsetHeight:0)+12}
+    var m=location.pathname.match(/day(\d+)\/?$/),last=null;
+    try{if(m)localStorage.setItem('vb-last',m[1]);last=localStorage.getItem('vb-last')}catch(e){}
+    var go=document.getElementById('ldResume');
+    if(go&&last&&!m){var a=document.querySelector('a[href="day'+last+'/"]');
+      if(a){var ps=null;try{ps=localStorage.getItem('vb-pos-'+last)}catch(e){}
+        var sec=ps&&/^p\d+$/.test(ps)&&ps!=='p1';
+        go.href='day'+last+'/'+(ps&&ps!=='p1'?'#'+ps:'');
+        go.querySelector('b').textContent='第 '+(+last)+' 天'+(sec?' §'+ps.slice(1):(ps==='ldQuiz'?' 自我檢測':(ps==='ldFocus'?' 今日重點':'')));
+        go.hidden=false;a.classList.add('cur')}}
+    if(m){var PK='vb-pos-'+m[1],rows=[].slice.call(document.querySelectorAll('.ld-row,#ldFocus,#ldQuiz')),tm=null,pill=null,y0=0;
+      function cur(){var y=off()+60,c=null;for(var i=0;i<rows.length;i++){if(rows[i].getBoundingClientRect().top<=y)c=rows[i];else break}return c}
+      window.addEventListener('scroll',function(){clearTimeout(tm);tm=setTimeout(function(){var c=cur();try{if(c)localStorage.setItem(PK,c.id)}catch(e){}},500);
+        if(pill&&Math.abs(scrollY-y0)>400){pill.remove();pill=null}},{passive:true});
+      var sv=null;try{sv=localStorage.getItem(PK)}catch(e){}
+      var el=sv&&document.getElementById(sv);
+      if(location.hash){var h=document.getElementById(location.hash.slice(1));
+        if(h)setTimeout(function(){window.scrollTo({top:h.getBoundingClientRect().top+scrollY-off(),behavior:'instant'})},0)}
+      else if(el&&sv!=='p1'){pill=document.createElement('button');pill.type='button';pill.className='ld-pill';
+        var ln=el.querySelector('.ln');
+        pill.innerHTML=(sv==='ldQuiz'?'上次讀到：自我檢測':(sv==='ldFocus'?'上次讀到：今日重點':'上次讀到 §'+sv.slice(1)+(ln?'　'+ln.textContent:'')))+'　→<small>點這裡接著讀</small>';
+        pill.onclick=function(){window.scrollTo({top:el.getBoundingClientRect().top+scrollY-off(),behavior:'instant'});pill.remove();pill=null};
+        document.body.appendChild(pill);y0=scrollY}}
+    var qz=document.getElementById('ldQuiz');
+    if(qz){var qs=qz.querySelectorAll('.qz');
+      qs.forEach(function(f){var ans=+f.dataset.ans,bs=f.querySelectorAll('button');
+        bs.forEach(function(b,i){b.onclick=function(){bs.forEach(function(x){x.disabled=true});
+          bs[ans].classList.add('ok');if(i!==ans)b.classList.add('ng');f.querySelector('.qz-why').hidden=false}})});
+      qz.querySelector('.qz-reset').onclick=function(){qs.forEach(function(f){f.querySelectorAll('button').forEach(function(b){b.disabled=false;b.classList.remove('ok','ng')});
+        f.querySelector('.qz-why').hidden=true});window.scrollTo({top:qz.getBoundingClientRect().top+scrollY-off(),behavior:'instant'})}}
+  })();
+  </script>
+  <script src="/assets/js/site.js"></script>
+</body>
+</html>
