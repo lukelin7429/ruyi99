@@ -286,6 +286,7 @@ HANDMADE_PAGES=[
     "/column/Dom/stepping-off/",
     "/column/Dom/smoke/",
     "/column/Dom/purpose/",
+    "/column/Dom/examine/",
     "/column/Cai-Ling/",
     "/column/Cai-Ling/notification/",
     "/column/Cai-Ling/neural-pathway/",
