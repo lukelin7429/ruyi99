@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="icon" type="image/png" sizes="32x32" href="/study-group/kosha/icons/kosa-32.png">
+  <link rel="icon" type="image/svg+xml" href="/study-group/kosha/icons/kosa.svg">
+  <link rel="apple-touch-icon" href="/study-group/kosha/icons/kosa-180.png">
+  <link rel="manifest" href="/study-group/dazhidu/daily/manifest.webmanifest">
+  <meta name="theme-color" content="#3f5a4a">
+  <meta name="apple-mobile-web-app-title" content="智論每日讀">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <title>《大智度論》每日閱讀 · 如意精舍</title>
+  <meta name="description" content="龍樹菩薩解釋《大品般若經》的《大智度論》一百卷；每天一千多字原文，附白話、大意、註解與自我檢測。">
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+  :root{--ld-ink:#24211d;--ld-muted:#6c6256;--ld-line:#e4dccf;--ld-paper:#fbf9f5;--ld-card:#fff;--ld-wash:#f5efe5;
+    --ld-accent:#8a5a14;--ld-leaf:#4f7460;--ld-font:'PingFang TC','Apple LiGothic Medium','Microsoft JhengHei',sans-serif;--ld-fs:1}
+  body{background:var(--ld-paper);color:var(--ld-ink);font-family:var(--ld-font)}
+  .ld-wrap{width:min(1120px,100%);margin:0 auto;padding:0 16px}
+  .ld-hero{padding:26px 0 22px;border-bottom:1px solid var(--ld-line);
+    background:radial-gradient(circle at 10% 0%,rgba(154,106,30,.13),transparent 42%),linear-gradient(160deg,rgba(79,116,96,.08),transparent 60%)}
+  .ld-crumb{font-size:.9rem;color:var(--ld-muted);display:flex;flex-wrap:wrap;gap:6px}
+  .ld-crumb a{color:var(--ld-muted)}
+  .ld-kicker{margin:14px 0 6px;color:var(--ld-leaf);font-weight:700;letter-spacing:.04em;font-size:1rem}
+  .ld-hero h1{margin:0;font-size:clamp(1.7rem,6vw,2.7rem);line-height:1.3;font-weight:800}
+  .ld-meta{margin:10px 0 0;color:var(--ld-muted);font-size:1rem}
+  .ld-lead{margin:14px 0 0;font-size:calc(1.12rem*var(--ld-fs));line-height:1.85;max-width:820px}
+  .ld-tools{position:sticky;top:0;z-index:20;background:rgba(251,249,245,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--ld-line)}
+  .ld-tools .ld-wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:6px;padding-bottom:6px}
+  .ld-tools span{color:var(--ld-muted);font-size:.95rem}
+  .ld-tools a{color:var(--ld-leaf);font-weight:700;text-decoration:none;font-size:.95rem;display:inline-flex;align-items:center;min-height:44px}
+  .ld-fsbtns{display:flex;gap:8px}
+  .ld-fsbtns button{font:inherit;font-size:1rem;min-width:48px;min-height:44px;border:1px solid var(--ld-line);border-radius:10px;background:#fff;color:var(--ld-ink);cursor:pointer}
+  main.ld-main{padding:18px 0 70px}
+  .ld-row{margin:0 0 22px;background:var(--ld-card);border:1px solid var(--ld-line);border-radius:14px;overflow:hidden;box-shadow:0 4px 18px rgba(40,30,20,.05)}
+  .ld-pair{display:grid;grid-template-columns:1fr}
+  .ld-src,.ld-plain{padding:18px 18px 16px}
+  .ld-src{background:var(--ld-wash)}
+  .ld-label{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px;font-size:.9rem;color:var(--ld-muted);font-weight:600;letter-spacing:.03em}
+  .ld-label .ln{font-variant-numeric:tabular-nums}
+  .ld-src p{margin:0 0 .6em;font-size:calc(1.26rem*var(--ld-fs));line-height:1.95;letter-spacing:.02em}
+  .ld-src p:last-child{margin-bottom:0}
+  .ld-verse{margin:.2em 0 .8em;padding:8px 0 8px 12px;border-left:3px solid rgba(154,106,30,.45)}
+  .ld-verse:last-child{margin-bottom:0}
+  .ld-verse span{display:block;font-size:calc(1.26rem*var(--ld-fs));line-height:1.9;letter-spacing:.02em;color:#4a3410}
+  .ld-verse i{font-style:normal;display:inline-block;white-space:nowrap}
+  .ld-verse i+i{margin-left:.8em}
+  .ld-src .ld-pinhead{margin:0 0 .7em;font-weight:800;color:var(--ld-accent);letter-spacing:.12em}
+  .ld-plain h2{margin:0 0 8px;font-size:calc(1.12rem*var(--ld-fs));color:var(--ld-accent)}
+  .ld-plain p{margin:0;font-size:calc(1.16rem*var(--ld-fs));line-height:1.9}
+  .ld-notes{border-top:1px dashed var(--ld-line);padding:4px 18px 12px}
+  .ld-notes summary{list-style:none;cursor:pointer;padding:12px 0;color:var(--ld-accent);font-weight:700;font-size:1.02rem;display:flex;align-items:center;gap:8px;min-height:44px}
+  .ld-notes summary::-webkit-details-marker{display:none}
+  .ld-notes summary::before{content:"▸";transition:transform .2s}
+  .ld-notes[open] summary::before{transform:rotate(90deg)}
+  .ld-note{margin:2px 0 14px}
+  .ld-note h3{margin:0 0 4px;font-size:calc(1.06rem*var(--ld-fs))}
+  .ld-note p{margin:0;font-size:calc(1.04rem*var(--ld-fs));line-height:1.85;color:#38322b}
+  .ld-box{margin:26px 0 0;padding:20px;border-radius:14px;background:var(--ld-card);border:1px solid var(--ld-line);font-size:calc(1.05rem*var(--ld-fs));line-height:1.85}
+  .ld-box h2{margin:0 0 8px;font-size:1.2rem}
+  .ld-focus{border-left:4px solid var(--ld-accent)}
+  .ld-focus ol{margin:0;padding-left:1.3em}
+  .ld-focus h2+ol+h2{margin-top:16px}
+  .ld-quiz{line-height:1.75}
+  .ld-quiz .qz-sub{margin:0 0 14px;color:var(--ld-muted);font-size:.9em}
+  .qz{border:0;margin:0 0 22px;padding:0;min-width:0}
+  .qz legend{font-weight:700;margin-bottom:8px;padding:0}
+  .qz-opts{display:grid;gap:8px}
+  .qz-opts button{display:block;width:100%;text-align:left;min-height:48px;padding:10px 14px;border-radius:10px;border:1px solid var(--ld-line);background:#fff;color:var(--ld-ink);font:inherit;line-height:1.6;cursor:pointer}
+  .qz-opts button[disabled]{cursor:default}
+  .qz-opts button.ok{border-color:var(--ld-leaf);background:#e9f2ec}
+  .qz-opts button.ng{border-color:#b5523b;background:#f8e9e5}
+  .qz-opts button.ok::before{content:'✓ ';color:var(--ld-leaf);font-weight:700}
+  .qz-opts button.ng::before{content:'✗ ';color:#b5523b;font-weight:700}
+  .qz-why{margin:10px 0 0;padding:10px 14px;border-radius:10px;background:var(--ld-wash);font-size:.95em}
+  .qz-reset{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--ld-line);background:#fff;font:inherit;cursor:pointer}
+  .ld-daynav{display:flex;justify-content:space-between;gap:10px;margin-top:18px}
+  .ld-daynav a{flex:1;min-height:52px;display:flex;flex-direction:column;justify-content:center;padding:8px 14px;border-radius:12px;border:1px solid var(--ld-line);background:#fff;color:var(--ld-ink);text-decoration:none;line-height:1.4}
+  .ld-daynav a small{color:var(--ld-muted)}
+  .ld-daynav a.nx{text-align:right}
+  .ld-license{margin-top:22px;font-size:.9rem;color:var(--ld-muted);line-height:1.7}
+  .ld-row,#ldFocus,#ldQuiz{scroll-margin-top:130px}
+  .ld-pill{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));width:max-content;max-width:calc(100% - 32px);transform:translateX(-50%);z-index:40;
+    min-height:48px;padding:10px 20px;border:0;border-radius:999px;background:var(--ld-leaf);color:#fff;font:inherit;font-weight:700;font-size:1rem;line-height:1.4;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.22);cursor:pointer}
+  .ld-pill small{display:block;font-weight:400;font-size:.82em;opacity:.9}
+  .ld-juan{margin:26px 0 10px;font-size:1.1rem;color:var(--ld-accent)}
+  .ld-juan:first-child{margin-top:6px}
+  .ld-days{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .ld-days a{display:grid;gap:3px;padding:14px 18px;border-radius:14px;background:var(--ld-card);border:1px solid var(--ld-line);color:var(--ld-ink);text-decoration:none;font-size:calc(1.05rem*var(--ld-fs))}
+  .ld-days .d{color:var(--ld-accent);font-weight:700;font-size:.9em}
+  .ld-days .t{font-weight:700;font-size:1.1em;line-height:1.45}
+  .ld-days .r{color:var(--ld-muted);font-size:.85em}
+  .ld-days a.cur{border-color:var(--ld-leaf);box-shadow:0 0 0 2px rgba(79,116,96,.25)}
+  .ld-resume{display:inline-flex;align-items:center;min-height:48px;margin-top:16px;padding:0 20px;border-radius:999px;background:var(--ld-leaf);color:#fff;text-decoration:none;font-weight:700}
+  .ld-resume[hidden]{display:none}
+  .ag-sutta{margin:30px 0 14px;padding:18px 20px;border-radius:14px;background:linear-gradient(160deg,rgba(79,116,96,.10),rgba(154,106,30,.06));border:1px solid var(--ld-line)}
+  .ag-sutta:first-child{margin-top:4px}
+  .ag-no{margin:0;color:var(--ld-leaf);font-weight:700;font-size:.95rem;letter-spacing:.03em}
+  .ag-sutta h2{margin:4px 0 8px;font-size:calc(1.35rem*var(--ld-fs));color:var(--ld-ink)}
+  .ag-gist{margin:0;font-size:calc(1.1rem*var(--ld-fs));line-height:1.85}
+  .ag-gist b{color:var(--ld-accent)}
+  .ag-par{margin:8px 0 0;font-size:.92rem;color:var(--ld-muted);line-height:1.7}
+  .ag-par a{color:var(--ld-leaf)}
+  .ag-end{margin:-8px 0 22px;text-align:right;color:var(--ld-muted);font-size:.9rem}
+  .hy-visit{margin:10px 0 0;padding:10px 14px;border-left:3px solid var(--ld-accent);background:rgba(154,106,30,.07);border-radius:8px;font-size:.95rem;line-height:1.75}
+  .hy-remind{margin:18px 0;padding:14px 18px;border:1px solid rgba(154,106,30,.45);background:rgba(154,106,30,.08);border-radius:12px;line-height:1.85}
+  .hy-remind h3{margin:0 0 6px;font-size:1rem;color:var(--ld-accent)}
+  .hy-remind p{margin:0}
+  .ag-hb{margin:8px 0 0;font-size:.92rem;color:var(--ld-muted);line-height:1.7}
+  @media(min-width:900px){
+    .ld-pair{grid-template-columns:1fr 1fr}
+    .ld-src{border-right:1px solid var(--ld-line)}
+    .ld-src,.ld-plain{padding:22px 24px}
+    .ld-notes{padding:4px 24px 14px}
+    .ld-hero{padding:40px 0 30px}
+  }
+  </style>
+</head>
+<body>
+  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><img class="brand-logo" src="/assets/img/ruyi-logo.png" alt="如意精舍" width="42" height="42"><span>如意精舍<small>RU-YI MEDITATION</small></span></a><nav class="nav"><a href="/">首頁</a><a href="/bhikkhuni/">法師簡介</a><a href="/study-group/" class="active">讀書會</a><a href="/news/">法會資訊</a><a href="/videos/">影音</a><a href="/column/">專欄</a><a href="/learn/">學習園地</a></nav></div></header>
+  <section class="ld-hero"><div class="ld-wrap">
+    <div class="ld-crumb"><a href="/">首頁</a><span>›</span><a href="/study-group/">讀書會</a><span>›</span><span>大智度論每日閱讀</span></div>
+    <p class="ld-kicker">《大智度論》全論．每日閱讀</p>
+    <h1>大智度論白話．每日一讀</h1>
+    <p class="ld-lead">《大智度論》一百卷，龍樹菩薩造，鳩摩羅什譯，是《摩訶般若波羅蜜經》（大品般若）的逐句解釋。論中把整部經文分段引出（標【經】），再加解釋（標【論】）；第一品〈序品〉逐字詳解，佔了三十四卷，以下各品羅什大師節譯。內容廣說六波羅蜜、空與中道、菩薩道與佛的功德，常引阿毘曇（有部）的說法再加以評論，被稱為大乘佛教的百科全書。全論約 799 天讀完，每天依經文段落分天。每一段都有原文（CBETA，附行號）、白話與註解；每天最後是今日重點、明天預告與五題自我檢測。目前已完成第 1–200 天。同一支手機或電腦會記住你讀到哪一天，按「接著讀」就能回到上次的地方。</p>
+    <a id="ldResume" class="ld-resume" href="#" hidden>接著讀　<b></b>　→</a>
+  </div></section>
+  <div class="ld-tools"><div class="ld-wrap"><span>共 200 天</span><div class="ld-fsbtns"><button type="button" id="fsDown" aria-label="字縮小">A－</button><button type="button" id="fsUp" aria-label="字放大">A＋</button></div></div></div>
+  <main class="ld-main"><div class="ld-wrap">
+    <h2 class="ld-juan">序</h2>
+    <ol class="ld-days">
+      <li><a href="day001/"><span class="d">第 1 天</span><span class="t">僧叡的序：為什麼要讀這部論</span><span class="r">卷一</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．緣起義釋論</h2>
+    <ol class="ld-days">
+      <li><a href="day002/"><span class="d">第 2 天</span><span class="t">佛為什麼說般若經</span><span class="r">卷一</span></a></li>
+      <li><a href="day003/"><span class="d">第 3 天</span><span class="t">佛身不可思議；世界悉檀</span><span class="r">卷一</span></a></li>
+      <li><a href="day004/"><span class="d">第 4 天</span><span class="t">看人說法、對症下藥</span><span class="r">卷一</span></a></li>
+      <li><a href="day005/"><span class="d">第 5 天</span><span class="t">第一義悉檀與長爪梵志</span><span class="r">卷一</span></a></li>
+      <li><a href="day006/"><span class="d">第 6 天</span><span class="t">你不受一切法，這見你受不受？</span><span class="r">卷一</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．如是我聞一時釋論</h2>
+    <ol class="ld-days">
+      <li><a href="day007/"><span class="d">第 7 天</span><span class="t">「如是」：信為能入</span><span class="r">卷一</span></a></li>
+      <li><a href="day008/"><span class="d">第 8 天</span><span class="t">「我聞」：誰在聽？</span><span class="r">卷一</span></a></li>
+      <li><a href="day009/"><span class="d">第 9 天</span><span class="t">為什麼說「三摩耶」而不說「迦羅」</span><span class="r">卷一</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．總說如是我聞釋論</h2>
+    <ol class="ld-days">
+      <li><a href="day010/"><span class="d">第 10 天</span><span class="t">佛為什麼教弟子說「如是我聞」</span><span class="r">卷二</span></a></li>
+      <li><a href="day011/"><span class="d">第 11 天</span><span class="t">大迦葉召集結集</span><span class="r">卷二</span></a></li>
+      <li><a href="day012/"><span class="d">第 12 天</span><span class="t">阿難開悟</span><span class="r">卷二</span></a></li>
+      <li><a href="day013/"><span class="d">第 13 天</span><span class="t">三藏結集與阿毘曇的來源</span><span class="r">卷二</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．婆伽婆釋論</h2>
+    <ol class="ld-days">
+      <li><a href="day014/"><span class="d">第 14 天</span><span class="t">婆伽婆：破三毒無餘習</span><span class="r">卷二</span></a></li>
+      <li><a href="day015/"><span class="d">第 15 天</span><span class="t">明行具足、善逝、世間解、調御丈夫</span><span class="r">卷二</span></a></li>
+      <li><a href="day016/"><span class="d">第 16 天</span><span class="t">天人師與佛陀</span><span class="r">卷二</span></a></li>
+      <li><a href="day017/"><span class="d">第 17 天</span><span class="t">放牛人的十一法</span><span class="r">卷二</span></a></li>
+      <li><a href="day018/"><span class="d">第 18 天</span><span class="t">十四難與一切智</span><span class="r">卷二</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．住王舍城釋論</h2>
+    <ol class="ld-days">
+      <li><a href="day019/"><span class="d">第 19 天</span><span class="t">王舍城的由來</span><span class="r">卷三</span></a></li>
+      <li><a href="day020/"><span class="d">第 20 天</span><span class="t">佛為什麼多住舍衛城</span><span class="r">卷三</span></a></li>
+      <li><a href="day021/"><span class="d">第 21 天</span><span class="t">為什麼更多住王舍城</span><span class="r">卷三</span></a></li>
+      <li><a href="day022/"><span class="d">第 22 天</span><span class="t">大迦葉入山待彌勒</span><span class="r">卷三</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．共摩訶比丘僧釋論</h2>
+    <ol class="ld-days">
+      <li><a href="day023/"><span class="d">第 23 天</span><span class="t">比丘與僧</span><span class="r">卷三</span></a></li>
+      <li><a href="day024/"><span class="d">第 24 天</span><span class="t">心得好解脫，慧得好解脫</span><span class="r">卷三</span></a></li>
+      <li><a href="day025/"><span class="d">第 25 天</span><span class="t">如大龍、所作已辦、棄擔能擔</span><span class="r">卷三</span></a></li>
+      <li><a href="day026/"><span class="d">第 26 天</span><span class="t">阿羅漢為什麼還在佛邊聽法；阿難為什麼還沒證果</span><span class="r">卷三</span></a></li>
+      <li><a href="day027/"><span class="d">第 27 天</span><span class="t">阿難的名字；四眾各五百</span><span class="r">卷三</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．菩薩釋論</h2>
+    <ol class="ld-days">
+      <li><a href="day028/"><span class="d">第 28 天</span><span class="t">為什麼菩薩排在聲聞四眾之後</span><span class="r">卷四</span></a></li>
+      <li><a href="day029/"><span class="d">第 29 天</span><span class="t">什麼是菩提薩埵</span><span class="r">卷四</span></a></li>
+      <li><a href="day030/"><span class="d">第 30 天</span><span class="t">七日一偈讚佛，超越九劫</span><span class="r">卷四</span></a></li>
+      <li><a href="day031/"><span class="d">第 31 天</span><span class="t">尸毘王割肉救鴿</span><span class="r">卷四</span></a></li>
+      <li><a href="day032/"><span class="d">第 32 天</span><span class="t">五度圓滿；菩薩為何生兜率天</span><span class="r">卷四</span></a></li>
+      <li><a href="day033/"><span class="d">第 33 天</span><span class="t">正慧入胎；三十二相（上）</span><span class="r">卷四</span></a></li>
+      <li><a href="day034/"><span class="d">第 34 天</span><span class="t">三十二相（下）；為什麼以相莊嚴身</span><span class="r">卷四</span></a></li>
+      <li><a href="day035/"><span class="d">第 35 天</span><span class="t">大乘論師批評有部的菩薩說</span><span class="r">卷四</span></a></li>
+      <li><a href="day036/"><span class="d">第 36 天</span><span class="t">真正的布施與般若</span><span class="r">卷四</span></a></li>
+      <li><a href="day037/"><span class="d">第 37 天</span><span class="t">現在十方有佛嗎</span><span class="r">卷四</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．摩訶薩埵釋論</h2>
+    <ol class="ld-days">
+      <li><a href="day038/"><span class="d">第 38 天</span><span class="t">摩訶薩埵：為無數眾生發心</span><span class="r">卷五</span></a></li>
+      <li><a href="day039/"><span class="d">第 39 天</span><span class="t">菩薩為一切而發心</span><span class="r">卷五</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．菩薩功德釋論</h2>
+    <ol class="ld-days">
+      <li><a href="day040/"><span class="d">第 40 天</span><span class="t">陀羅尼與三三昧</span><span class="r">卷五</span></a></li>
+      <li><a href="day041/"><span class="d">第 41 天</span><span class="t">為什麼獨稱三三昧；等忍</span><span class="r">卷五</span></a></li>
+      <li><a href="day042/"><span class="d">第 42 天</span><span class="t">無礙陀羅尼、五神通、言必信受</span><span class="r">卷五</span></a></li>
+      <li><a href="day043/"><span class="d">第 43 天</span><span class="t">不懈怠、捨利養、說法無所求</span><span class="r">卷五</span></a></li>
+      <li><a href="day044/"><span class="d">第 44 天</span><span class="t">四種魔與業障</span><span class="r">卷五</span></a></li>
+      <li><a href="day045/"><span class="d">第 45 天</span><span class="t">巧說十二因緣；劫有多長</span><span class="r">卷五</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．十喻釋論</h2>
+    <ol class="ld-days">
+      <li><a href="day046/"><span class="d">第 46 天</span><span class="t">十喻（一）：如幻、如焰、如水中月、如虛空</span><span class="r">卷六</span></a></li>
+      <li><a href="day047/"><span class="d">第 47 天</span><span class="t">十喻（二）：虛空無實；如響、乾闥婆城、如夢</span><span class="r">卷六</span></a></li>
+      <li><a href="day048/"><span class="d">第 48 天</span><span class="t">十喻（三）：如夢、如影、如鏡中像</span><span class="r">卷六</span></a></li>
+      <li><a href="day049/"><span class="d">第 49 天</span><span class="t">十喻（四）：鏡像緣生；如化</span><span class="r">卷六</span></a></li>
+      <li><a href="day050/"><span class="d">第 50 天</span><span class="t">為什麼用十喻；無礙無所畏；微妙慧</span><span class="r">卷六</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．意無礙釋論</h2>
+    <ol class="ld-days">
+      <li><a href="day051/"><span class="d">第 51 天</span><span class="t">意無罣礙；大忍成就</span><span class="r">卷六</span></a></li>
+      <li><a href="day052/"><span class="d">第 52 天</span><span class="t">如實巧度：喜根與勝意</span><span class="r">卷六</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．佛土願釋論</h2>
+    <ol class="ld-days">
+      <li><a href="day053/"><span class="d">第 53 天</span><span class="t">發願莊嚴佛土；念佛三昧</span><span class="r">卷七</span></a></li>
+      <li><a href="day054/"><span class="d">第 54 天</span><span class="t">勸請諸佛；斷種種見與纏</span><span class="r">卷七</span></a></li>
+      <li><a href="day055/"><span class="d">第 55 天</span><span class="t">斷煩惱；遊戲三昧；會中的菩薩</span><span class="r">卷七</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．放光釋論</h2>
+    <ol class="ld-days">
+      <li><a href="day056/"><span class="d">第 56 天</span><span class="t">師子座與三昧王三昧</span><span class="r">卷七</span></a></li>
+      <li><a href="day057/"><span class="d">第 57 天</span><span class="t">出定微笑；足下放光</span><span class="r">卷七</span></a></li>
+      <li><a href="day058/"><span class="d">第 58 天</span><span class="t">全身放光；三千大千世界</span><span class="r">卷七</span></a></li>
+      <li><a href="day059/"><span class="d">第 59 天</span><span class="t">恆河沙；毛孔光；常光一丈</span><span class="r">卷七–八</span></a></li>
+      <li><a href="day060/"><span class="d">第 60 天</span><span class="t">廣長舌相：老女人的施食</span><span class="r">卷八</span></a></li>
+      <li><a href="day061/"><span class="d">第 61 天</span><span class="t">舌根光化寶蓮，化佛說六度</span><span class="r">卷八</span></a></li>
+      <li><a href="day062/"><span class="d">第 62 天</span><span class="t">師子遊戲三昧；大地六種震動</span><span class="r">卷八</span></a></li>
+      <li><a href="day063/"><span class="d">第 63 天</span><span class="t">惡道生天；五道的四生</span><span class="r">卷八</span></a></li>
+      <li><a href="day064/"><span class="d">第 64 天</span><span class="t">盲者得視、狂者得正</span><span class="r">卷八</span></a></li>
+      <li><a href="day065/"><span class="d">第 65 天</span><span class="t">白象與阿羅漢；佛為病比丘洗身</span><span class="r">卷八</span></a></li>
+      <li><a href="day066/"><span class="d">第 66 天</span><span class="t">十善業道與第三禪之樂</span><span class="r">卷八</span></a></li>
+      <li><a href="day067/"><span class="d">第 67 天</span><span class="t">佛的九罪報是方便</span><span class="r">卷九</span></a></li>
+      <li><a href="day068/"><span class="d">第 68 天</span><span class="t">六種神力；淨居天與梵世天</span><span class="r">卷九</span></a></li>
+      <li><a href="day069/"><span class="d">第 69 天</span><span class="t">散華成臺；十方大會彼此相見</span><span class="r">卷九</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．十方諸菩薩來釋論</h2>
+    <ol class="ld-days">
+      <li><a href="day070/"><span class="d">第 70 天</span><span class="t">東方多寶世界寶積佛；只有一佛嗎</span><span class="r">卷九</span></a></li>
+      <li><a href="day071/"><span class="d">第 71 天</span><span class="t">四依；佛世難遇；有十方佛</span><span class="r">卷九</span></a></li>
+      <li><a href="day072/"><span class="d">第 72 天</span><span class="t">十方佛為什麼不來</span><span class="r">卷九</span></a></li>
+      <li><a href="day073/"><span class="d">第 73 天</span><span class="t">普明菩薩問佛；佛的三密</span><span class="r">卷九–十</span></a></li>
+      <li><a href="day074/"><span class="d">第 74 天</span><span class="t">三事無厭；女子入定，文殊喚不醒</span><span class="r">卷十</span></a></li>
+      <li><a href="day075/"><span class="d">第 75 天</span><span class="t">佛也愛福德；一心敬慎</span><span class="r">卷十</span></a></li>
+      <li><a href="day076/"><span class="d">第 76 天</span><span class="t">苦世出利智；普明率眾而來</span><span class="r">卷十</span></a></li>
+      <li><a href="day077/"><span class="d">第 77 天</span><span class="t">頭面禮足；問訊「少惱少患」</span><span class="r">卷十</span></a></li>
+      <li><a href="day078/"><span class="d">第 78 天</span><span class="t">釋迦佛供養東方諸佛；好堅樹</span><span class="r">卷十</span></a></li>
+      <li><a href="day079/"><span class="d">第 79 天</span><span class="t">如來的名號；十方菩薩來集</span><span class="r">卷十</span></a></li>
+      <li><a href="day080/"><span class="d">第 80 天</span><span class="t">方位不是實有；世界變成寶地</span><span class="r">卷十</span></a></li>
+      <li><a href="day081/"><span class="d">第 81 天</span><span class="t">譬如華積世界；天魔梵三主</span><span class="r">卷十</span></a></li>
+      <li><a href="day082/"><span class="d">第 82 天</span><span class="t">會眾：沙門婆羅門、乾闥婆、阿修羅</span><span class="r">卷十</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．舍利弗因緣</h2>
+    <ol class="ld-days">
+      <li><a href="day083/"><span class="d">第 83 天</span><span class="t">舍利弗：八歲登座；聞偈得道</span><span class="r">卷十一</span></a></li>
+      <li><a href="day084/"><span class="d">第 84 天</span><span class="t">須菩提觀空先禮佛；舍利的由來</span><span class="r">卷十一</span></a></li>
+      <li><a href="day085/"><span class="d">第 85 天</span><span class="t">一切種與一切法</span><span class="r">卷十一</span></a></li>
+      <li><a href="day086/"><span class="d">第 86 天</span><span class="t">舍利弗看不透一隻鴿子</span><span class="r">卷十一</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．檀波羅蜜義</h2>
+    <ol class="ld-days">
+      <li><a href="day087/"><span class="d">第 87 天</span><span class="t">什麼是般若波羅蜜</span><span class="r">卷十一</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．讚檀波羅蜜義</h2>
+    <ol class="ld-days">
+      <li><a href="day088/"><span class="d">第 88 天</span><span class="t">讚歎布施</span><span class="r">卷十一</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．檀相義</h2>
+    <ol class="ld-days">
+      <li><a href="day089/"><span class="d">第 89 天</span><span class="t">什麼是布施；淨施；布施與三十二相</span><span class="r">卷十一</span></a></li>
+      <li><a href="day090/"><span class="d">第 90 天</span><span class="t">畫師千那；世間檀與出世間檀</span><span class="r">卷十一</span></a></li>
+      <li><a href="day091/"><span class="d">第 91 天</span><span class="t">瓶水不下；內布施</span><span class="r">卷十一</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．檀波羅蜜法施義</h2>
+    <ol class="ld-days">
+      <li><a href="day092/"><span class="d">第 92 天</span><span class="t">法布施；口有異香的法師</span><span class="r">卷十一</span></a></li>
+      <li><a href="day093/"><span class="d">第 93 天</span><span class="t">法施勝於財施；什麼是到彼岸</span><span class="r">卷十一–十二</span></a></li>
+      <li><a href="day094/"><span class="d">第 94 天</span><span class="t">檀波羅蜜具足圓滿</span><span class="r">卷十二</span></a></li>
+      <li><a href="day095/"><span class="d">第 95 天</span><span class="t">六牙白象；三種施</span><span class="r">卷十二</span></a></li>
+      <li><a href="day096/"><span class="d">第 96 天</span><span class="t">施物為什麼不可得</span><span class="r">卷十二</span></a></li>
+      <li><a href="day097/"><span class="d">第 97 天</span><span class="t">我為什麼不可得；二鬼換身</span><span class="r">卷十二</span></a></li>
+      <li><a href="day098/"><span class="d">第 98 天</span><span class="t">神我常、無常、色、非色都說不通</span><span class="r">卷十二</span></a></li>
+      <li><a href="day099/"><span class="d">第 99 天</span><span class="t">無我也有解脫；布施生布施與戒</span><span class="r">卷十二</span></a></li>
+      <li><a href="day100/"><span class="d">第 100 天</span><span class="t">布施生持戒、忍辱；能施太子入海</span><span class="r">卷十二</span></a></li>
+      <li><a href="day101/"><span class="d">第 101 天</span><span class="t">如意寶珠；布施生禪定</span><span class="r">卷十二</span></a></li>
+      <li><a href="day102/"><span class="d">第 102 天</span><span class="t">喜見王入四禪；布施生般若</span><span class="r">卷十二</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．尸羅波羅蜜義</h2>
+    <ol class="ld-days">
+      <li><a href="day103/"><span class="d">第 103 天</span><span class="t">尸羅波羅蜜：戒是一切善法的住處</span><span class="r">卷十三</span></a></li>
+      <li><a href="day104/"><span class="d">第 104 天</span><span class="t">德瓶破了；破戒者如枯樹、霜蓮</span><span class="r">卷十三</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．戒相義</h2>
+    <ol class="ld-days">
+      <li><a href="day105/"><span class="d">第 105 天</span><span class="t">戒相：什麼是殺罪</span><span class="r">卷十三</span></a></li>
+      <li><a href="day106/"><span class="d">第 106 天</span><span class="t">殺罪最重；不偷盜</span><span class="r">卷十三</span></a></li>
+      <li><a href="day107/"><span class="d">第 107 天</span><span class="t">劫盜一樣是惡；不邪婬；不妄語</span><span class="r">卷十三</span></a></li>
+      <li><a href="day108/"><span class="d">第 108 天</span><span class="t">俱伽離謗聖；羅睺羅的洗足盆</span><span class="r">卷十三</span></a></li>
+      <li><a href="day109/"><span class="d">第 109 天</span><span class="t">飲酒三十五失；五種優婆塞</span><span class="r">卷十三</span></a></li>
+      <li><a href="day110/"><span class="d">第 110 天</span><span class="t">蜜塗苦藥；八關齋戒與五戒的受法</span><span class="r">卷十三</span></a></li>
+      <li><a href="day111/"><span class="d">第 111 天</span><span class="t">六齋日；一日的功勳</span><span class="r">卷十三</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．讚尸羅波羅蜜義</h2>
+    <ol class="ld-days">
+      <li><a href="day112/"><span class="d">第 112 天</span><span class="t">出家戒；蓮華色比丘尼</span><span class="r">卷十三</span></a></li>
+      <li><a href="day113/"><span class="d">第 113 天</span><span class="t">毒龍受剝皮；持戒生布施、忍辱</span><span class="r">卷十三–十四</span></a></li>
+      <li><a href="day114/"><span class="d">第 114 天</span><span class="t">刀車、野干、射箭；持戒生禪與智慧</span><span class="r">卷十四</span></a></li>
+      <li><a href="day115/"><span class="d">第 115 天</span><span class="t">罪與不罪都不可得</span><span class="r">卷十四</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．羼提波羅蜜義</h2>
+    <ol class="ld-days">
+      <li><a href="day116/"><span class="d">第 116 天</span><span class="t">忍辱；利養的瘡</span><span class="r">卷十四</span></a></li>
+      <li><a href="day117/"><span class="d">第 117 天</span><span class="t">魔女試佛；女色之難</span><span class="r">卷十四</span></a></li>
+      <li><a href="day118/"><span class="d">第 118 天</span><span class="t">羼提仙人；殺瞋心安穩</span><span class="r">卷十四</span></a></li>
+      <li><a href="day119/"><span class="d">第 119 天</span><span class="t">拘睒彌比丘之諍；醫生治鬼病</span><span class="r">卷十四</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．羼提波羅蜜法忍義</h2>
+    <ol class="ld-days">
+      <li><a href="day120/"><span class="d">第 120 天</span><span class="t">法忍：不二法門；魔的十軍</span><span class="r">卷十五</span></a></li>
+      <li><a href="day121/"><span class="d">第 121 天</span><span class="t">無脂肥羊；箭與十四難</span><span class="r">卷十五</span></a></li>
+      <li><a href="day122/"><span class="d">第 122 天</span><span class="t">諸法實相不可破壞</span><span class="r">卷十五</span></a></li>
+      <li><a href="day123/"><span class="d">第 123 天</span><span class="t">堅相會轉變；觀空而不著空</span><span class="r">卷十五</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．毘梨耶波羅蜜義</h2>
+    <ol class="ld-days">
+      <li><a href="day124/"><span class="d">第 124 天</span><span class="t">精進為什麼排第四</span><span class="r">卷十五</span></a></li>
+      <li><a href="day125/"><span class="d">第 125 天</span><span class="t">懈怠是最大的賊；擎油鉢</span><span class="r">卷十五</span></a></li>
+      <li><a href="day126/"><span class="d">第 126 天</span><span class="t">精進的相；被黏住的賈客主</span><span class="r">卷十六</span></a></li>
+      <li><a href="day127/"><span class="d">第 127 天</span><span class="t">五道輪轉；餓鬼與地獄</span><span class="r">卷十六</span></a></li>
+      <li><a href="day128/"><span class="d">第 128 天</span><span class="t">叫喚、熱、阿鼻地獄</span><span class="r">卷十六</span></a></li>
+      <li><a href="day129/"><span class="d">第 129 天</span><span class="t">其餘小地獄；見父母在獄</span><span class="r">卷十六</span></a></li>
+      <li><a href="day130/"><span class="d">第 130 天</span><span class="t">身精進與心精進；鹿王代母</span><span class="r">卷十六</span></a></li>
+      <li><a href="day131/"><span class="d">第 131 天</span><span class="t">人頭鹿；剝皮寫偈；雉鳥救火</span><span class="r">卷十六</span></a></li>
+      <li><a href="day132/"><span class="d">第 132 天</span><span class="t">揭穿不食五穀的梵志；不見精進的精進</span><span class="r">卷十六</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．禪波羅蜜</h2>
+    <ol class="ld-days">
+      <li><a href="day133/"><span class="d">第 133 天</span><span class="t">禪波羅蜜：靜處求定為了度眾生；呵五欲</span><span class="r">卷十七</span></a></li>
+      <li><a href="day134/"><span class="d">第 134 天</span><span class="t">呵色、聲、香、味、觸</span><span class="r">卷十七</span></a></li>
+      <li><a href="day135/"><span class="d">第 135 天</span><span class="t">耶輸陀羅懷胎六年；歡喜丸</span><span class="r">卷十七</span></a></li>
+      <li><a href="day136/"><span class="d">第 136 天</span><span class="t">扇陀騎在仙人頸上；呵貪欲蓋</span><span class="r">卷十七</span></a></li>
+      <li><a href="day137/"><span class="d">第 137 天</span><span class="t">除五蓋，行五法，入初禪</span><span class="r">卷十七</span></a></li>
+      <li><a href="day138/"><span class="d">第 138 天</span><span class="t">為何只說禪波羅蜜；覺與觀</span><span class="r">卷十七</span></a></li>
+      <li><a href="day139/"><span class="d">第 139 天</span><span class="t">三禪、四禪與四無色定</span><span class="r">卷十七</span></a></li>
+      <li><a href="day140/"><span class="d">第 140 天</span><span class="t">練禪、頂禪；盲人坐擁寶藏</span><span class="r">卷十七</span></a></li>
+      <li><a href="day141/"><span class="d">第 141 天</span><span class="t">頭上的鳥卵；超越三昧</span><span class="r">卷十七</span></a></li>
+      <li><a href="day142/"><span class="d">第 142 天</span><span class="t">得四禪以為證四果的比丘；五蓋即禪</span><span class="r">卷十七</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．般若波羅蜜</h2>
+    <ol class="ld-days">
+      <li><a href="day143/"><span class="d">第 143 天</span><span class="t">般若波羅蜜：暗室中的兩盞燈</span><span class="r">卷十八</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．般若相義</h2>
+    <ol class="ld-days">
+      <li><a href="day144/"><span class="d">第 144 天</span><span class="t">摩訶般若；落花悟道的國王；牛乳與驢乳</span><span class="r">卷十八</span></a></li>
+      <li><a href="day145/"><span class="d">第 145 天</span><span class="t">尺蠖；佛法三門</span><span class="r">卷十八</span></a></li>
+      <li><a href="day146/"><span class="d">第 146 天</span><span class="t">生空、法空；論力梵志</span><span class="r">卷十八</span></a></li>
+      <li><a href="day147/"><span class="d">第 147 天</span><span class="t">吃鹽的鄉下人；一相與種種相</span><span class="r">卷十八</span></a></li>
+      <li><a href="day148/"><span class="d">第 148 天</span><span class="t">無相也自滅；從一法到十九法</span><span class="r">卷十八</span></a></li>
+      <li><a href="day149/"><span class="d">第 149 天</span><span class="t">聲聞也有實相，為何不叫般若；梯與船</span><span class="r">卷十八</span></a></li>
+      <li><a href="day150/"><span class="d">第 150 天</span><span class="t">一度或數度都能生般若；美食惡食都有毒</span><span class="r">卷十八</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．三十七品義</h2>
+    <ol class="ld-days">
+      <li><a href="day151/"><span class="d">第 151 天</span><span class="t">三十七道品也是菩薩道；箭箭相拄</span><span class="r">卷十九</span></a></li>
+      <li><a href="day152/"><span class="d">第 152 天</span><span class="t">五種不淨；身是眾苦之源</span><span class="r">卷十九</span></a></li>
+      <li><a href="day153/"><span class="d">第 153 天</span><span class="t">樂受是苦；一斗蜜倒進大河</span><span class="r">卷十九</span></a></li>
+      <li><a href="day154/"><span class="d">第 154 天</span><span class="t">新衣第一天就在變舊；誰在使心</span><span class="r">卷十九</span></a></li>
+      <li><a href="day155/"><span class="d">第 155 天</span><span class="t">念處的阿毘曇分別</span><span class="r">卷十九</span></a></li>
+      <li><a href="day156/"><span class="d">第 156 天</span><span class="t">內外身；四正勤；如意足如鹽</span><span class="r">卷十九</span></a></li>
+      <li><a href="day157/"><span class="d">第 157 天</span><span class="t">五根五力、七覺支、八正道；五種邪命</span><span class="r">卷十九</span></a></li>
+      <li><a href="day158/"><span class="d">第 158 天</span><span class="t">大乘的四念處：身如兩輪車</span><span class="r">卷十九</span></a></li>
+      <li><a href="day159/"><span class="d">第 159 天</span><span class="t">菩薩的五根、五力、七覺支</span><span class="r">卷十九</span></a></li>
+      <li><a href="day160/"><span class="d">第 160 天</span><span class="t">菩薩的八聖道；去時無去</span><span class="r">卷十九</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．三三昧義</h2>
+    <ol class="ld-days">
+      <li><a href="day161/"><span class="d">第 161 天</span><span class="t">涅槃城三門；六隻狗生不出獅子</span><span class="r">卷二十</span></a></li>
+      <li><a href="day162/"><span class="d">第 162 天</span><span class="t">三昧如王；入城只走一門</span><span class="r">卷二十</span></a></li>
+      <li><a href="day163/"><span class="d">第 163 天</span><span class="t">三門對三種人；四禪；以毒攻毒</span><span class="r">卷二十</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．四無量義</h2>
+    <ol class="ld-days">
+      <li><a href="day164/"><span class="d">第 164 天</span><span class="t">四無量心；淨水珠放進濁水</span><span class="r">卷二十</span></a></li>
+      <li><a href="day165/"><span class="d">第 165 天</span><span class="t">慈的三緣；先給寶物，再教做生意</span><span class="r">卷二十</span></a></li>
+      <li><a href="day166/"><span class="d">第 166 天</span><span class="t">為何還要捨心；七天的閻浮提王</span><span class="r">卷二十</span></a></li>
+      <li><a href="day167/"><span class="d">第 167 天</span><span class="t">慈的五種功德；四無量各通何處</span><span class="r">卷二十</span></a></li>
+      <li><a href="day168/"><span class="d">第 168 天</span><span class="t">超過三種色想；四無色的分別</span><span class="r">卷二十</span></a></li>
+      <li><a href="day169/"><span class="d">第 169 天</span><span class="t">四無色由誰來斷；無色也是空</span><span class="r">卷二十</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．八背捨義</h2>
+    <ol class="ld-days">
+      <li><a href="day170/"><span class="d">第 170 天</span><span class="t">八背捨；白骨放光</span><span class="r">卷二十一</span></a></li>
+      <li><a href="day171/"><span class="d">第 171 天</span><span class="t">八勝處、十一切處、九次第定</span><span class="r">卷二十一</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．九相義</h2>
+    <ol class="ld-days">
+      <li><a href="day172/"><span class="d">第 172 天</span><span class="t">九相：從剛死到燒成灰</span><span class="r">卷二十一</span></a></li>
+      <li><a href="day173/"><span class="d">第 173 天</span><span class="t">九相如綁賊，十想如斬殺</span><span class="r">卷二十一</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．八念義</h2>
+    <ol class="ld-days">
+      <li><a href="day174/"><span class="d">第 174 天</span><span class="t">八念除恐怖；佛的十號</span><span class="r">卷二十一</span></a></li>
+      <li><a href="day175/"><span class="d">第 175 天</span><span class="t">念佛的身相、戒、定、慧</span><span class="r">卷二十一</span></a></li>
+      <li><a href="day176/"><span class="d">第 176 天</span><span class="t">看到地濕樹折，就知夜裡雨大</span><span class="r">卷二十一–二十二</span></a></li>
+      <li><a href="day177/"><span class="d">第 177 天</span><span class="t">三法印</span><span class="r">卷二十二</span></a></li>
+      <li><a href="day178/"><span class="d">第 178 天</span><span class="t">無常就是空；佛說的話</span><span class="r">卷二十二</span></a></li>
+      <li><a href="day179/"><span class="d">第 179 天</span><span class="t">僧是無上福田</span><span class="r">卷二十二</span></a></li>
+      <li><a href="day180/"><span class="d">第 180 天</span><span class="t">沙彌變老人</span><span class="r">卷二十二</span></a></li>
+      <li><a href="day181/"><span class="d">第 181 天</span><span class="t">佛寶與僧寶福德一樣；念戒</span><span class="r">卷二十二</span></a></li>
+      <li><a href="day182/"><span class="d">第 182 天</span><span class="t">八聖道的次第；把金子丟進水裡</span><span class="r">卷二十二</span></a></li>
+      <li><a href="day183/"><span class="d">第 183 天</span><span class="t">法施隨病給藥；念天、念死</span><span class="r">卷二十二</span></a></li>
+      <li><a href="day184/"><span class="d">第 184 天</span><span class="t">出息不望入；八念的次第</span><span class="r">卷二十二</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．十想釋論</h2>
+    <ol class="ld-days">
+      <li><a href="day185/"><span class="d">第 185 天</span><span class="t">十想；無常想</span><span class="r">卷二十三</span></a></li>
+      <li><a href="day186/"><span class="d">第 186 天</span><span class="t">第二支箭；無我想</span><span class="r">卷二十三</span></a></li>
+      <li><a href="day187/"><span class="d">第 187 天</span><span class="t">無常、苦、無我三想；食不淨想</span><span class="r">卷二十三</span></a></li>
+      <li><a href="day188/"><span class="d">第 188 天</span><span class="t">世間沒有一處可樂；斷想、離想、盡想</span><span class="r">卷二十三</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．十一智釋論</h2>
+    <ol class="ld-days">
+      <li><a href="day189/"><span class="d">第 189 天</span><span class="t">十一智</span><span class="r">卷二十三</span></a></li>
+      <li><a href="day190/"><span class="d">第 190 天</span><span class="t">十智流入如實智；三種三昧</span><span class="r">卷二十三</span></a></li>
+      <li><a href="day191/"><span class="d">第 191 天</span><span class="t">三根：未知當知、已知、具知</span><span class="r">卷二十三</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．十力釋論</h2>
+    <ol class="ld-days">
+      <li><a href="day192/"><span class="d">第 192 天</span><span class="t">小醫與大醫；佛的十力</span><span class="r">卷二十四</span></a></li>
+      <li><a href="day193/"><span class="d">第 193 天</span><span class="t">為何說十力；十力夠用來度人</span><span class="r">卷二十四</span></a></li>
+      <li><a href="day194/"><span class="d">第 194 天</span><span class="t">處非處力；業報智力</span><span class="r">卷二十四</span></a></li>
+      <li><a href="day195/"><span class="d">第 195 天</span><span class="t">業如債主隨人；行惡的人生好處</span><span class="r">卷二十四</span></a></li>
+      <li><a href="day196/"><span class="d">第 196 天</span><span class="t">臨終一念勝過百年；禪定力、根力、欲力</span><span class="r">卷二十四</span></a></li>
+      <li><a href="day197/"><span class="d">第 197 天</span><span class="t">性力、至處道力、宿命力</span><span class="r">卷二十四</span></a></li>
+      <li><a href="day198/"><span class="d">第 198 天</span><span class="t">天眼與漏盡；佛為何自說十力</span><span class="r">卷二十四</span></a></li>
+    </ol>
+    <h2 class="ld-juan">序品第一．四無畏義</h2>
+    <ol class="ld-days">
+      <li><a href="day199/"><span class="d">第 199 天</span><span class="t">四無所畏；太陽出來螢火蟲就不亮了</span><span class="r">卷二十五</span></a></li>
+      <li><a href="day200/"><span class="d">第 200 天</span><span class="t">力與無畏；佛在世間法中也無所畏</span><span class="r">卷二十五</span></a></li>
+    </ol>
+    <p class="ld-license">原文：龍樹菩薩造、後秦鳩摩羅什譯《大智度論》一百卷（T25n1509），依 CBETA 電子佛典 XML 原檔一字不改（標點為 CBETA 新式標點），〔　〕內為大正藏行號。CBETA 以 CC BY-NC-SA 4.0 授權非營利使用。白話、大意與註解為讀書會研讀用的自撰整理；對照《大品般若經》、《大毘婆沙論》、《俱舍論》等處會註明出處，不確定的地方標「存疑」。以原文為準。本頁同樣以 CC BY-NC-SA 4.0 分享。</p>
+  </div></main>
+  <script>
+  (function(){
+    var root=document.documentElement,FK='dz-fs',v=1;
+    try{v=parseFloat(localStorage.getItem(FK))||1}catch(e){}
+    function set(x){v=Math.min(1.5,Math.max(.85,Math.round(x*100)/100));root.style.setProperty('--ld-fs',v);try{localStorage.setItem(FK,v)}catch(e){}}
+    set(v);
+    var tb=document.querySelector('.topbar'),tl=document.querySelector('.ld-tools');
+    function pin(){if(tb&&tl&&getComputedStyle(tb).position!=='static')tl.style.top=tb.getBoundingClientRect().height+'px'}
+    pin();window.addEventListener('resize',pin);
+    document.getElementById('fsDown').onclick=function(){set(v-.1)};
+    document.getElementById('fsUp').onclick=function(){set(v+.1)};
+    function off(){return (tl?(parseFloat(tl.style.top)||0)+tl.offsetHeight:0)+12}
+    var m=location.pathname.match(/day(\d+)\/?$/),last=null;
+    try{if(m)localStorage.setItem('dz-last',m[1]);last=localStorage.getItem('dz-last')}catch(e){}
+    var go=document.getElementById('ldResume');
+    if(go&&last&&!m){var a=document.querySelector('a[href="day'+last+'/"]');
+      if(a){var ps=null;try{ps=localStorage.getItem('dz-pos-'+last)}catch(e){}
+        var sec=ps&&/^p\d+$/.test(ps)&&ps!=='p1';
+        go.href='day'+last+'/'+(ps&&ps!=='p1'?'#'+ps:'');
+        go.querySelector('b').textContent='第 '+(+last)+' 天'+(sec?' §'+ps.slice(1):(ps==='ldQuiz'?' 自我檢測':(ps==='ldFocus'?' 今日重點':'')));
+        go.hidden=false;a.classList.add('cur')}}
+    if(m){var PK='dz-pos-'+m[1],rows=[].slice.call(document.querySelectorAll('.ld-row,#ldFocus,#ldQuiz')),tm=null,pill=null,y0=0;
+      function cur(){var y=off()+60,c=null;for(var i=0;i<rows.length;i++){if(rows[i].getBoundingClientRect().top<=y)c=rows[i];else break}return c}
+      window.addEventListener('scroll',function(){clearTimeout(tm);tm=setTimeout(function(){var c=cur();try{if(c)localStorage.setItem(PK,c.id)}catch(e){}},500);
+        if(pill&&Math.abs(scrollY-y0)>400){pill.remove();pill=null}},{passive:true});
+      var sv=null;try{sv=localStorage.getItem(PK)}catch(e){}
+      var el=sv&&document.getElementById(sv);
+      if(location.hash){var h=document.getElementById(location.hash.slice(1));
+        if(h)setTimeout(function(){window.scrollTo({top:h.getBoundingClientRect().top+scrollY-off(),behavior:'instant'})},0)}
+      else if(el&&sv!=='p1'){pill=document.createElement('button');pill.type='button';pill.className='ld-pill';
+        var ln=el.querySelector('.ln');
+        pill.innerHTML=(sv==='ldQuiz'?'上次讀到：自我檢測':(sv==='ldFocus'?'上次讀到：今日重點':'上次讀到 §'+sv.slice(1)+(ln?'　'+ln.textContent:'')))+'　→<small>點這裡接著讀</small>';
+        pill.onclick=function(){window.scrollTo({top:el.getBoundingClientRect().top+scrollY-off(),behavior:'instant'});pill.remove();pill=null};
+        document.body.appendChild(pill);y0=scrollY}}
+    var qz=document.getElementById('ldQuiz');
+    if(qz){var qs=qz.querySelectorAll('.qz');
+      qs.forEach(function(f){var ans=+f.dataset.ans,bs=f.querySelectorAll('button');
+        bs.forEach(function(b,i){b.onclick=function(){bs.forEach(function(x){x.disabled=true});
+          bs[ans].classList.add('ok');if(i!==ans)b.classList.add('ng');f.querySelector('.qz-why').hidden=false}})});
+      qz.querySelector('.qz-reset').onclick=function(){qs.forEach(function(f){f.querySelectorAll('button').forEach(function(b){b.disabled=false;b.classList.remove('ok','ng')});
+        f.querySelector('.qz-why').hidden=true});window.scrollTo({top:qz.getBoundingClientRect().top+scrollY-off(),behavior:'instant'})}}
+  })();
+  </script>
+  <script src="/assets/js/site.js"></script>
+</body>
+</html>
