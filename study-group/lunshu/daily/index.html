@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="icon" type="image/png" sizes="32x32" href="/study-group/kosha/icons/kosa-32.png">
+  <link rel="icon" type="image/svg+xml" href="/study-group/kosha/icons/kosa.svg">
+  <link rel="apple-touch-icon" href="/study-group/kosha/icons/kosa-180.png">
+  <link rel="manifest" href="/study-group/lunshu/daily/manifest.webmanifest">
+  <meta name="theme-color" content="#6b4a2b">
+  <meta name="apple-mobile-web-app-title" content="論疏部每日讀">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <title>論疏部每日閱讀 · 如意精舍</title>
+  <meta name="description" content="大正藏論疏部（含律疏部菩薩戒五疏）依次讀：菩薩戒疏、般若法華遺教論疏、俱舍論疏、三論疏、瑜伽唯識因明疏、起信論疏。每天一段，附白話、名相解釋、註解與自我檢測。">
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+  :root{--ld-ink:#24211d;--ld-muted:#6c6256;--ld-line:#e4dccf;--ld-paper:#fbf9f5;--ld-card:#fff;--ld-wash:#f5efe5;
+    --ld-accent:#8a5a14;--ld-leaf:#4f7460;--ld-font:'PingFang TC','Apple LiGothic Medium','Microsoft JhengHei',sans-serif;--ld-fs:1}
+  body{background:var(--ld-paper);color:var(--ld-ink);font-family:var(--ld-font)}
+  .ld-wrap{width:min(1120px,100%);margin:0 auto;padding:0 16px}
+  .ld-hero{padding:26px 0 22px;border-bottom:1px solid var(--ld-line);
+    background:radial-gradient(circle at 10% 0%,rgba(154,106,30,.13),transparent 42%),linear-gradient(160deg,rgba(79,116,96,.08),transparent 60%)}
+  .ld-crumb{font-size:.9rem;color:var(--ld-muted);display:flex;flex-wrap:wrap;gap:6px}
+  .ld-crumb a{color:var(--ld-muted)}
+  .ld-kicker{margin:14px 0 6px;color:var(--ld-leaf);font-weight:700;letter-spacing:.04em;font-size:1rem}
+  .ld-hero h1{margin:0;font-size:clamp(1.7rem,6vw,2.7rem);line-height:1.3;font-weight:800}
+  .ld-meta{margin:10px 0 0;color:var(--ld-muted);font-size:1rem}
+  .ld-lead{margin:14px 0 0;font-size:calc(1.12rem*var(--ld-fs));line-height:1.85;max-width:820px}
+  .ld-tools{position:sticky;top:0;z-index:20;background:rgba(251,249,245,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--ld-line)}
+  .ld-tools .ld-wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:6px;padding-bottom:6px}
+  .ld-tools span{color:var(--ld-muted);font-size:.95rem}
+  .ld-tools a{color:var(--ld-leaf);font-weight:700;text-decoration:none;font-size:.95rem;display:inline-flex;align-items:center;min-height:44px}
+  .ld-fsbtns{display:flex;gap:8px}
+  .ld-fsbtns button{font:inherit;font-size:1rem;min-width:48px;min-height:44px;border:1px solid var(--ld-line);border-radius:10px;background:#fff;color:var(--ld-ink);cursor:pointer}
+  main.ld-main{padding:18px 0 70px}
+  .ld-row{margin:0 0 22px;background:var(--ld-card);border:1px solid var(--ld-line);border-radius:14px;overflow:hidden;box-shadow:0 4px 18px rgba(40,30,20,.05)}
+  .ld-pair{display:grid;grid-template-columns:1fr}
+  .ld-src,.ld-plain{padding:18px 18px 16px}
+  .ld-src{background:var(--ld-wash)}
+  .ld-label{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px;font-size:.9rem;color:var(--ld-muted);font-weight:600;letter-spacing:.03em}
+  .ld-label .ln{font-variant-numeric:tabular-nums}
+  .ld-src p{margin:0 0 .6em;font-size:calc(1.26rem*var(--ld-fs));line-height:1.95;letter-spacing:.02em}
+  .ld-src p:last-child{margin-bottom:0}
+  .ld-verse{margin:.2em 0 .8em;padding:8px 0 8px 12px;border-left:3px solid rgba(154,106,30,.45)}
+  .ld-verse:last-child{margin-bottom:0}
+  .ld-verse span{display:block;font-size:calc(1.26rem*var(--ld-fs));line-height:1.9;letter-spacing:.02em;color:#4a3410}
+  .ld-verse i{font-style:normal;display:inline-block;white-space:nowrap}
+  .ld-verse i+i{margin-left:.8em}
+  .ld-src .ld-pinhead{margin:0 0 .7em;font-weight:800;color:var(--ld-accent);letter-spacing:.12em}
+  .ld-plain h2{margin:0 0 8px;font-size:calc(1.12rem*var(--ld-fs));color:var(--ld-accent)}
+  .ld-plain p{margin:0;font-size:calc(1.16rem*var(--ld-fs));line-height:1.9}
+  .ld-notes{border-top:1px dashed var(--ld-line);padding:4px 18px 12px}
+  .ld-notes summary{list-style:none;cursor:pointer;padding:12px 0;color:var(--ld-accent);font-weight:700;font-size:1.02rem;display:flex;align-items:center;gap:8px;min-height:44px}
+  .ld-notes summary::-webkit-details-marker{display:none}
+  .ld-notes summary::before{content:"▸";transition:transform .2s}
+  .ld-notes[open] summary::before{transform:rotate(90deg)}
+  .ld-note{margin:2px 0 14px}
+  .ld-note h3{margin:0 0 4px;font-size:calc(1.06rem*var(--ld-fs))}
+  .ld-note p{margin:0;font-size:calc(1.04rem*var(--ld-fs));line-height:1.85;color:#38322b}
+  .ld-box{margin:26px 0 0;padding:20px;border-radius:14px;background:var(--ld-card);border:1px solid var(--ld-line);font-size:calc(1.05rem*var(--ld-fs));line-height:1.85}
+  .ld-box h2{margin:0 0 8px;font-size:1.2rem}
+  .ld-focus{border-left:4px solid var(--ld-accent)}
+  .ld-focus ol{margin:0;padding-left:1.3em}
+  .ld-focus h2+ol+h2{margin-top:16px}
+  .ld-quiz{line-height:1.75}
+  .ld-quiz .qz-sub{margin:0 0 14px;color:var(--ld-muted);font-size:.9em}
+  .qz{border:0;margin:0 0 22px;padding:0;min-width:0}
+  .qz legend{font-weight:700;margin-bottom:8px;padding:0}
+  .qz-opts{display:grid;gap:8px}
+  .qz-opts button{display:block;width:100%;text-align:left;min-height:48px;padding:10px 14px;border-radius:10px;border:1px solid var(--ld-line);background:#fff;color:var(--ld-ink);font:inherit;line-height:1.6;cursor:pointer}
+  .qz-opts button[disabled]{cursor:default}
+  .qz-opts button.ok{border-color:var(--ld-leaf);background:#e9f2ec}
+  .qz-opts button.ng{border-color:#b5523b;background:#f8e9e5}
+  .qz-opts button.ok::before{content:'✓ ';color:var(--ld-leaf);font-weight:700}
+  .qz-opts button.ng::before{content:'✗ ';color:#b5523b;font-weight:700}
+  .qz-why{margin:10px 0 0;padding:10px 14px;border-radius:10px;background:var(--ld-wash);font-size:.95em}
+  .qz-reset{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--ld-line);background:#fff;font:inherit;cursor:pointer}
+  .ld-daynav{display:flex;justify-content:space-between;gap:10px;margin-top:18px}
+  .ld-daynav a{flex:1;min-height:52px;display:flex;flex-direction:column;justify-content:center;padding:8px 14px;border-radius:12px;border:1px solid var(--ld-line);background:#fff;color:var(--ld-ink);text-decoration:none;line-height:1.4}
+  .ld-daynav a small{color:var(--ld-muted)}
+  .ld-daynav a.nx{text-align:right}
+  .ld-license{margin-top:22px;font-size:.9rem;color:var(--ld-muted);line-height:1.7}
+  .ld-row,#ldFocus,#ldQuiz{scroll-margin-top:130px}
+  .ld-pill{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));width:max-content;max-width:calc(100% - 32px);transform:translateX(-50%);z-index:40;
+    min-height:48px;padding:10px 20px;border:0;border-radius:999px;background:var(--ld-leaf);color:#fff;font:inherit;font-weight:700;font-size:1rem;line-height:1.4;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.22);cursor:pointer}
+  .ld-pill small{display:block;font-weight:400;font-size:.82em;opacity:.9}
+  .ld-juan{margin:26px 0 10px;font-size:1.1rem;color:var(--ld-accent)}
+  .ld-juan:first-child{margin-top:6px}
+  .ld-days{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .ld-days a{display:grid;gap:3px;padding:14px 18px;border-radius:14px;background:var(--ld-card);border:1px solid var(--ld-line);color:var(--ld-ink);text-decoration:none;font-size:calc(1.05rem*var(--ld-fs))}
+  .ld-days .d{color:var(--ld-accent);font-weight:700;font-size:.9em}
+  .ld-days .t{font-weight:700;font-size:1.1em;line-height:1.45}
+  .ld-days .r{color:var(--ld-muted);font-size:.85em}
+  .ld-days a.cur{border-color:var(--ld-leaf);box-shadow:0 0 0 2px rgba(79,116,96,.25)}
+  .ld-resume{display:inline-flex;align-items:center;min-height:48px;margin-top:16px;padding:0 20px;border-radius:999px;background:var(--ld-leaf);color:#fff;text-decoration:none;font-weight:700}
+  .ld-resume[hidden]{display:none}
+  .ag-sutta{margin:30px 0 14px;padding:18px 20px;border-radius:14px;background:linear-gradient(160deg,rgba(79,116,96,.10),rgba(154,106,30,.06));border:1px solid var(--ld-line)}
+  .ag-sutta:first-child{margin-top:4px}
+  .ag-no{margin:0;color:var(--ld-leaf);font-weight:700;font-size:.95rem;letter-spacing:.03em}
+  .ag-sutta h2{margin:4px 0 8px;font-size:calc(1.35rem*var(--ld-fs));color:var(--ld-ink)}
+  .ag-gist{margin:0;font-size:calc(1.1rem*var(--ld-fs));line-height:1.85}
+  .ag-gist b{color:var(--ld-accent)}
+  .ag-par{margin:8px 0 0;font-size:.92rem;color:var(--ld-muted);line-height:1.7}
+  .ag-par a{color:var(--ld-leaf)}
+  .ag-end{margin:-8px 0 22px;text-align:right;color:var(--ld-muted);font-size:.9rem}
+  .jt-care{margin:10px 0 0;padding:10px 14px;border-left:4px solid var(--ld-accent);background:rgba(154,106,30,.07);border-radius:8px;font-size:.95rem;line-height:1.75}
+  .jt-care b{color:var(--ld-accent)}
+  .ag-hb{margin:8px 0 0;font-size:.92rem;color:var(--ld-muted);line-height:1.7}
+  @media(min-width:900px){
+    .ld-pair{grid-template-columns:1fr 1fr}
+    .ld-src{border-right:1px solid var(--ld-line)}
+    .ld-src,.ld-plain{padding:22px 24px}
+    .ld-notes{padding:4px 24px 14px}
+    .ld-hero{padding:40px 0 30px}
+  }
+  </style>
+</head>
+<body>
+  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><img class="brand-logo" src="/assets/img/ruyi-logo.png" alt="如意精舍" width="42" height="42"><span>如意精舍<small>RU-YI MEDITATION</small></span></a><nav class="nav"><a href="/">首頁</a><a href="/bhikkhuni/">法師簡介</a><a href="/study-group/" class="active">讀書會</a><a href="/news/">法會資訊</a><a href="/videos/">影音</a><a href="/column/">專欄</a><a href="/learn/">學習園地</a></nav></div></header>
+  <section class="ld-hero"><div class="ld-wrap">
+    <div class="ld-crumb"><a href="/">首頁</a><span>›</span><a href="/study-group/">讀書會</a><span>›</span><span>論疏部每日閱讀</span></div>
+    <p class="ld-kicker">論疏部．每日閱讀</p>
+    <h1>中國與新羅祖師的論疏．每日一讀</h1>
+    <p class="ld-lead">大正藏第四十到四十四冊的論疏部，是隋唐以來中國、新羅的祖師為印度論典寫的註解。我們分六組讀：第零組先讀律疏部裡在家人也能讀的菩薩戒五疏（智顗、明曠、法藏、義寂、太賢解《梵網經》與《菩薩地持》戒本）；第一組讀《金剛般若論》、《法華論》、《遺教經論》的疏；第二組讀《俱舍論》的三家疏（普光《記》、法寶《疏》、圓暉《頌疏》）；第三組讀吉藏、法藏的三論疏；第四組讀遁倫《瑜伽論記》、窺基《略纂》、唯識三疏（樞要、了義燈、演祕）、《二十論述記》與因明諸疏；第五組讀《大乘起信論》的八家疏。全部約 3,282 天。往生論註、中觀論疏、成唯識論述記、辯中邊論述記、百法論解與論疏，由淨土、中觀、唯識各系列讀，這裡不重複。每天約一千二百字原文（CBETA，附大正藏行號），逐句附白話與註解；名相第一次出現時，用白話解釋並附梵文與英文。疏家立場不同（天台與華嚴、法相宗的窺基與西明圓測、俱舍的普光與法寶），註解會點出來。菩薩戒的段落，受戒、犯戒與懺悔的實際做法，請教法師。每天最後是今日重點、明天預告與五題自我檢測。目前已完成第 1–107 天。同一支手機或電腦會記住你讀到哪一天，下次打開這一頁，按「接著讀」就能回到上次的地方。</p>
+    <a id="ldResume" class="ld-resume" href="#" hidden>接著讀　<b></b>　→</a>
+  </div></section>
+  <div class="ld-tools"><div class="ld-wrap"><span>共 107 天</span><div class="ld-fsbtns"><button type="button" id="fsDown" aria-label="字縮小">A－</button><button type="button" id="fsUp" aria-label="字放大">A＋</button></div></div></div>
+  <main class="ld-main"><div class="ld-wrap">
+    <h2 class="ld-juan" style="border-bottom:2px solid #6b4a2b">第零組　菩薩戒疏</h2>
+    <h2 class="ld-juan">菩薩戒義疏<small>　隋．智顗說，灌頂記</small></h2>
+    <ol class="ld-days">
+      <li><a href="day0001/"><span class="d">第 1 天</span><span class="t">菩薩戒是行善的第一章：智顗《菩薩戒義疏》開卷</span><span class="r">卷上（1／10）</span></a></li>
+      <li><a href="day0002/"><span class="d">第 2 天</span><span class="t">四教的菩薩：三藏菩薩與通教十地</span><span class="r">卷上（2／10）</span></a></li>
+      <li><a href="day0003/"><span class="d">第 3 天</span><span class="t">別教五十二位與圓教五品</span><span class="r">卷上（3／10）</span></a></li>
+      <li><a href="day0004/"><span class="d">第 4 天</span><span class="t">圓教後位與「戒體」之爭：有沒有無作</span><span class="r">卷上（4／10）</span></a></li>
+      <li><a href="day0005/"><span class="d">第 5 天</span><span class="t">心法戒與受世教戒，戒體的興廢，止善與行善</span><span class="r">卷上（5／10）</span></a></li>
+      <li><a href="day0006/"><span class="d">第 6 天</span><span class="t">誰能受菩薩戒、從誰受、怎麼受</span><span class="r">卷上（6／10）</span></a></li>
+      <li><a href="day0007/"><span class="d">第 7 天</span><span class="t">《地持》本、高昌本、《瓔珞》本：三種受戒法</span><span class="r">卷上（7／10）</span></a></li>
+      <li><a href="day0008/"><span class="d">第 8 天</span><span class="t">解經題：梵網、心地、盧舍那；為何一時頓制</span><span class="r">卷上（8／10）</span></a></li>
+      <li><a href="day0009/"><span class="d">第 9 天</span><span class="t">序偈：盧舍那坐蓮華臺，戒如明日月</span><span class="r">卷上（9／10）</span></a></li>
+      <li><a href="day0010/"><span class="d">第 10 天</span><span class="t">序分結束；十重之始：殺戒</span><span class="r">卷上（10／10）；卷下（1／11）</span></a></li>
+      <li><a href="day0011/"><span class="d">第 11 天</span><span class="t">殺戒的戒相：三品眾生、通心隔心、命根；盜戒</span><span class="r">卷下（2／11）</span></a></li>
+      <li><a href="day0012/"><span class="d">第 12 天</span><span class="t">婬戒、妄語戒、酤酒戒</span><span class="r">卷下（3／11）</span></a></li>
+      <li><a href="day0013/"><span class="d">第 13 天</span><span class="t">說過、自讚毀他、慳惜加毀、瞋不受悔</span><span class="r">卷下（4／11）</span></a></li>
+      <li><a href="day0014/"><span class="d">第 14 天</span><span class="t">謗三寶戒與邪見的四品；十重總結；輕戒第一、二條</span><span class="r">卷下（5／11）</span></a></li>
+      <li><a href="day0015/"><span class="d">第 15 天</span><span class="t">食肉、五辛、教悔、請法、聽法、背大、看病、殺具、國使</span><span class="r">卷下（6／11）</span></a></li>
+      <li><a href="day0016/"><span class="d">第 16 天</span><span class="t">販賣、謗毀、放火、僻教、倒說、恃勢、無解作師、兩舌、放救</span><span class="r">卷下（7／11）</span></a></li>
+      <li><a href="day0017/"><span class="d">第 17 天</span><span class="t">瞋打報仇、憍慢、不習學佛、知眾、利養、別請</span><span class="r">卷下（8／11）</span></a></li>
+      <li><a href="day0018/"><span class="d">第 18 天</span><span class="t">別請僧、邪命、六齋日、救贖、損害、邪業、小乘、發願</span><span class="r">卷下（9／11）</span></a></li>
+      <li><a href="day0019/"><span class="d">第 19 天</span><span class="t">發誓、頭陀遊行、次序、福慧、受戒、作師、說戒、受施</span><span class="r">卷下（10／11）</span></a></li>
+      <li><a href="day0020/"><span class="d">第 20 天</span><span class="t">最後五條輕戒與流通：佛佛授手</span><span class="r">卷下（11／11）</span></a></li>
+    </ol>
+    <h2 class="ld-juan">天台菩薩戒疏<small>　唐．明曠刪補</small></h2>
+    <ol class="ld-days">
+      <li><a href="day0021/"><span class="d">第 21 天</span><span class="t">明曠《天台菩薩戒疏》：以天台為宗骨</span><span class="r">卷上（1／12）</span></a></li>
+      <li><a href="day0022/"><span class="d">第 22 天</span><span class="t">宗用、四教五時、十二門受戒</span><span class="r">卷上（2／12）</span></a></li>
+      <li><a href="day0023/"><span class="d">第 23 天</span><span class="t">受戒十二門（一）：開悟、三歸、請師、懺悔</span><span class="r">卷上（3／12）</span></a></li>
+      <li><a href="day0024/"><span class="d">第 24 天</span><span class="t">受戒十二門（二）：發心、問遮、授戒、證明、現相、說十重</span><span class="r">卷上（4／12）</span></a></li>
+      <li><a href="day0025/"><span class="d">第 25 天</span><span class="t">發廣願、傳譯、料簡</span><span class="r">卷上（5／12）</span></a></li>
+      <li><a href="day0026/"><span class="d">第 26 天</span><span class="t">隨文解釋：三段科判；舍那為本、釋迦為迹</span><span class="r">卷上（6／12）</span></a></li>
+      <li><a href="day0027/"><span class="d">第 27 天</span><span class="t">傳戒給菩薩與眾生；孝名為戒</span><span class="r">卷上（7／12）</span></a></li>
+      <li><a href="day0028/"><span class="d">第 28 天</span><span class="t">集眾、乘戒緩急；十信與大車十喻</span><span class="r">卷上（8／12）</span></a></li>
+      <li><a href="day0029/"><span class="d">第 29 天</span><span class="t">十長養、十金剛、十地；戒光非青非黃；誰能受戒</span><span class="r">卷上（9／12）</span></a></li>
+      <li><a href="day0030/"><span class="d">第 30 天</span><span class="t">十重之一殺戒、之二盜戒</span><span class="r">卷上（10／12）</span></a></li>
+      <li><a href="day0031/"><span class="d">第 31 天</span><span class="t">十重之三至六：婬、大妄語、酤酒、說四眾過</span><span class="r">卷上（11／12）</span></a></li>
+      <li><a href="day0032/"><span class="d">第 32 天</span><span class="t">十重之七至十；十重結勸</span><span class="r">卷上（12／12）</span></a></li>
+      <li><a href="day0033/"><span class="d">第 33 天</span><span class="t">四十八輕之一至六：敬師、飲酒、食肉、五辛、教懺、請法</span><span class="r">卷中（1／7）</span></a></li>
+      <li><a href="day0034/"><span class="d">第 34 天</span><span class="t">輕戒之七至十三：聽法、背大、看病、殺具、國使、販賣、謗毀</span><span class="r">卷中（2／7）</span></a></li>
+      <li><a href="day0035/"><span class="d">第 35 天</span><span class="t">輕戒之十四至十八：放火、違宗、倒說、恃勢、無知為師</span><span class="r">卷中（3／7）</span></a></li>
+      <li><a href="day0036/"><span class="d">第 36 天</span><span class="t">輕戒之十九至二十三：離間、救生、報仇、慢師、自誓受戒</span><span class="r">卷中（4／7）</span></a></li>
+      <li><a href="day0037/"><span class="d">第 37 天</span><span class="t">輕戒之二十四至二十八：捨真集偽、和眾、待賓、別請</span><span class="r">卷中（5／7）</span></a></li>
+      <li><a href="day0038/"><span class="d">第 38 天</span><span class="t">輕戒之二十九至三十一：邪命、媒嫁、救贖；六齋日</span><span class="r">卷中（6／7）</span></a></li>
+      <li><a href="day0039/"><span class="d">第 39 天</span><span class="t">輕戒之三十二至三十五：損害、惡作、小乘、十願</span><span class="r">卷中（7／7）</span></a></li>
+      <li><a href="day0040/"><span class="d">第 40 天</span><span class="t">輕戒之三十六、三十七：十三大誓、頭陀與安居</span><span class="r">卷下（1／7）</span></a></li>
+      <li><a href="day0041/"><span class="d">第 41 天</span><span class="t">十八種物、菩薩布薩儀、難處、座次</span><span class="r">卷下（2／7）</span></a></li>
+      <li><a href="day0042/"><span class="d">第 42 天</span><span class="t">輕戒之三十九、四十：講經利生、受戒不擇人</span><span class="r">卷下（3／7）</span></a></li>
+      <li><a href="day0043/"><span class="d">第 43 天</span><span class="t">輕戒之四十一：為利作師；性罪遮罪、懺悔、階位、十禪支</span><span class="r">卷下（4／7）</span></a></li>
+      <li><a href="day0044/"><span class="d">第 44 天</span><span class="t">輕戒之四十二至四十五：為惡人說戒、毀禁、敬經、化眾生</span><span class="r">卷下（5／7）</span></a></li>
+      <li><a href="day0045/"><span class="d">第 45 天</span><span class="t">輕戒之四十六至四十八；全經流通</span><span class="r">卷下（6／7）</span></a></li>
+      <li><a href="day0046/"><span class="d">第 46 天</span><span class="t">《天台菩薩戒疏》讀完：五藏、三因與六即；明曠後序</span><span class="r">卷下（7／7）</span></a></li>
+    </ol>
+    <h2 class="ld-juan">梵網經菩薩戒本疏<small>　唐．法藏撰</small></h2>
+    <ol class="ld-days">
+      <li><a href="day0047/"><span class="d">第 47 天</span><span class="t">法藏《梵網經菩薩戒本疏》：十門分別與教起十因</span><span class="r">卷一（1／9）</span></a></li>
+      <li><a href="day0048/"><span class="d">第 48 天</span><span class="t">諸藏所攝、化教制教、五種姓、十種教體</span><span class="r">卷一（2／9）</span></a></li>
+      <li><a href="day0049/"><span class="d">第 49 天</span><span class="t">宗趣與經題：三聚為宗、梵網四義</span><span class="r">卷一（3／9）</span></a></li>
+      <li><a href="day0050/"><span class="d">第 50 天</span><span class="t">梵網就戒義；品名；菩薩戒律東傳的困難</span><span class="r">卷一（4／9）</span></a></li>
+      <li><a href="day0051/"><span class="d">第 51 天</span><span class="t">隨文解釋：舍那與釋迦的五種說法；六種我；蓮華三義</span><span class="r">卷一（5／9）</span></a></li>
+      <li><a href="day0052/"><span class="d">第 52 天</span><span class="t">千百億釋迦受戒、傳戒；甘露三義；信佛性即得戒</span><span class="r">卷一（6／9）</span></a></li>
+      <li><a href="day0053/"><span class="d">第 53 天</span><span class="t">正說分：初結菩薩戒、孝名為戒、戒光非色非心</span><span class="r">卷一（7／9）</span></a></li>
+      <li><a href="day0054/"><span class="d">第 54 天</span><span class="t">十重的十門分析（一）：他勝處、三毒、三業、犯境</span><span class="r">卷一（8／9）</span></a></li>
+      <li><a href="day0055/"><span class="d">第 55 天</span><span class="t">十重的十門分析（二）：自他、始終、輕重、相攝；卷一讀完</span><span class="r">卷一（9／9）</span></a></li>
+      <li><a href="day0056/"><span class="d">第 56 天</span><span class="t">殺戒十門（一）：制意、次第、釋名、具緣、闕緣</span><span class="r">殺戒第一（1／4）</span></a></li>
+      <li><a href="day0057/"><span class="d">第 57 天</span><span class="t">殺戒十門（二）：輕重——對象、心念、方法</span><span class="r">殺戒第一（2／4）</span></a></li>
+      <li><a href="day0058/"><span class="d">第 58 天</span><span class="t">殺戒十門（三）：果報、開遮、對治與護生的故事</span><span class="r">殺戒第一（3／4）</span></a></li>
+      <li><a href="day0059/"><span class="d">第 59 天</span><span class="t">殺戒十門（四）：逐句解經文——佛子、四種殺、慈悲孝順心</span><span class="r">殺戒第一（4／4）</span></a></li>
+      <li><a href="day0060/"><span class="d">第 60 天</span><span class="t">盜戒十門（一）：制意、五種盜名、七緣、無主物</span><span class="r">初篇盜戒第二（1／9）</span></a></li>
+      <li><a href="day0061/"><span class="d">第 61 天</span><span class="t">盜戒十門（二）：三寶物——佛物、法物、僧物與互用</span><span class="r">初篇盜戒第二（2／9）</span></a></li>
+      <li><a href="day0062/"><span class="d">第 62 天</span><span class="t">盜戒十門（三）：佛物、法物、僧物的細分</span><span class="r">初篇盜戒第二（3／9）</span></a></li>
+      <li><a href="day0063/"><span class="d">第 63 天</span><span class="t">盜戒十門（四）：出借、招待、誰能管三寶物</span><span class="r">初篇盜戒第二（4／9）</span></a></li>
+      <li><a href="day0064/"><span class="d">第 64 天</span><span class="t">盜戒十門（五）：盜三寶物最重；保管物、賊物、奪賊物、官物</span><span class="r">初篇盜戒第二（5／9）</span></a></li>
+      <li><a href="day0065/"><span class="d">第 65 天</span><span class="t">盜戒十門（六）：業的輕重；盜六塵、六界與有情</span><span class="r">初篇盜戒第二（6／9）</span></a></li>
+      <li><a href="day0066/"><span class="d">第 66 天</span><span class="t">盜戒十門（七）：盜心、盜法、果報</span><span class="r">初篇盜戒第二（7／9）</span></a></li>
+      <li><a href="day0067/"><span class="d">第 67 天</span><span class="t">盜戒十門（八）：開遮、十種對治行、逐句解經</span><span class="r">初篇盜戒第二（8／9）</span></a></li>
+      <li><a href="day0068/"><span class="d">第 68 天</span><span class="t">盜戒讀完：佛性孝順心；婬戒十門（一）：制意與釋名</span><span class="r">初篇盜戒第二（9／9）；初篇婬戒第三（1／4）</span></a></li>
+      <li><a href="day0069/"><span class="d">第 69 天</span><span class="t">婬戒十門（二）：次第、七緣、闕緣</span><span class="r">初篇婬戒第三（2／4）</span></a></li>
+      <li><a href="day0070/"><span class="d">第 70 天</span><span class="t">婬戒十門（三）：輕重、果報、開遮</span><span class="r">初篇婬戒第三（3／4）</span></a></li>
+      <li><a href="day0071/"><span class="d">第 71 天</span><span class="t">婬戒讀完：三聚對治、逐句解經；妄語戒十門（一）：制意</span><span class="r">初篇婬戒第三（4／4）；初篇妄語戒第四（1／3）</span></a></li>
+      <li><a href="day0072/"><span class="d">第 72 天</span><span class="t">妄語戒十門（二）：釋名、七緣、闕緣、輕重、果報</span><span class="r">初篇妄語戒第四（2／3）</span></a></li>
+      <li><a href="day0073/"><span class="d">第 73 天</span><span class="t">妄語戒十門（三）：開遮、離四口過、八種語；共戒讀完</span><span class="r">初篇妄語戒第四（3／3）</span></a></li>
+      <li><a href="day0074/"><span class="d">第 74 天</span><span class="t">酤酒戒十門（一）：為什麼賣酒比喝酒重</span><span class="r">初篇酤酒戒第五（1／2）</span></a></li>
+      <li><a href="day0075/"><span class="d">第 75 天</span><span class="t">酤酒戒讀完；說過戒十門（一）：制意、具緣</span><span class="r">初篇酤酒戒第五（2／2）；初篇說過戒第六（1／2）</span></a></li>
+      <li><a href="day0076/"><span class="d">第 76 天</span><span class="t">說過戒十門（二）：輕重、果報、對治、逐句解經</span><span class="r">初篇說過戒第六（2／2）</span></a></li>
+      <li><a href="day0077/"><span class="d">第 77 天</span><span class="t">自讚毀他戒十門（一）：制意、具緣、輕重</span><span class="r">初篇自讚毀他戒第七（1／2）</span></a></li>
+      <li><a href="day0078/"><span class="d">第 78 天</span><span class="t">自讚毀他戒十門（二）：佛門內的八種「賊」；果報、對治</span><span class="r">初篇自讚毀他戒第七（2／2）</span></a></li>
+      <li><a href="day0079/"><span class="d">第 79 天</span><span class="t">慳戒十門（一）：布施十心、具緣、闕緣、輕重</span><span class="r">初篇故慳戒第八（1／3）</span></a></li>
+      <li><a href="day0080/"><span class="d">第 80 天</span><span class="t">慳戒十門（二）：果報、十種對治、《瑜伽》三十種不施無犯</span><span class="r">初篇故慳戒第八（2／3）</span></a></li>
+      <li><a href="day0081/"><span class="d">第 81 天</span><span class="t">慳戒讀完：不施的方法；瞋戒十門（一）</span><span class="r">初篇故慳戒第八（3／3）；初篇故瞋戒第九（1／2）</span></a></li>
+      <li><a href="day0082/"><span class="d">第 82 天</span><span class="t">瞋戒十門（二）：輕重、果報、十種對治；十重讀到第九</span><span class="r">初篇故瞋戒第九（2／2）</span></a></li>
+      <li><a href="day0083/"><span class="d">第 83 天</span><span class="t">謗三寶戒：十重的最後一條</span><span class="r">初篇謗三寶戒第十（1／2）</span></a></li>
+      <li><a href="day0084/"><span class="d">第 84 天</span><span class="t">十重總結；輕垢罪篇總論（一）：制意、名稱、數目</span><span class="r">初篇謗三寶戒第十（2／2）；輕垢罪篇第二（1／2）</span></a></li>
+      <li><a href="day0085/"><span class="d">第 85 天</span><span class="t">輕垢篇總論（二）；第一輕慢師長戒</span><span class="r">輕垢罪篇第二（2／2）；輕慢師長戒第一</span></a></li>
+      <li><a href="day0086/"><span class="d">第 86 天</span><span class="t">第二飲酒戒、第三食肉戒</span><span class="r">飲酒戒第二；食肉戒第三</span></a></li>
+      <li><a href="day0087/"><span class="d">第 87 天</span><span class="t">第四食五辛戒、第五不舉教懺戒</span><span class="r">食五辛戒第四；不舉教懺戒品第五</span></a></li>
+      <li><a href="day0088/"><span class="d">第 88 天</span><span class="t">第六不敬請法戒、第七不聽經律戒</span><span class="r">不敬請法戒第六；不聽經律戒第七</span></a></li>
+      <li><a href="day0089/"><span class="d">第 89 天</span><span class="t">第八背正向邪戒、第九不瞻病苦戒</span><span class="r">背正向邪戒第八；不瞻病苦戒第九</span></a></li>
+      <li><a href="day0090/"><span class="d">第 90 天</span><span class="t">第十畜殺具戒、第十一通國入軍戒、第十二傷慈販賣戒</span><span class="r">畜諸殺具戒第十；通國入軍戒第十一；傷慈販賣戒第十二</span></a></li>
+      <li><a href="day0091/"><span class="d">第 91 天</span><span class="t">第十三無根謗人戒、第十四放火損燒戒</span><span class="r">無根謗人戒第十三；放火損燒戒第十四</span></a></li>
+      <li><a href="day0092/"><span class="d">第 92 天</span><span class="t">第十五法化違宗戒、第十六惜法規利戒</span><span class="r">法化違宗戒第十五；惜法規利戒第十六</span></a></li>
+      <li><a href="day0093/"><span class="d">第 93 天</span><span class="t">第十七依官強乞戒、第十八無知為師戒</span><span class="r">依官強乞戒第十七；無知為師戒第十八</span></a></li>
+      <li><a href="day0094/"><span class="d">第 94 天</span><span class="t">第十九鬪謗欺賢戒、第二十不能救生戒：第二個十戒讀完</span><span class="r">鬪謗欺賢戒第十九；不能救生戒第二十</span></a></li>
+      <li><a href="day0095/"><span class="d">第 95 天</span><span class="t">第二十一無慈忍酬怨戒、第二十二慢人輕法戒</span><span class="r">無慈忍酬怨戒第二十一；慢人輕法戒第二十二</span></a></li>
+      <li><a href="day0096/"><span class="d">第 96 天</span><span class="t">第二十三經新求學戒：自誓受戒與從師受戒</span><span class="r">經新求學戒第二十三</span></a></li>
+      <li><a href="day0097/"><span class="d">第 97 天</span><span class="t">第二十四背正向邪戒、第二十五為主失儀戒</span><span class="r">背正向邪戒第二十四；為主失儀戒第二十五</span></a></li>
+      <li><a href="day0098/"><span class="d">第 98 天</span><span class="t">第二十六待賓乖式戒、第二十七受別請戒</span><span class="r">待賓乖式戒第二十六；受別請戒第二十七</span></a></li>
+      <li><a href="day0099/"><span class="d">第 99 天</span><span class="t">第二十八故別請僧戒、第二十九惡伎損生戒</span><span class="r">故別請僧戒第二十八；惡伎損生戒第二十九</span></a></li>
+      <li><a href="day0100/"><span class="d">第 100 天</span><span class="t">第三十違禁行非戒；第三十一見厄不救戒</span><span class="r">違禁行非戒第三十；見厄不救戒第三十一</span></a></li>
+      <li><a href="day0101/"><span class="d">第 101 天</span><span class="t">第三十二畜作非法戒、第三十三觀聽作惡戒</span><span class="r">畜作非法戒第三十二；觀聽作惡戒第三十三</span></a></li>
+      <li><a href="day0102/"><span class="d">第 102 天</span><span class="t">第三十四堅持守心戒、第三十五不發大願戒、第三十六不起十願戒</span><span class="r">堅持守心戒第三十四；不發大願戒第三十五；不起十願戒第三十六</span></a></li>
+      <li><a href="day0103/"><span class="d">第 103 天</span><span class="t">第三十七故入難處戒、第三十八眾坐乖儀戒</span><span class="r">故入難處戒第三十七；眾坐乖儀戒第三十八</span></a></li>
+      <li><a href="day0104/"><span class="d">第 104 天</span><span class="t">第三十九應講不講戒、第四十受戒非儀戒</span><span class="r">應講不講戒第三十九；受戒非儀戒第四十</span></a></li>
+      <li><a href="day0105/"><span class="d">第 105 天</span><span class="t">第四十一無德詐師戒、第四十二非處說戒戒</span><span class="r">無德詐師戒第四十一；非處說戒戒第四十二</span></a></li>
+      <li><a href="day0106/"><span class="d">第 106 天</span><span class="t">第四十三故毀禁戒戒至第四十六說法乖儀戒</span><span class="r">故毀禁戒戒第四十三；不敬經律戒第四十四；不化眾生戒第四十五；說法乖儀戒第四十六</span></a></li>
+      <li><a href="day0107/"><span class="d">第 107 天</span><span class="t">第四十七非法立制戒、第四十八自壞內法戒；法藏疏讀完</span><span class="r">非法立制戒第四十七；自壞內法戒第四十八</span></a></li>
+    </ol>
+    <p class="ld-license">原文：隋．智顗說，灌頂記《菩薩戒義疏》（T40n1811）、唐．明曠刪補《天台菩薩戒疏》（T40n1812）、唐．法藏撰《梵網經菩薩戒本疏》（T40n1813）、新羅．義寂述《菩薩戒本疏》（T40n1814）、新羅．太賢集《梵網經古迹記》（T40n1815）、唐．窺基撰《金剛般若論會釋》（T40n1816）、唐．義淨述《略明般若末後一頌讚述》（T40n1817）、隋．吉藏撰《法華論疏》（T40n1818）、宋．淨源節要，明．袾宏補註《佛遺教經論疏節要》（T40n1820）、唐．普光述《俱舍論記》（T41n1821）、唐．法寶撰《俱舍論疏》（T41n1822）、唐．圓暉述《俱舍論頌疏論本》（T41n1823）、隋．吉藏撰《十二門論疏》（T42n1825）、唐．法藏述《十二門論宗致義記》（T42n1826）、隋．吉藏撰《百論疏》（T42n1827）、唐．遁倫集撰《瑜伽論記》（T42n1828）、唐．窺基撰《瑜伽師地論略纂》（T43n1829）、唐．窺基撰《成唯識論掌中樞要》（T43n1831）、唐．惠沼述《成唯識論了義燈》（T43n1832）、唐．智周撰《成唯識論演祕》（T43n1833）、唐．窺基撰《唯識二十論述記》（T43n1834）、唐．法藏撰《大乘法界無差別論疏》（T44n1838）、唐．神泰撰《理門論述記》（T44n1839）、唐．窺基撰《因明入正理論疏》（T44n1840）、唐．慧沼撰《因明義斷》（T44n1841）、唐．慧沼集《因明入正理論義纂要》（T44n1842）、隋．慧遠撰《大乘起信論義疏》（T44n1843）、新羅．元曉撰《起信論疏》（T44n1844）、新羅．元曉撰《大乘起信論別記》（T44n1845）、唐．法藏撰《大乘起信論義記》（T44n1846）、唐．法藏撰《大乘起信論義記別記》（T44n1847）、宋．子璿錄《起信論疏筆削記》（T44n1848）、新羅．太賢作《大乘起信論內義略探記》（T44n1849）、明．智旭述《大乘起信論裂網疏》（T44n1850），依 CBETA 電子佛典一字不改（CBETA 採用的校正讀法與新式標點），〔　〕內為大正藏行號。CBETA 以 CC BY-NC-SA 4.0 授權非營利使用。白話、大意與註解為讀書會研讀用的自撰整理，以原文為準。本頁同樣以 CC BY-NC-SA 4.0 分享。</p>
+  </div></main>
+  <script>
+  (function(){
+    var root=document.documentElement,FK='ls-fs',v=1;
+    try{v=parseFloat(localStorage.getItem(FK))||1}catch(e){}
+    function set(x){v=Math.min(1.5,Math.max(.85,Math.round(x*100)/100));root.style.setProperty('--ld-fs',v);try{localStorage.setItem(FK,v)}catch(e){}}
+    set(v);
+    var tb=document.querySelector('.topbar'),tl=document.querySelector('.ld-tools');
+    function pin(){if(tb&&tl&&getComputedStyle(tb).position!=='static')tl.style.top=tb.getBoundingClientRect().height+'px'}
+    pin();window.addEventListener('resize',pin);
+    document.getElementById('fsDown').onclick=function(){set(v-.1)};
+    document.getElementById('fsUp').onclick=function(){set(v+.1)};
+    function off(){return (tl?(parseFloat(tl.style.top)||0)+tl.offsetHeight:0)+12}
+    var m=location.pathname.match(/day(\d+)\/?$/),last=null;
+    try{if(m)localStorage.setItem('ls-last',m[1]);last=localStorage.getItem('ls-last')}catch(e){}
+    var go=document.getElementById('ldResume');
+    if(go&&last&&!m){var a=document.querySelector('a[href="day'+last+'/"]');
+      if(a){var ps=null;try{ps=localStorage.getItem('ls-pos-'+last)}catch(e){}
+        var sec=ps&&/^p\d+$/.test(ps)&&ps!=='p1';
+        go.href='day'+last+'/'+(ps&&ps!=='p1'?'#'+ps:'');
+        go.querySelector('b').textContent='第 '+(+last)+' 天'+(sec?' §'+ps.slice(1):(ps==='ldQuiz'?' 自我檢測':(ps==='ldFocus'?' 今日重點':'')));
+        go.hidden=false;a.classList.add('cur')}}
+    if(m){var PK='ls-pos-'+m[1],rows=[].slice.call(document.querySelectorAll('.ld-row,#ldFocus,#ldQuiz')),tm=null,pill=null,y0=0;
+      function cur(){var y=off()+60,c=null;for(var i=0;i<rows.length;i++){if(rows[i].getBoundingClientRect().top<=y)c=rows[i];else break}return c}
+      window.addEventListener('scroll',function(){clearTimeout(tm);tm=setTimeout(function(){var c=cur();try{if(c)localStorage.setItem(PK,c.id)}catch(e){}},500);
+        if(pill&&Math.abs(scrollY-y0)>400){pill.remove();pill=null}},{passive:true});
+      var sv=null;try{sv=localStorage.getItem(PK)}catch(e){}
+      var el=sv&&document.getElementById(sv);
+      if(location.hash){var h=document.getElementById(location.hash.slice(1));
+        if(h)setTimeout(function(){window.scrollTo({top:h.getBoundingClientRect().top+scrollY-off(),behavior:'instant'})},0)}
+      else if(el&&sv!=='p1'){pill=document.createElement('button');pill.type='button';pill.className='ld-pill';
+        var ln=el.querySelector('.ln');
+        pill.innerHTML=(sv==='ldQuiz'?'上次讀到：自我檢測':(sv==='ldFocus'?'上次讀到：今日重點':'上次讀到 §'+sv.slice(1)+(ln?'　'+ln.textContent:'')))+'　→<small>點這裡接著讀</small>';
+        pill.onclick=function(){window.scrollTo({top:el.getBoundingClientRect().top+scrollY-off(),behavior:'instant'});pill.remove();pill=null};
+        document.body.appendChild(pill);y0=scrollY}}
+    var qz=document.getElementById('ldQuiz');
+    if(qz){var qs=qz.querySelectorAll('.qz');
+      qs.forEach(function(f){var ans=+f.dataset.ans,bs=f.querySelectorAll('button');
+        bs.forEach(function(b,i){b.onclick=function(){bs.forEach(function(x){x.disabled=true});
+          bs[ans].classList.add('ok');if(i!==ans)b.classList.add('ng');f.querySelector('.qz-why').hidden=false}})});
+      qz.querySelector('.qz-reset').onclick=function(){qs.forEach(function(f){f.querySelectorAll('button').forEach(function(b){b.disabled=false;b.classList.remove('ok','ng')});
+        f.querySelector('.qz-why').hidden=true});window.scrollTo({top:qz.getBoundingClientRect().top+scrollY-off(),behavior:'instant'})}}
+  })();
+  </script>
+  <script src="/assets/js/site.js"></script>
+</body>
+</html>
