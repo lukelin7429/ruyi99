@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="icon" type="image/png" sizes="32x32" href="/study-group/kosha/icons/kosa-32.png">
+  <link rel="icon" type="image/svg+xml" href="/study-group/kosha/icons/kosa.svg">
+  <link rel="apple-touch-icon" href="/study-group/kosha/icons/kosa-180.png">
+  <link rel="manifest" href="/study-group/jingji/daily/manifest.webmanifest">
+  <meta name="theme-color" content="#2f5d50">
+  <meta name="apple-mobile-web-app-title" content="經集部每日讀">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <title>經集部每日閱讀 · 如意精舍</title>
+  <meta name="description" content="大正藏經集部依五個階段讀：大乘要典（維摩詰、思益、金光明、藥師、彌勒、圓覺、月燈、佛藏、觀佛三昧海、四十二章、八大人覺、孝道三經）、禪經、正法念處經、其餘單本經、佛名經。每天一段，附白話、名相解釋、註解與自我檢測。">
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+  :root{--ld-ink:#24211d;--ld-muted:#6c6256;--ld-line:#e4dccf;--ld-paper:#fbf9f5;--ld-card:#fff;--ld-wash:#f5efe5;
+    --ld-accent:#8a5a14;--ld-leaf:#4f7460;--ld-font:'PingFang TC','Apple LiGothic Medium','Microsoft JhengHei',sans-serif;--ld-fs:1}
+  body{background:var(--ld-paper);color:var(--ld-ink);font-family:var(--ld-font)}
+  .ld-wrap{width:min(1120px,100%);margin:0 auto;padding:0 16px}
+  .ld-hero{padding:26px 0 22px;border-bottom:1px solid var(--ld-line);
+    background:radial-gradient(circle at 10% 0%,rgba(154,106,30,.13),transparent 42%),linear-gradient(160deg,rgba(79,116,96,.08),transparent 60%)}
+  .ld-crumb{font-size:.9rem;color:var(--ld-muted);display:flex;flex-wrap:wrap;gap:6px}
+  .ld-crumb a{color:var(--ld-muted)}
+  .ld-kicker{margin:14px 0 6px;color:var(--ld-leaf);font-weight:700;letter-spacing:.04em;font-size:1rem}
+  .ld-hero h1{margin:0;font-size:clamp(1.7rem,6vw,2.7rem);line-height:1.3;font-weight:800}
+  .ld-meta{margin:10px 0 0;color:var(--ld-muted);font-size:1rem}
+  .ld-lead{margin:14px 0 0;font-size:calc(1.12rem*var(--ld-fs));line-height:1.85;max-width:820px}
+  .ld-tools{position:sticky;top:0;z-index:20;background:rgba(251,249,245,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--ld-line)}
+  .ld-tools .ld-wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:6px;padding-bottom:6px}
+  .ld-tools span{color:var(--ld-muted);font-size:.95rem}
+  .ld-tools a{color:var(--ld-leaf);font-weight:700;text-decoration:none;font-size:.95rem;display:inline-flex;align-items:center;min-height:44px}
+  .ld-fsbtns{display:flex;gap:8px}
+  .ld-fsbtns button{font:inherit;font-size:1rem;min-width:48px;min-height:44px;border:1px solid var(--ld-line);border-radius:10px;background:#fff;color:var(--ld-ink);cursor:pointer}
+  main.ld-main{padding:18px 0 70px}
+  .ld-row{margin:0 0 22px;background:var(--ld-card);border:1px solid var(--ld-line);border-radius:14px;overflow:hidden;box-shadow:0 4px 18px rgba(40,30,20,.05)}
+  .ld-pair{display:grid;grid-template-columns:1fr}
+  .ld-src,.ld-plain{padding:18px 18px 16px}
+  .ld-src{background:var(--ld-wash)}
+  .ld-label{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px;font-size:.9rem;color:var(--ld-muted);font-weight:600;letter-spacing:.03em}
+  .ld-label .ln{font-variant-numeric:tabular-nums}
+  .ld-src p{margin:0 0 .6em;font-size:calc(1.26rem*var(--ld-fs));line-height:1.95;letter-spacing:.02em}
+  .ld-src p:last-child{margin-bottom:0}
+  .ld-verse{margin:.2em 0 .8em;padding:8px 0 8px 12px;border-left:3px solid rgba(154,106,30,.45)}
+  .ld-verse:last-child{margin-bottom:0}
+  .ld-verse span{display:block;font-size:calc(1.26rem*var(--ld-fs));line-height:1.9;letter-spacing:.02em;color:#4a3410}
+  .ld-verse i{font-style:normal;display:inline-block;white-space:nowrap}
+  .ld-verse i+i{margin-left:.8em}
+  .ld-src .ld-pinhead{margin:0 0 .7em;font-weight:800;color:var(--ld-accent);letter-spacing:.12em}
+  .ld-plain h2{margin:0 0 8px;font-size:calc(1.12rem*var(--ld-fs));color:var(--ld-accent)}
+  .ld-plain p{margin:0;font-size:calc(1.16rem*var(--ld-fs));line-height:1.9}
+  .ld-notes{border-top:1px dashed var(--ld-line);padding:4px 18px 12px}
+  .ld-notes summary{list-style:none;cursor:pointer;padding:12px 0;color:var(--ld-accent);font-weight:700;font-size:1.02rem;display:flex;align-items:center;gap:8px;min-height:44px}
+  .ld-notes summary::-webkit-details-marker{display:none}
+  .ld-notes summary::before{content:"▸";transition:transform .2s}
+  .ld-notes[open] summary::before{transform:rotate(90deg)}
+  .ld-note{margin:2px 0 14px}
+  .ld-note h3{margin:0 0 4px;font-size:calc(1.06rem*var(--ld-fs))}
+  .ld-note p{margin:0;font-size:calc(1.04rem*var(--ld-fs));line-height:1.85;color:#38322b}
+  .ld-box{margin:26px 0 0;padding:20px;border-radius:14px;background:var(--ld-card);border:1px solid var(--ld-line);font-size:calc(1.05rem*var(--ld-fs));line-height:1.85}
+  .ld-box h2{margin:0 0 8px;font-size:1.2rem}
+  .ld-focus{border-left:4px solid var(--ld-accent)}
+  .ld-focus ol{margin:0;padding-left:1.3em}
+  .ld-focus h2+ol+h2{margin-top:16px}
+  .ld-quiz{line-height:1.75}
+  .ld-quiz .qz-sub{margin:0 0 14px;color:var(--ld-muted);font-size:.9em}
+  .qz{border:0;margin:0 0 22px;padding:0;min-width:0}
+  .qz legend{font-weight:700;margin-bottom:8px;padding:0}
+  .qz-opts{display:grid;gap:8px}
+  .qz-opts button{display:block;width:100%;text-align:left;min-height:48px;padding:10px 14px;border-radius:10px;border:1px solid var(--ld-line);background:#fff;color:var(--ld-ink);font:inherit;line-height:1.6;cursor:pointer}
+  .qz-opts button[disabled]{cursor:default}
+  .qz-opts button.ok{border-color:var(--ld-leaf);background:#e9f2ec}
+  .qz-opts button.ng{border-color:#b5523b;background:#f8e9e5}
+  .qz-opts button.ok::before{content:'✓ ';color:var(--ld-leaf);font-weight:700}
+  .qz-opts button.ng::before{content:'✗ ';color:#b5523b;font-weight:700}
+  .qz-why{margin:10px 0 0;padding:10px 14px;border-radius:10px;background:var(--ld-wash);font-size:.95em}
+  .qz-reset{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--ld-line);background:#fff;font:inherit;cursor:pointer}
+  .ld-daynav{display:flex;justify-content:space-between;gap:10px;margin-top:18px}
+  .ld-daynav a{flex:1;min-height:52px;display:flex;flex-direction:column;justify-content:center;padding:8px 14px;border-radius:12px;border:1px solid var(--ld-line);background:#fff;color:var(--ld-ink);text-decoration:none;line-height:1.4}
+  .ld-daynav a small{color:var(--ld-muted)}
+  .ld-daynav a.nx{text-align:right}
+  .ld-license{margin-top:22px;font-size:.9rem;color:var(--ld-muted);line-height:1.7}
+  .ld-row,#ldFocus,#ldQuiz{scroll-margin-top:130px}
+  .ld-pill{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));width:max-content;max-width:calc(100% - 32px);transform:translateX(-50%);z-index:40;
+    min-height:48px;padding:10px 20px;border:0;border-radius:999px;background:var(--ld-leaf);color:#fff;font:inherit;font-weight:700;font-size:1rem;line-height:1.4;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.22);cursor:pointer}
+  .ld-pill small{display:block;font-weight:400;font-size:.82em;opacity:.9}
+  .ld-juan{margin:26px 0 10px;font-size:1.1rem;color:var(--ld-accent)}
+  .ld-juan:first-child{margin-top:6px}
+  .ld-days{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .ld-days a{display:grid;gap:3px;padding:14px 18px;border-radius:14px;background:var(--ld-card);border:1px solid var(--ld-line);color:var(--ld-ink);text-decoration:none;font-size:calc(1.05rem*var(--ld-fs))}
+  .ld-days .d{color:var(--ld-accent);font-weight:700;font-size:.9em}
+  .ld-days .t{font-weight:700;font-size:1.1em;line-height:1.45}
+  .ld-days .r{color:var(--ld-muted);font-size:.85em}
+  .ld-days a.cur{border-color:var(--ld-leaf);box-shadow:0 0 0 2px rgba(79,116,96,.25)}
+  .ld-resume{display:inline-flex;align-items:center;min-height:48px;margin-top:16px;padding:0 20px;border-radius:999px;background:var(--ld-leaf);color:#fff;text-decoration:none;font-weight:700}
+  .ld-resume[hidden]{display:none}
+  .ag-sutta{margin:30px 0 14px;padding:18px 20px;border-radius:14px;background:linear-gradient(160deg,rgba(79,116,96,.10),rgba(154,106,30,.06));border:1px solid var(--ld-line)}
+  .ag-sutta:first-child{margin-top:4px}
+  .ag-no{margin:0;color:var(--ld-leaf);font-weight:700;font-size:.95rem;letter-spacing:.03em}
+  .ag-sutta h2{margin:4px 0 8px;font-size:calc(1.35rem*var(--ld-fs));color:var(--ld-ink)}
+  .ag-gist{margin:0;font-size:calc(1.1rem*var(--ld-fs));line-height:1.85}
+  .ag-gist b{color:var(--ld-accent)}
+  .ag-par{margin:8px 0 0;font-size:.92rem;color:var(--ld-muted);line-height:1.7}
+  .ag-par a{color:var(--ld-leaf)}
+  .ag-end{margin:-8px 0 22px;text-align:right;color:var(--ld-muted);font-size:.9rem}
+  .jt-care{margin:10px 0 0;padding:10px 14px;border-left:4px solid var(--ld-accent);background:rgba(154,106,30,.07);border-radius:8px;font-size:.95rem;line-height:1.75}
+  .jt-care b{color:var(--ld-accent)}
+  .ag-hb{margin:8px 0 0;font-size:.92rem;color:var(--ld-muted);line-height:1.7}
+  @media(min-width:900px){
+    .ld-pair{grid-template-columns:1fr 1fr}
+    .ld-src{border-right:1px solid var(--ld-line)}
+    .ld-src,.ld-plain{padding:22px 24px}
+    .ld-notes{padding:4px 24px 14px}
+    .ld-hero{padding:40px 0 30px}
+  }
+  </style>
+</head>
+<body>
+  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><img class="brand-logo" src="/assets/img/ruyi-logo.png" alt="如意精舍" width="42" height="42"><span>如意精舍<small>RU-YI MEDITATION</small></span></a><nav class="nav"><a href="/">首頁</a><a href="/bhikkhuni/">法師簡介</a><a href="/study-group/" class="active">讀書會</a><a href="/news/">法會資訊</a><a href="/videos/">影音</a><a href="/column/">專欄</a><a href="/learn/">學習園地</a></nav></div></header>
+  <section class="ld-hero"><div class="ld-wrap">
+    <div class="ld-crumb"><a href="/">首頁</a><span>›</span><a href="/study-group/">讀書會</a><span>›</span><span>經集部每日閱讀</span></div>
+    <p class="ld-kicker">經集部．每日閱讀</p>
+    <h1>經集部．每日一讀</h1>
+    <p class="ld-lead">大正藏第十四至十七冊的經集部，收不屬於阿含、般若、法華、華嚴、寶積、涅槃、大集各部的四百多部經，大小乘都有。我們分五個階段讀：第一階段是大乘要典——《維摩詰經》三譯與《頂王經》、《思益經》三譯、《金光明經》三譯、《藥師經》三譯、彌勒六經、《圓覺經》、《月燈三昧經》、《佛藏經》、《觀佛三昧海經》、《四十二章經》、《八大人覺經》與孝道三經；第二階段讀《安般守意經》、《修行道地經》、《坐禪三昧經》等禪經；第三階段讀《正法念處經》；第四階段依經號讀其餘單本經；第五階段讀佛名經，全部約 3,350 天。（楞伽、解深密、密嚴、無上依經在唯識系列讀。）每天約一千二百字原文（CBETA，附大正藏行號），逐段附白話與註解；名相第一次出現時用白話解釋並附梵文與英文；同一部經的異譯連著讀，第二譯起的註解會對照前一譯。每天最後是今日重點、明天預告與五題自我檢測。另有<a href="/study-group/vimalakirti/">《維摩詰所說經》導讀</a>（依妙境長老講記逐品導讀）可以配合。目前已完成第 1–100 天。同一支手機或電腦會記住你讀到哪一天，下次打開這一頁，按「接著讀」就能回到上次的地方。</p>
+    <a id="ldResume" class="ld-resume" href="#" hidden>接著讀　<b></b>　→</a>
+  </div></section>
+  <div class="ld-tools"><div class="ld-wrap"><span>共 100 天</span><div class="ld-fsbtns"><button type="button" id="fsDown" aria-label="字縮小">A－</button><button type="button" id="fsUp" aria-label="字放大">A＋</button></div></div></div>
+  <main class="ld-main"><div class="ld-wrap">
+    <p class="ld-kicker" style="margin-top:2em">第一階段　大乘要典</p>
+    <h2 class="ld-juan">佛說維摩詰經<small>　吳．支謙譯</small></h2>
+    <ol class="ld-days">
+      <li><a href="day001/"><span class="d">第 1 天</span><span class="t">寶蓋現三千：維摩詰經開場</span><span class="r">佛國品（1／2）</span></a></li>
+      <li><a href="day002/"><span class="d">第 2 天</span><span class="t">心淨則佛土淨：舍利弗的疑問</span><span class="r">佛國品（2／2）</span></a></li>
+      <li><a href="day003/"><span class="d">第 3 天</span><span class="t">維摩詰的方便：是身如聚沫</span><span class="r">善權品</span></a></li>
+      <li><a href="day004/"><span class="d">第 4 天</span><span class="t">不必是坐為宴坐：舍利弗、目連、迦葉、須菩提</span><span class="r">弟子品（1／3）</span></a></li>
+      <li><a href="day005/"><span class="d">第 5 天</span><span class="t">不視人根莫說法：富樓那到羅睺羅</span><span class="r">弟子品（2／3）</span></a></li>
+      <li><a href="day006/"><span class="d">第 6 天</span><span class="t">如來身無病，彌勒受記從何生</span><span class="r">弟子品（3／3）；菩薩品（1／3）</span></a></li>
+      <li><a href="day007/"><span class="d">第 7 天</span><span class="t">從道場來，無盡燈</span><span class="r">菩薩品（2／3）</span></a></li>
+      <li><a href="day008/"><span class="d">第 8 天</span><span class="t">法祠與瓔珞，文殊往問疾</span><span class="r">菩薩品（3／3）；諸法言品（1／2）</span></a></li>
+      <li><a href="day009/"><span class="d">第 9 天</span><span class="t">有疾菩薩調其心：縛與解，是菩薩行</span><span class="r">諸法言品（2／2）</span></a></li>
+      <li><a href="day010/"><span class="d">第 10 天</span><span class="t">須彌入芥子：不思議門</span><span class="r">不思議品</span></a></li>
+      <li><a href="day011/"><span class="d">第 11 天</span><span class="t">觀眾生如幻，行三十種慈；天女散花</span><span class="r">觀人物品（1／2）</span></a></li>
+      <li><a href="day012/"><span class="d">第 12 天</span><span class="t">一切諸法非女非男</span><span class="r">觀人物品（2／2）</span></a></li>
+      <li><a href="day013/"><span class="d">第 13 天</span><span class="t">煩惱是如來種：淤泥中的蓮花</span><span class="r">如來種品</span></a></li>
+      <li><a href="day014/"><span class="d">第 14 天</span><span class="t">入不二法門：三十二位菩薩各說</span><span class="r">不二入品</span></a></li>
+      <li><a href="day015/"><span class="d">第 15 天</span><span class="t">香積佛飯：眾香國的菩薩來到忍土</span><span class="r">香積佛品（1／2）</span></a></li>
+      <li><a href="day016/"><span class="d">第 16 天</span><span class="t">剛強難化與忍土十德；香飯七日</span><span class="r">香積佛品（2／2）；菩薩行品（1／2）</span></a></li>
+      <li><a href="day017/"><span class="d">第 17 天</span><span class="t">以種種事作佛事；盡與不盡</span><span class="r">菩薩行品（2／2）</span></a></li>
+      <li><a href="day018/"><span class="d">第 18 天</span><span class="t">觀如來如觀身實相；維摩詰來自妙樂世界</span><span class="r">見阿閦佛品</span></a></li>
+      <li><a href="day019/"><span class="d">第 19 天</span><span class="t">法供養勝諸供養：藥王佛與太子善宿</span><span class="r">法供養品（1／2）</span></a></li>
+      <li><a href="day020/"><span class="d">第 20 天</span><span class="t">善宿出家與賢劫千佛；囑累彌勒</span><span class="r">法供養品（2／2）；囑累彌勒品</span></a></li>
+    </ol>
+    <h2 class="ld-juan">維摩詰所說經<small>　姚秦．鳩摩羅什譯</small></h2>
+    <ol class="ld-days">
+      <li><a href="day021/"><span class="d">第 21 天</span><span class="t">羅什譯開場：佛以一音演說法</span><span class="r">佛國品（1／2）</span></a></li>
+      <li><a href="day022/"><span class="d">第 22 天</span><span class="t">隨其心淨，則佛土淨</span><span class="r">佛國品（2／2）</span></a></li>
+      <li><a href="day023/"><span class="d">第 23 天</span><span class="t">雖處居家，不著三界：羅什譯的維摩詰</span><span class="r">方便品</span></a></li>
+      <li><a href="day024/"><span class="d">第 24 天</span><span class="t">不必是坐，為宴坐也</span><span class="r">弟子品（1／3）</span></a></li>
+      <li><a href="day025/"><span class="d">第 25 天</span><span class="t">心垢故眾生垢，心淨故眾生淨</span><span class="r">弟子品（2／3）</span></a></li>
+      <li><a href="day026/"><span class="d">第 26 天</span><span class="t">發菩提心，是即出家</span><span class="r">弟子品（3／3）；菩薩品（1／3）</span></a></li>
+      <li><a href="day027/"><span class="d">第 27 天</span><span class="t">直心是道場</span><span class="r">菩薩品（2／3）</span></a></li>
+      <li><a href="day028/"><span class="d">第 28 天</span><span class="t">無盡燈與法施之會</span><span class="r">菩薩品（3／3）</span></a></li>
+      <li><a href="day029/"><span class="d">第 29 天</span><span class="t">以一切眾生病，是故我病</span><span class="r">文殊師利問疾品（1／2）</span></a></li>
+      <li><a href="day030/"><span class="d">第 30 天</span><span class="t">非凡夫行，非賢聖行，是菩薩行</span><span class="r">文殊師利問疾品（2／2）</span></a></li>
+      <li><a href="day031/"><span class="d">第 31 天</span><span class="t">須彌入芥子：不可思議解脫</span><span class="r">不思議品</span></a></li>
+      <li><a href="day032/"><span class="d">第 32 天</span><span class="t">觀眾生如水中月，而行真實慈</span><span class="r">觀眾生品（1／2）</span></a></li>
+      <li><a href="day033/"><span class="d">第 33 天</span><span class="t">結習未盡，華著身耳</span><span class="r">觀眾生品（2／2）</span></a></li>
+      <li><a href="day034/"><span class="d">第 34 天</span><span class="t">行於非道，通達佛道；煩惱為如來種</span><span class="r">佛道品（1／2）</span></a></li>
+      <li><a href="day035/"><span class="d">第 35 天</span><span class="t">智度菩薩母，方便以為父</span><span class="r">佛道品（2／2）；入不二法門品（1／2）</span></a></li>
+      <li><a href="day036/"><span class="d">第 36 天</span><span class="t">維摩一默</span><span class="r">入不二法門品（2／2）</span></a></li>
+      <li><a href="day037/"><span class="d">第 37 天</span><span class="t">香積佛飯與娑婆十善</span><span class="r">香積佛品</span></a></li>
+      <li><a href="day038/"><span class="d">第 38 天</span><span class="t">一切施為，無非佛事</span><span class="r">菩薩行品（1／2）</span></a></li>
+      <li><a href="day039/"><span class="d">第 39 天</span><span class="t">不盡有為，不住無為</span><span class="r">菩薩行品（2／2）</span></a></li>
+      <li><a href="day040/"><span class="d">第 40 天</span><span class="t">觀佛如自觀身實相；妙喜世界入此土</span><span class="r">見阿閦佛品</span></a></li>
+      <li><a href="day041/"><span class="d">第 41 天</span><span class="t">法之供養勝諸供養</span><span class="r">法供養品（1／2）</span></a></li>
+      <li><a href="day042/"><span class="d">第 42 天</span><span class="t">汝於末後守護法城；不可思議解脫法門</span><span class="r">法供養品（2／2）；囑累品</span></a></li>
+    </ol>
+    <h2 class="ld-juan">說無垢稱經<small>　唐．玄奘譯</small></h2>
+    <ol class="ld-days">
+      <li><a href="day043/"><span class="d">第 43 天</span><span class="t">第三譯：玄奘《說無垢稱經》開卷</span><span class="r">序品（1／3）</span></a></li>
+      <li><a href="day044/"><span class="d">第 44 天</span><span class="t">諸有情土是為菩薩嚴淨佛土</span><span class="r">序品（2／3）</span></a></li>
+      <li><a href="day045/"><span class="d">第 45 天</span><span class="t">先應方便嚴淨自心</span><span class="r">序品（3／3）</span></a></li>
+      <li><a href="day046/"><span class="d">第 46 天</span><span class="t">無垢稱：雖處居家，不著三界</span><span class="r">顯不思議方便善巧品</span></a></li>
+      <li><a href="day047/"><span class="d">第 47 天</span><span class="t">不捨生死而無煩惱，雖證涅槃而無所住</span><span class="r">聲聞品（1／4）</span></a></li>
+      <li><a href="day048/"><span class="d">第 48 天</span><span class="t">一切文字性相亦離</span><span class="r">聲聞品（2／4）</span></a></li>
+      <li><a href="day049/"><span class="d">第 49 天</span><span class="t">心清淨故有情清淨</span><span class="r">聲聞品（3／4）</span></a></li>
+      <li><a href="day050/"><span class="d">第 50 天</span><span class="t">如來身者即是法身；慈氏的授記</span><span class="r">聲聞品（4／4）；菩薩品（1／4）</span></a></li>
+      <li><a href="day051/"><span class="d">第 51 天</span><span class="t">從妙菩提來</span><span class="r">菩薩品（2／4）</span></a></li>
+      <li><a href="day052/"><span class="d">第 52 天</span><span class="t">大法苑樂與無盡燈</span><span class="r">菩薩品（3／4）</span></a></li>
+      <li><a href="day053/"><span class="d">第 53 天</span><span class="t">法施祠會</span><span class="r">菩薩品（4／4）</span></a></li>
+      <li><a href="day054/"><span class="d">第 54 天</span><span class="t">有情若病，菩薩亦病</span><span class="r">問疾品（1／3）</span></a></li>
+      <li><a href="day055/"><span class="d">第 55 天</span><span class="t">空病亦空；有方便善攝妙慧</span><span class="r">問疾品（2／3）</span></a></li>
+      <li><a href="day056/"><span class="d">第 56 天</span><span class="t">非凡所行、非聖所行，是則名為菩薩所行</span><span class="r">問疾品（3／3）</span></a></li>
+      <li><a href="day057/"><span class="d">第 57 天</span><span class="t">於一切法應無所求</span><span class="r">不思議品（1／3）</span></a></li>
+      <li><a href="day058/"><span class="d">第 58 天</span><span class="t">延七日為一劫，促一劫為七日</span><span class="r">不思議品（2／3）</span></a></li>
+      <li><a href="day059/"><span class="d">第 59 天</span><span class="t">唯有菩薩能與菩薩共相逼迫</span><span class="r">不思議品（3／3）；觀有情品（1／3）</span></a></li>
+      <li><a href="day060/"><span class="d">第 60 天</span><span class="t">華無分別，惟尊者等自有分別</span><span class="r">觀有情品（2／3）</span></a></li>
+      <li><a href="day061/"><span class="d">第 61 天</span><span class="t">一切諸法，非男、非女</span><span class="r">觀有情品（3／3）</span></a></li>
+      <li><a href="day062/"><span class="d">第 62 天</span><span class="t">一切煩惱種性是如來種性</span><span class="r">菩提分品（1／2）</span></a></li>
+      <li><a href="day063/"><span class="d">第 63 天</span><span class="t">智度菩薩母，善方便為父</span><span class="r">菩提分品（2／2）</span></a></li>
+      <li><a href="day064/"><span class="d">第 64 天</span><span class="t">生、滅為二</span><span class="r">不二法門品（1／2）</span></a></li>
+      <li><a href="day065/"><span class="d">第 65 天</span><span class="t">無垢稱默然無說</span><span class="r">不二法門品（2／2）</span></a></li>
+      <li><a href="day066/"><span class="d">第 66 天</span><span class="t">上方一切妙香世界</span><span class="r">香臺佛品（1／3）</span></a></li>
+      <li><a href="day067/"><span class="d">第 67 天</span><span class="t">能伏剛強語言</span><span class="r">香臺佛品（2／3）</span></a></li>
+      <li><a href="day068/"><span class="d">第 68 天</span><span class="t">一生饒益，勝彼百千大劫</span><span class="r">香臺佛品（3／3）；菩薩行品（1／4）</span></a></li>
+      <li><a href="day069/"><span class="d">第 69 天</span><span class="t">一切皆名佛事</span><span class="r">菩薩行品（2／4）</span></a></li>
+      <li><a href="day070/"><span class="d">第 70 天</span><span class="t">不盡有為，不住無為</span><span class="r">菩薩行品（3／4）</span></a></li>
+      <li><a href="day071/"><span class="d">第 71 天</span><span class="t">我觀如來都無所見</span><span class="r">菩薩行品（4／4）；觀如來品（1／2）</span></a></li>
+      <li><a href="day072/"><span class="d">第 72 天</span><span class="t">妙喜世界：日輪何故行贍部洲</span><span class="r">觀如來品（2／2）</span></a></li>
+      <li><a href="day073/"><span class="d">第 73 天</span><span class="t">唯法供養乃能供養</span><span class="r">法供養品（1／2）</span></a></li>
+      <li><a href="day074/"><span class="d">第 74 天</span><span class="t">依趣於義、不依於文</span><span class="r">法供養品（2／2）</span></a></li>
+      <li><a href="day075/"><span class="d">第 75 天</span><span class="t">說無垢稱不可思議自在神變解脫法門</span><span class="r">囑累品</span></a></li>
+    </ol>
+    <h2 class="ld-juan">佛說大方等頂王經<small>　西晉．竺法護譯</small></h2>
+    <ol class="ld-days">
+      <li><a href="day076/"><span class="d">第 76 天</span><span class="t">善思童子迎佛</span><span class="r">《佛說大方等頂王經》（1／8）</span></a></li>
+      <li><a href="day077/"><span class="d">第 77 天</span><span class="t">所生無所生</span><span class="r">《佛說大方等頂王經》（2／8）</span></a></li>
+      <li><a href="day078/"><span class="d">第 78 天</span><span class="t">當習深典，勿得志存雜句多辭</span><span class="r">《佛說大方等頂王經》（3／8）</span></a></li>
+      <li><a href="day079/"><span class="d">第 79 天</span><span class="t">猶如五事，成其屋宅</span><span class="r">《佛說大方等頂王經》（4／8）</span></a></li>
+      <li><a href="day080/"><span class="d">第 80 天</span><span class="t">猶如蓮華生於泥中</span><span class="r">《佛說大方等頂王經》（5／8）</span></a></li>
+      <li><a href="day081/"><span class="d">第 81 天</span><span class="t">佛猶良醫，經法如藥</span><span class="r">《佛說大方等頂王經》（6／8）</span></a></li>
+      <li><a href="day082/"><span class="d">第 82 天</span><span class="t">所以名頂王</span><span class="r">《佛說大方等頂王經》（7／8）</span></a></li>
+      <li><a href="day083/"><span class="d">第 83 天</span><span class="t">猶如有人執大炬火入于冥室</span><span class="r">《佛說大方等頂王經》（8／8）</span></a></li>
+    </ol>
+    <h2 class="ld-juan">持心梵天所問經<small>　西晉．竺法護譯</small></h2>
+    <ol class="ld-days">
+      <li><a href="day084/"><span class="d">第 84 天</span><span class="t">如來種種光明</span><span class="r">明網菩薩光品（1／2）</span></a></li>
+      <li><a href="day085/"><span class="d">第 85 天</span><span class="t">忍界從旦至食不行害心</span><span class="r">明網菩薩光品（2／2）</span></a></li>
+      <li><a href="day086/"><span class="d">第 86 天</span><span class="t">四事法</span><span class="r">四法品</span></a></li>
+      <li><a href="day087/"><span class="d">第 87 天</span><span class="t">不捨生死，不求泥洹</span><span class="r">分別法言品（1／3）</span></a></li>
+      <li><a href="day088/"><span class="d">第 88 天</span><span class="t">畏於虛空，不能離空</span><span class="r">分別法言品（2／3）</span></a></li>
+      <li><a href="day089/"><span class="d">第 89 天</span><span class="t">在俗如蓮華，堅住如太山</span><span class="r">分別法言品（3／3）</span></a></li>
+      <li><a href="day090/"><span class="d">第 90 天</span><span class="t">曉了苦無所起，斯謂聖諦</span><span class="r">解諸法品（1／4）</span></a></li>
+      <li><a href="day091/"><span class="d">第 91 天</span><span class="t">如師子步，如月盛滿</span><span class="r">解諸法品（2／4）</span></a></li>
+      <li><a href="day092/"><span class="d">第 92 天</span><span class="t">觀辭如幻，觀辭如響</span><span class="r">解諸法品（3／4）</span></a></li>
+      <li><a href="day093/"><span class="d">第 93 天</span><span class="t">如來三十二大哀</span><span class="r">解諸法品（4／4）</span></a></li>
+      <li><a href="day094/"><span class="d">第 94 天</span><span class="t">愚夫所行，吾行在彼</span><span class="r">難問品（1／3）</span></a></li>
+      <li><a href="day095/"><span class="d">第 95 天</span><span class="t">凡夫常得定意</span><span class="r">難問品（2／3）</span></a></li>
+      <li><a href="day096/"><span class="d">第 96 天</span><span class="t">幻師所化，久如當成佛</span><span class="r">難問品（3／3）；問談品（1／5）</span></a></li>
+      <li><a href="day097/"><span class="d">第 97 天</span><span class="t">婬怒癡徙著何所</span><span class="r">問談品（2／5）</span></a></li>
+      <li><a href="day098/"><span class="d">第 98 天</span><span class="t">無所行者則為道行</span><span class="r">問談品（3／5）</span></a></li>
+      <li><a href="day099/"><span class="d">第 99 天</span><span class="t">值見定光如來</span><span class="r">問談品（4／5）</span></a></li>
+      <li><a href="day100/"><span class="d">第 100 天</span><span class="t">法無言教</span><span class="r">問談品（5／5）；談論品（1／3）</span></a></li>
+    </ol>
+    <p class="ld-license">原文：大正藏經集部各經（每天頁面註明經號與譯者），依 CBETA 電子佛典一字不改（CBETA 採用的校正讀法與新式標點），〔　〕內為大正藏行號。CBETA 以 CC BY-NC-SA 4.0 授權非營利使用。白話、大意與註解為讀書會研讀用的自撰整理，以原文為準。本頁同樣以 CC BY-NC-SA 4.0 分享。</p>
+  </div></main>
+  <script>
+  (function(){
+    var root=document.documentElement,FK='jj-fs',v=1;
+    try{v=parseFloat(localStorage.getItem(FK))||1}catch(e){}
+    function set(x){v=Math.min(1.5,Math.max(.85,Math.round(x*100)/100));root.style.setProperty('--ld-fs',v);try{localStorage.setItem(FK,v)}catch(e){}}
+    set(v);
+    var tb=document.querySelector('.topbar'),tl=document.querySelector('.ld-tools');
+    function pin(){if(tb&&tl&&getComputedStyle(tb).position!=='static')tl.style.top=tb.getBoundingClientRect().height+'px'}
+    pin();window.addEventListener('resize',pin);
+    document.getElementById('fsDown').onclick=function(){set(v-.1)};
+    document.getElementById('fsUp').onclick=function(){set(v+.1)};
+    function off(){return (tl?(parseFloat(tl.style.top)||0)+tl.offsetHeight:0)+12}
+    var m=location.pathname.match(/day(\d+)\/?$/),last=null;
+    try{if(m)localStorage.setItem('jj-last',m[1]);last=localStorage.getItem('jj-last')}catch(e){}
+    var go=document.getElementById('ldResume');
+    if(go&&last&&!m){var a=document.querySelector('a[href="day'+last+'/"]');
+      if(a){var ps=null;try{ps=localStorage.getItem('jj-pos-'+last)}catch(e){}
+        var sec=ps&&/^p\d+$/.test(ps)&&ps!=='p1';
+        go.href='day'+last+'/'+(ps&&ps!=='p1'?'#'+ps:'');
+        go.querySelector('b').textContent='第 '+(+last)+' 天'+(sec?' §'+ps.slice(1):(ps==='ldQuiz'?' 自我檢測':(ps==='ldFocus'?' 今日重點':'')));
+        go.hidden=false;a.classList.add('cur')}}
+    if(m){var PK='jj-pos-'+m[1],rows=[].slice.call(document.querySelectorAll('.ld-row,#ldFocus,#ldQuiz')),tm=null,pill=null,y0=0;
+      function cur(){var y=off()+60,c=null;for(var i=0;i<rows.length;i++){if(rows[i].getBoundingClientRect().top<=y)c=rows[i];else break}return c}
+      window.addEventListener('scroll',function(){clearTimeout(tm);tm=setTimeout(function(){var c=cur();try{if(c)localStorage.setItem(PK,c.id)}catch(e){}},500);
+        if(pill&&Math.abs(scrollY-y0)>400){pill.remove();pill=null}},{passive:true});
+      var sv=null;try{sv=localStorage.getItem(PK)}catch(e){}
+      var el=sv&&document.getElementById(sv);
+      if(location.hash){var h=document.getElementById(location.hash.slice(1));
+        if(h)setTimeout(function(){window.scrollTo({top:h.getBoundingClientRect().top+scrollY-off(),behavior:'instant'})},0)}
+      else if(el&&sv!=='p1'){pill=document.createElement('button');pill.type='button';pill.className='ld-pill';
+        var ln=el.querySelector('.ln');
+        pill.innerHTML=(sv==='ldQuiz'?'上次讀到：自我檢測':(sv==='ldFocus'?'上次讀到：今日重點':'上次讀到 §'+sv.slice(1)+(ln?'　'+ln.textContent:'')))+'　→<small>點這裡接著讀</small>';
+        pill.onclick=function(){window.scrollTo({top:el.getBoundingClientRect().top+scrollY-off(),behavior:'instant'});pill.remove();pill=null};
+        document.body.appendChild(pill);y0=scrollY}}
+    var qz=document.getElementById('ldQuiz');
+    if(qz){var qs=qz.querySelectorAll('.qz');
+      qs.forEach(function(f){var ans=+f.dataset.ans,bs=f.querySelectorAll('button');
+        bs.forEach(function(b,i){b.onclick=function(){bs.forEach(function(x){x.disabled=true});
+          bs[ans].classList.add('ok');if(i!==ans)b.classList.add('ng');f.querySelector('.qz-why').hidden=false}})});
+      qz.querySelector('.qz-reset').onclick=function(){qs.forEach(function(f){f.querySelectorAll('button').forEach(function(b){b.disabled=false;b.classList.remove('ok','ng')});
+        f.querySelector('.qz-why').hidden=true});window.scrollTo({top:qz.getBoundingClientRect().top+scrollY-off(),behavior:'instant'})}}
+  })();
+  </script>
+  <script src="/assets/js/site.js"></script>
+</body>
+</html>

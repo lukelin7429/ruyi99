@@ -1,0 +1,21 @@
+{
+ "name": "經集部每日閱讀",
+ "short_name": "經集部每日讀",
+ "start_url": "/study-group/jingji/daily/",
+ "scope": "/study-group/jingji/daily/",
+ "display": "standalone",
+ "background_color": "#fbf9f5",
+ "theme_color": "#2f5d50",
+ "icons": [
+  {
+   "src": "/study-group/kosha/icons/kosa-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/study-group/kosha/icons/kosa-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
