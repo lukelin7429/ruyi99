@@ -1,0 +1,21 @@
+{
+ "name": "諸宗部每日閱讀",
+ "short_name": "諸宗每日讀",
+ "start_url": "/study-group/zhuzong/daily/",
+ "scope": "/study-group/zhuzong/daily/",
+ "display": "standalone",
+ "background_color": "#fbf9f5",
+ "theme_color": "#3d5266",
+ "icons": [
+  {
+   "src": "/study-group/kosha/icons/kosa-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/study-group/kosha/icons/kosa-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
