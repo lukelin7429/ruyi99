@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="icon" type="image/png" sizes="32x32" href="/study-group/kosha/icons/kosa-32.png">
+  <link rel="icon" type="image/svg+xml" href="/study-group/kosha/icons/kosa.svg">
+  <link rel="apple-touch-icon" href="/study-group/kosha/icons/kosa-180.png">
+  <link rel="manifest" href="/study-group/shizhuan/daily/manifest.webmanifest">
+  <meta name="theme-color" content="#7a4a2a">
+  <meta name="apple-mobile-web-app-title" content="史傳部每日讀">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <title>史傳部每日閱讀 · 如意精舍</title>
+  <meta name="description" content="大正藏史傳部九十六部依主題分七組每日讀：印度祖師傳、求法與地誌、高僧傳、宗派傳記與感應錄、禪宗燈錄、編年通史、護教論。每天約一千二百字原文，附白話、註解與自我檢測。">
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+  :root{--ld-ink:#24211d;--ld-muted:#6c6256;--ld-line:#e4dccf;--ld-paper:#fbf9f5;--ld-card:#fff;--ld-wash:#f5efe5;
+    --ld-accent:#8a5a14;--ld-leaf:#4f7460;--ld-font:'PingFang TC','Apple LiGothic Medium','Microsoft JhengHei',sans-serif;--ld-fs:1}
+  body{background:var(--ld-paper);color:var(--ld-ink);font-family:var(--ld-font)}
+  .ld-wrap{width:min(1120px,100%);margin:0 auto;padding:0 16px}
+  .ld-hero{padding:26px 0 22px;border-bottom:1px solid var(--ld-line);
+    background:radial-gradient(circle at 10% 0%,rgba(154,106,30,.13),transparent 42%),linear-gradient(160deg,rgba(79,116,96,.08),transparent 60%)}
+  .ld-crumb{font-size:.9rem;color:var(--ld-muted);display:flex;flex-wrap:wrap;gap:6px}
+  .ld-crumb a{color:var(--ld-muted)}
+  .ld-kicker{margin:14px 0 6px;color:var(--ld-leaf);font-weight:700;letter-spacing:.04em;font-size:1rem}
+  .ld-hero h1{margin:0;font-size:clamp(1.7rem,6vw,2.7rem);line-height:1.3;font-weight:800}
+  .ld-meta{margin:10px 0 0;color:var(--ld-muted);font-size:1rem}
+  .ld-lead{margin:14px 0 0;font-size:calc(1.12rem*var(--ld-fs));line-height:1.85;max-width:820px}
+  .ld-tools{position:sticky;top:0;z-index:20;background:rgba(251,249,245,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--ld-line)}
+  .ld-tools .ld-wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:6px;padding-bottom:6px}
+  .ld-tools span{color:var(--ld-muted);font-size:.95rem}
+  .ld-tools a{color:var(--ld-leaf);font-weight:700;text-decoration:none;font-size:.95rem;display:inline-flex;align-items:center;min-height:44px}
+  .ld-fsbtns{display:flex;gap:8px}
+  .ld-fsbtns button{font:inherit;font-size:1rem;min-width:48px;min-height:44px;border:1px solid var(--ld-line);border-radius:10px;background:#fff;color:var(--ld-ink);cursor:pointer}
+  main.ld-main{padding:18px 0 70px}
+  .ld-row{margin:0 0 22px;background:var(--ld-card);border:1px solid var(--ld-line);border-radius:14px;overflow:hidden;box-shadow:0 4px 18px rgba(40,30,20,.05)}
+  .ld-pair{display:grid;grid-template-columns:1fr}
+  .ld-src,.ld-plain{padding:18px 18px 16px}
+  .ld-src{background:var(--ld-wash)}
+  .ld-label{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px;font-size:.9rem;color:var(--ld-muted);font-weight:600;letter-spacing:.03em}
+  .ld-label .ln{font-variant-numeric:tabular-nums}
+  .ld-src p{margin:0 0 .6em;font-size:calc(1.26rem*var(--ld-fs));line-height:1.95;letter-spacing:.02em}
+  .ld-src p:last-child{margin-bottom:0}
+  .ld-verse{margin:.2em 0 .8em;padding:8px 0 8px 12px;border-left:3px solid rgba(154,106,30,.45)}
+  .ld-verse:last-child{margin-bottom:0}
+  .ld-verse span{display:block;font-size:calc(1.26rem*var(--ld-fs));line-height:1.9;letter-spacing:.02em;color:#4a3410}
+  .ld-verse i{font-style:normal;display:inline-block;white-space:nowrap}
+  .ld-verse i+i{margin-left:.8em}
+  .ld-src .ld-pinhead{margin:0 0 .7em;font-weight:800;color:var(--ld-accent);letter-spacing:.12em}
+  .ld-plain h2{margin:0 0 8px;font-size:calc(1.12rem*var(--ld-fs));color:var(--ld-accent)}
+  .ld-plain p{margin:0;font-size:calc(1.16rem*var(--ld-fs));line-height:1.9}
+  .ld-notes{border-top:1px dashed var(--ld-line);padding:4px 18px 12px}
+  .ld-notes summary{list-style:none;cursor:pointer;padding:12px 0;color:var(--ld-accent);font-weight:700;font-size:1.02rem;display:flex;align-items:center;gap:8px;min-height:44px}
+  .ld-notes summary::-webkit-details-marker{display:none}
+  .ld-notes summary::before{content:"▸";transition:transform .2s}
+  .ld-notes[open] summary::before{transform:rotate(90deg)}
+  .ld-note{margin:2px 0 14px}
+  .ld-note h3{margin:0 0 4px;font-size:calc(1.06rem*var(--ld-fs))}
+  .ld-note p{margin:0;font-size:calc(1.04rem*var(--ld-fs));line-height:1.85;color:#38322b}
+  .ld-box{margin:26px 0 0;padding:20px;border-radius:14px;background:var(--ld-card);border:1px solid var(--ld-line);font-size:calc(1.05rem*var(--ld-fs));line-height:1.85}
+  .ld-box h2{margin:0 0 8px;font-size:1.2rem}
+  .ld-focus{border-left:4px solid var(--ld-accent)}
+  .ld-focus ol{margin:0;padding-left:1.3em}
+  .ld-focus h2+ol+h2{margin-top:16px}
+  .ld-quiz{line-height:1.75}
+  .ld-quiz .qz-sub{margin:0 0 14px;color:var(--ld-muted);font-size:.9em}
+  .qz{border:0;margin:0 0 22px;padding:0;min-width:0}
+  .qz legend{font-weight:700;margin-bottom:8px;padding:0}
+  .qz-opts{display:grid;gap:8px}
+  .qz-opts button{display:block;width:100%;text-align:left;min-height:48px;padding:10px 14px;border-radius:10px;border:1px solid var(--ld-line);background:#fff;color:var(--ld-ink);font:inherit;line-height:1.6;cursor:pointer}
+  .qz-opts button[disabled]{cursor:default}
+  .qz-opts button.ok{border-color:var(--ld-leaf);background:#e9f2ec}
+  .qz-opts button.ng{border-color:#b5523b;background:#f8e9e5}
+  .qz-opts button.ok::before{content:'✓ ';color:var(--ld-leaf);font-weight:700}
+  .qz-opts button.ng::before{content:'✗ ';color:#b5523b;font-weight:700}
+  .qz-why{margin:10px 0 0;padding:10px 14px;border-radius:10px;background:var(--ld-wash);font-size:.95em}
+  .qz-reset{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--ld-line);background:#fff;font:inherit;cursor:pointer}
+  .ld-daynav{display:flex;justify-content:space-between;gap:10px;margin-top:18px}
+  .ld-daynav a{flex:1;min-height:52px;display:flex;flex-direction:column;justify-content:center;padding:8px 14px;border-radius:12px;border:1px solid var(--ld-line);background:#fff;color:var(--ld-ink);text-decoration:none;line-height:1.4}
+  .ld-daynav a small{color:var(--ld-muted)}
+  .ld-daynav a.nx{text-align:right}
+  .ld-license{margin-top:22px;font-size:.9rem;color:var(--ld-muted);line-height:1.7}
+  .ld-row,#ldFocus,#ldQuiz{scroll-margin-top:130px}
+  .ld-pill{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));width:max-content;max-width:calc(100% - 32px);transform:translateX(-50%);z-index:40;
+    min-height:48px;padding:10px 20px;border:0;border-radius:999px;background:var(--ld-leaf);color:#fff;font:inherit;font-weight:700;font-size:1rem;line-height:1.4;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.22);cursor:pointer}
+  .ld-pill small{display:block;font-weight:400;font-size:.82em;opacity:.9}
+  .ld-juan{margin:26px 0 10px;font-size:1.1rem;color:var(--ld-accent)}
+  .ld-juan:first-child{margin-top:6px}
+  .ld-days{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .ld-days a{display:grid;gap:3px;padding:14px 18px;border-radius:14px;background:var(--ld-card);border:1px solid var(--ld-line);color:var(--ld-ink);text-decoration:none;font-size:calc(1.05rem*var(--ld-fs))}
+  .ld-days .d{color:var(--ld-accent);font-weight:700;font-size:.9em}
+  .ld-days .t{font-weight:700;font-size:1.1em;line-height:1.45}
+  .ld-days .r{color:var(--ld-muted);font-size:.85em}
+  .ld-days a.cur{border-color:var(--ld-leaf);box-shadow:0 0 0 2px rgba(79,116,96,.25)}
+  .ld-resume{display:inline-flex;align-items:center;min-height:48px;margin-top:16px;padding:0 20px;border-radius:999px;background:var(--ld-leaf);color:#fff;text-decoration:none;font-weight:700}
+  .ld-resume[hidden]{display:none}
+  .ag-sutta{margin:30px 0 14px;padding:18px 20px;border-radius:14px;background:linear-gradient(160deg,rgba(79,116,96,.10),rgba(154,106,30,.06));border:1px solid var(--ld-line)}
+  .ag-sutta:first-child{margin-top:4px}
+  .ag-no{margin:0;color:var(--ld-leaf);font-weight:700;font-size:.95rem;letter-spacing:.03em}
+  .ag-sutta h2{margin:4px 0 8px;font-size:calc(1.35rem*var(--ld-fs));color:var(--ld-ink)}
+  .ag-gist{margin:0;font-size:calc(1.1rem*var(--ld-fs));line-height:1.85}
+  .ag-gist b{color:var(--ld-accent)}
+  .ag-par{margin:8px 0 0;font-size:.92rem;color:var(--ld-muted);line-height:1.7}
+  .ag-par a{color:var(--ld-leaf)}
+  .ag-end{margin:-8px 0 22px;text-align:right;color:var(--ld-muted);font-size:.9rem}
+  .jt-care{margin:10px 0 0;padding:10px 14px;border-left:4px solid var(--ld-accent);background:rgba(154,106,30,.07);border-radius:8px;font-size:.95rem;line-height:1.75}
+  .jt-care b{color:var(--ld-accent)}
+  .ag-hb{margin:8px 0 0;font-size:.92rem;color:var(--ld-muted);line-height:1.7}
+  @media(min-width:900px){
+    .ld-pair{grid-template-columns:1fr 1fr}
+    .ld-src{border-right:1px solid var(--ld-line)}
+    .ld-src,.ld-plain{padding:22px 24px}
+    .ld-notes{padding:4px 24px 14px}
+    .ld-hero{padding:40px 0 30px}
+  }
+  </style>
+</head>
+<body>
+  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><img class="brand-logo" src="/assets/img/ruyi-logo.png" alt="如意精舍" width="42" height="42"><span>如意精舍<small>RU-YI MEDITATION</small></span></a><nav class="nav"><a href="/">首頁</a><a href="/bhikkhuni/">法師簡介</a><a href="/study-group/" class="active">讀書會</a><a href="/news/">法會資訊</a><a href="/videos/">影音</a><a href="/column/">專欄</a><a href="/learn/">學習園地</a></nav></div></header>
+  <section class="ld-hero"><div class="ld-wrap">
+    <div class="ld-crumb"><a href="/">首頁</a><span>›</span><a href="/study-group/">讀書會</a><span>›</span><span>史傳部每日閱讀</span></div>
+    <p class="ld-kicker">史傳部．每日閱讀</p>
+    <h1>佛教史傳．每日一讀</h1>
+    <p class="ld-lead">大正藏第四十九至五十二冊的史傳部，收佛教兩千多年的傳記、遊記、燈錄、編年史與護教論，共九十六部。依主題分七組讀：一、印度的部派、結集與祖師傳（阿育王、馬鳴、龍樹、提婆、世親）；二、求法與地誌（法顯、玄奘《大唐西域記》、洛陽伽藍記、名山志）；三、高僧傳與別傳；四、宗派傳記與感應錄；五、禪宗燈錄；六、編年通史（佛祖統紀等）；七、護教與三教論（弘明集等），全部約 4,308 天。每天約一千二百字原文（CBETA，附大正藏行號），逐段附白話與註解；年號第一次出現時換算西元，古地名能確定的附今地名。神異、感應、預言照原文譯出，註解說明這是信仰敘事；書中對女性、外道、道教、種姓的古代偏見，註解會點出來。每天最後是今日重點、明天預告與五題自我檢測。目前已完成第 1–100 天。同一支手機或電腦會記住你讀到哪一天，下次打開這一頁，按「接著讀」就能回到上次的地方。</p>
+    <a id="ldResume" class="ld-resume" href="#" hidden>接著讀　<b></b>　→</a>
+  </div></section>
+  <div class="ld-tools"><div class="ld-wrap"><span>共 100 天</span><div class="ld-fsbtns"><button type="button" id="fsDown" aria-label="字縮小">A－</button><button type="button" id="fsUp" aria-label="字放大">A＋</button></div></div></div>
+  <main class="ld-main"><div class="ld-wrap">
+    <h2 class="ld-juan" style="border-bottom:2px solid #7a4a2a;margin-top:2.2em">第一組　印度：部派、結集與祖師傳</h2>
+    <h3 class="ld-juan">撰集三藏及雜藏傳<small>　失譯</small></h3>
+    <ol class="ld-days">
+      <li><a href="day0001/"><span class="d">第 1 天</span><span class="t">佛涅槃與第一次結集的開場</span><span class="r">撰集三藏及雜藏傳（1／3）</span></a></li>
+      <li><a href="day0002/"><span class="d">第 2 天</span><span class="t">如渴赴河：魔王來擾亂結集</span><span class="r">撰集三藏及雜藏傳（2／3）</span></a></li>
+      <li><a href="day0003/"><span class="d">第 3 天</span><span class="t">四阿含、戒律、大法與雜藏</span><span class="r">撰集三藏及雜藏傳（3／3）</span></a></li>
+    </ol>
+    <h3 class="ld-juan">迦葉結經<small>　後漢 安世高譯</small></h3>
+    <ol class="ld-days">
+      <li><a href="day0004/"><span class="d">第 4 天</span><span class="t">迦葉結經（一）：派年輕比丘去請憍梵波提</span><span class="r">迦葉結經（1／3）</span></a></li>
+      <li><a href="day0005/"><span class="d">第 5 天</span><span class="t">迦葉結經（二）：憍梵波提入滅與阿難的第一條過失</span><span class="r">迦葉結經（2／3）</span></a></li>
+      <li><a href="day0006/"><span class="d">第 6 天</span><span class="t">迦葉結經（三）：九條過失、阿難證果與「聞如是」</span><span class="r">迦葉結經（3／3）</span></a></li>
+    </ol>
+    <h3 class="ld-juan">迦丁比丘說當來變經<small>　失譯</small></h3>
+    <ol class="ld-days">
+      <li><a href="day0007/"><span class="d">第 7 天</span><span class="t">當來變經（一）：法將盡時的比丘</span><span class="r">迦丁比丘說當來變經（1／3）</span></a></li>
+      <li><a href="day0008/"><span class="d">第 8 天</span><span class="t">當來變經（二）：持戒者反被憎惡，三王入侵</span><span class="r">迦丁比丘說當來變經（2／3）</span></a></li>
+      <li><a href="day0009/"><span class="d">第 9 天</span><span class="t">當來變經（三）：拘睒彌最後大會</span><span class="r">迦丁比丘說當來變經（3／3）</span></a></li>
+    </ol>
+    <h3 class="ld-juan">佛使比丘迦旃延說法沒盡偈百二十章<small>　失譯</small></h3>
+    <ol class="ld-days">
+      <li><a href="day0010/"><span class="d">第 10 天</span><span class="t">法沒盡偈（一）：比丘相諍，三惡王出</span><span class="r">佛使比丘迦旃延說法沒盡偈百二十章（1／2）</span></a></li>
+      <li><a href="day0011/"><span class="d">第 11 天</span><span class="t">法沒盡偈（二）：須賴被殺，法燈已沒</span><span class="r">佛使比丘迦旃延說法沒盡偈百二十章（2／2）</span></a></li>
+    </ol>
+    <h3 class="ld-juan">大阿羅漢難提蜜多羅所說法住記<small>　唐 玄奘譯</small></h3>
+    <ol class="ld-days">
+      <li><a href="day0012/"><span class="d">第 12 天</span><span class="t">法住記（一）：十六大阿羅漢住世護法</span><span class="r">大阿羅漢難提蜜多羅所說法住記（1／2）</span></a></li>
+      <li><a href="day0013/"><span class="d">第 13 天</span><span class="t">法住記（二）：彌勒三會與種善根的人</span><span class="r">大阿羅漢難提蜜多羅所說法住記（2／2）</span></a></li>
+    </ol>
+    <h3 class="ld-juan">異部宗輪論<small>　世友菩薩造 唐 玄奘譯</small></h3>
+    <ol class="ld-days">
+      <li><a href="day0014/"><span class="d">第 14 天</span><span class="t">異部宗輪論（一）：大天五事與二十部</span><span class="r">異部宗輪論（1／3）</span></a></li>
+      <li><a href="day0015/"><span class="d">第 15 天</span><span class="t">異部宗輪論（二）：說一切有部的主張</span><span class="r">異部宗輪論（2／3）</span></a></li>
+      <li><a href="day0016/"><span class="d">第 16 天</span><span class="t">異部宗輪論（三）：犢子部、化地部、經量部</span><span class="r">異部宗輪論（3／3）</span></a></li>
+    </ol>
+    <h3 class="ld-juan">十八部論<small>　陳 真諦譯</small></h3>
+    <ol class="ld-days">
+      <li><a href="day0017/"><span class="d">第 17 天</span><span class="t">十八部論（一）：文殊問經的二十部預言</span><span class="r">分別部品（1／3）</span></a></li>
+      <li><a href="day0018/"><span class="d">第 18 天</span><span class="t">十八部論（二）：大眾系與薩婆多的根本見</span><span class="r">分別部品（2／3）</span></a></li>
+      <li><a href="day0019/"><span class="d">第 19 天</span><span class="t">十八部論（三）：犢子、化地、經量部與譯者考證</span><span class="r">分別部品（3／3）</span></a></li>
+    </ol>
+    <h3 class="ld-juan">部執異論<small>　天友菩薩造 陳 真諦譯</small></h3>
+    <ol class="ld-days">
+      <li><a href="day0020/"><span class="d">第 20 天</span><span class="t">部執異論（一）：真諦的譯本</span><span class="r">部執異論（1／3）</span></a></li>
+      <li><a href="day0021/"><span class="d">第 21 天</span><span class="t">部執異論（二）：說一切有部的四個理由</span><span class="r">部執異論（2／3）</span></a></li>
+      <li><a href="day0022/"><span class="d">第 22 天</span><span class="t">部執異論（三）：可住子部與二十部梵名</span><span class="r">部執異論（3／3）</span></a></li>
+    </ol>
+    <h3 class="ld-juan">釋迦譜<small>　梁 僧祐撰</small></h3>
+    <ol class="ld-days">
+      <li><a href="day0023/"><span class="d">第 23 天</span><span class="t">釋迦譜（一）：僧祐的序與劫初眾生</span><span class="r">釋迦譜；釋迦始祖劫初剎利相承姓譜第一（1／2）</span></a></li>
+      <li><a href="day0024/"><span class="d">第 24 天</span><span class="t">釋迦譜（二）：第一位民主與釋迦的王統</span><span class="r">釋迦始祖劫初剎利相承姓譜第一（2／2）</span></a></li>
+      <li><a href="day0025/"><span class="d">第 25 天</span><span class="t">釋迦譜（三）：瞿曇姓的由來</span><span class="r">釋迦賢劫初姓瞿曇緣譜第二</span></a></li>
+      <li><a href="day0026/"><span class="d">第 26 天</span><span class="t">釋迦譜（四）：「釋迦」這個姓怎麼來的</span><span class="r">釋迦近世祖始姓釋緣譜第三</span></a></li>
+      <li><a href="day0027/"><span class="d">第 27 天</span><span class="t">釋迦譜（五）：白象入胎，右脇降生</span><span class="r">釋迦降生釋種成佛緣譜第四（1／5）</span></a></li>
+      <li><a href="day0028/"><span class="d">第 28 天</span><span class="t">釋迦譜（六）：阿夷看相、入學、比武娶妃</span><span class="r">釋迦降生釋種成佛緣譜第四（2／5）</span></a></li>
+      <li><a href="day0029/"><span class="d">第 29 天</span><span class="t">釋迦譜（七）：納妃、四門出遊、夜半踰城</span><span class="r">釋迦降生釋種成佛緣譜第四（3／5）</span></a></li>
+      <li><a href="day0030/"><span class="d">第 30 天</span><span class="t">釋迦譜（八）：出家、六年苦行、魔女來擾</span><span class="r">釋迦降生釋種成佛緣譜第四（4／5）</span></a></li>
+      <li><a href="day0031/"><span class="d">第 31 天</span><span class="t">釋迦譜（九）：降魔成道；過去七佛</span><span class="r">釋迦降生釋種成佛緣譜第四（5／5）；釋迦在七佛末種姓眾數同異譜第五（1／2）</span></a></li>
+      <li><a href="day0032/"><span class="d">第 32 天</span><span class="t">釋迦譜（十）：七佛的弟子與父母；三千佛</span><span class="r">釋迦在七佛末種姓眾數同異譜第五（2／2）；釋迦同三千佛緣譜第六</span></a></li>
+      <li><a href="day0033/"><span class="d">第 33 天</span><span class="t">釋迦譜（十一）：釋迦的家族；四姓同稱釋子</span><span class="r">釋迦內外族姓名譜第七；釋迦弟子姓釋緣譜第八</span></a></li>
+      <li><a href="day0034/"><span class="d">第 34 天</span><span class="t">釋迦譜（十二）：一百位比丘各有所長</span><span class="r">釋迦四部名聞弟子譜第九</span></a></li>
+      <li><a href="day0035/"><span class="d">第 35 天</span><span class="t">釋迦譜（十三）：比丘尼五十人、優婆塞四十人</span><span class="r">名聞比丘尼五十人；名聞優婆塞四十人</span></a></li>
+      <li><a href="day0036/"><span class="d">第 36 天</span><span class="t">釋迦譜（十四）：優婆夷三十人；兜率天上的告別</span><span class="r">名聞優婆夷三十人；釋迦降生釋種成佛緣譜第四之一（1／6）</span></a></li>
+      <li><a href="day0037/"><span class="d">第 37 天</span><span class="t">釋迦譜（十五）：《因果經》的入胎與占夢</span><span class="r">釋迦降生釋種成佛緣譜第四之一（2／6）</span></a></li>
+      <li><a href="day0038/"><span class="d">第 38 天</span><span class="t">釋迦譜（十六）：九十九億天子隨生；藍毘尼園誕生</span><span class="r">釋迦降生釋種成佛緣譜第四之一（3／6）</span></a></li>
+      <li><a href="day0039/"><span class="d">第 39 天</span><span class="t">釋迦譜（十七）：行七步、三十四瑞</span><span class="r">釋迦降生釋種成佛緣譜第四之一（4／6）</span></a></li>
+      <li><a href="day0040/"><span class="d">第 40 天</span><span class="t">釋迦譜（十八）：命名悉達；八王同日生子</span><span class="r">釋迦降生釋種成佛緣譜第四之一（5／6）</span></a></li>
+      <li><a href="day0041/"><span class="d">第 41 天</span><span class="t">釋迦譜（十九）：阿私陀仙人占相</span><span class="r">釋迦降生釋種成佛緣譜第四之一（6／6）</span></a></li>
+      <li><a href="day0042/"><span class="d">第 42 天</span><span class="t">釋迦譜（二十）：三時殿、七歲就學</span><span class="r">釋迦降生釋種成佛緣譜第四之二（1／9）</span></a></li>
+      <li><a href="day0043/"><span class="d">第 43 天</span><span class="t">釋迦譜（二十一）：比武、灌頂、閻浮樹下</span><span class="r">釋迦降生釋種成佛緣譜第四之二（2／9）</span></a></li>
+      <li><a href="day0044/"><span class="d">第 44 天</span><span class="t">釋迦譜（二十二）：納耶輸陀羅；選妃故事三版本</span><span class="r">釋迦降生釋種成佛緣譜第四之二（3／9）</span></a></li>
+      <li><a href="day0045/"><span class="d">第 45 天</span><span class="t">釋迦譜（二十三）：東門見老、南門見病</span><span class="r">釋迦降生釋種成佛緣譜第四之二（4／9）</span></a></li>
+      <li><a href="day0046/"><span class="d">第 46 天</span><span class="t">釋迦譜（二十四）：憂陀夷勸五欲；西門見死人</span><span class="r">釋迦降生釋種成佛緣譜第四之二（5／9）</span></a></li>
+      <li><a href="day0047/"><span class="d">第 47 天</span><span class="t">釋迦譜（二十五）：北門見比丘；向父王辭行</span><span class="r">釋迦降生釋種成佛緣譜第四之二（6／9）</span></a></li>
+      <li><a href="day0048/"><span class="d">第 48 天</span><span class="t">釋迦譜（二十六）：指腹、三夢、夜觀伎女</span><span class="r">釋迦降生釋種成佛緣譜第四之二（7／9）</span></a></li>
+      <li><a href="day0049/"><span class="d">第 49 天</span><span class="t">釋迦譜（二十七）：夜半踰城、遣還車匿、自剃鬚髮</span><span class="r">釋迦降生釋種成佛緣譜第四之二（8／9）</span></a></li>
+      <li><a href="day0050/"><span class="d">第 50 天</span><span class="t">釋迦譜（二十八）：換袈裟、苦行林中問苦行</span><span class="r">釋迦降生釋種成佛緣譜第四之二（9／9）</span></a></li>
+      <li><a href="day0051/"><span class="d">第 51 天</span><span class="t">釋迦譜（二十九）：宮中失太子</span><span class="r">釋迦降生釋種成佛緣譜第四之三（1／9）</span></a></li>
+      <li><a href="day0052/"><span class="d">第 52 天</span><span class="t">釋迦譜（三十）：國王自責；王師出發尋太子</span><span class="r">釋迦降生釋種成佛緣譜第四之三（2／9）</span></a></li>
+      <li><a href="day0053/"><span class="d">第 53 天</span><span class="t">釋迦譜（三十一）：拒絕回宮；頻婆娑羅王讓國</span><span class="r">釋迦降生釋種成佛緣譜第四之三（3／9）</span></a></li>
+      <li><a href="day0054/"><span class="d">第 54 天</span><span class="t">釋迦譜（三十二）：病死不得相代；阿羅邏的冥初之說</span><span class="r">釋迦降生釋種成佛緣譜第四之三（4／9）</span></a></li>
+      <li><a href="day0055/"><span class="d">第 55 天</span><span class="t">釋迦譜（三十三）：問倒阿羅邏；六年苦行</span><span class="r">釋迦降生釋種成佛緣譜第四之三（5／9）</span></a></li>
+      <li><a href="day0056/"><span class="d">第 56 天</span><span class="t">釋迦譜（三十四）：放棄苦行；受乳糜；吉祥施草</span><span class="r">釋迦降生釋種成佛緣譜第四之三（6／9）</span></a></li>
+      <li><a href="day0057/"><span class="d">第 57 天</span><span class="t">釋迦譜（三十五）：魔女、魔軍、魔子的勸諫</span><span class="r">釋迦降生釋種成佛緣譜第四之三（7／9）</span></a></li>
+      <li><a href="day0058/"><span class="d">第 58 天</span><span class="t">釋迦譜（三十六）：地神作證；魔軍圍繞</span><span class="r">釋迦降生釋種成佛緣譜第四之三（8／9）</span></a></li>
+      <li><a href="day0059/"><span class="d">第 59 天</span><span class="t">釋迦譜（三十七）：負多神勸魔；魔王與菩薩的對偈</span><span class="r">釋迦降生釋種成佛緣譜第四之三（9／9）</span></a></li>
+      <li><a href="day0060/"><span class="d">第 60 天</span><span class="t">釋迦譜（三十八）：成道之夜：宿命智與天眼</span><span class="r">釋迦降生釋種成佛緣譜第四之四（1／10）</span></a></li>
+      <li><a href="day0061/"><span class="d">第 61 天</span><span class="t">釋迦譜（三十九）：十二因緣與成道</span><span class="r">釋迦降生釋種成佛緣譜第四之四（2／10）</span></a></li>
+      <li><a href="day0062/"><span class="d">第 62 天</span><span class="t">釋迦譜（四十）：梵天勸請；脩樓婆王為法捨妻子</span><span class="r">釋迦降生釋種成佛緣譜第四之四（3／10）</span></a></li>
+      <li><a href="day0063/"><span class="d">第 63 天</span><span class="t">釋迦譜（四十一）：受請說法；先為誰說？</span><span class="r">釋迦降生釋種成佛緣譜第四之四（4／10）</span></a></li>
+      <li><a href="day0064/"><span class="d">第 64 天</span><span class="t">釋迦譜（四十二）：三歸；優波伽；龍王護佛</span><span class="r">釋迦降生釋種成佛緣譜第四之四（5／10）</span></a></li>
+      <li><a href="day0065/"><span class="d">第 65 天</span><span class="t">釋迦譜（四十三）：初轉法輪</span><span class="r">釋迦降生釋種成佛緣譜第四之四（6／10）</span></a></li>
+      <li><a href="day0066/"><span class="d">第 66 天</span><span class="t">釋迦譜（四十四）：耶舍出家；最初的優婆塞</span><span class="r">釋迦降生釋種成佛緣譜第四之四（7／10）</span></a></li>
+      <li><a href="day0067/"><span class="d">第 67 天</span><span class="t">釋迦譜（四十五）：石室降龍；迦葉的「不如我道真」</span><span class="r">釋迦降生釋種成佛緣譜第四之四（8／10）</span></a></li>
+      <li><a href="day0068/"><span class="d">第 68 天</span><span class="t">釋迦譜（四十六）：舉斧不下；四洲取果</span><span class="r">釋迦降生釋種成佛緣譜第四之四（9／10）</span></a></li>
+      <li><a href="day0069/"><span class="d">第 69 天</span><span class="t">釋迦譜（四十七）：指地成池；糞中弊帛</span><span class="r">釋迦降生釋種成佛緣譜第四之四（10／10）</span></a></li>
+      <li><a href="day0070/"><span class="d">第 70 天</span><span class="t">釋迦譜（四十八）：「汝非羅漢」：迦葉歸佛</span><span class="r">釋迦降生釋種成佛緣譜第四之五（1／9）</span></a></li>
+      <li><a href="day0071/"><span class="d">第 71 天</span><span class="t">釋迦譜（四十九）：三迦葉歸佛；前往王舍城</span><span class="r">釋迦降生釋種成佛緣譜第四之五（2／9）</span></a></li>
+      <li><a href="day0072/"><span class="d">第 72 天</span><span class="t">釋迦譜（五十）：迦葉的告白；鑽火喻無我</span><span class="r">釋迦降生釋種成佛緣譜第四之五（3／9）</span></a></li>
+      <li><a href="day0073/"><span class="d">第 73 天</span><span class="t">釋迦譜（五十一）：不常不斷；竹林精舍</span><span class="r">釋迦降生釋種成佛緣譜第四之五（4／9）</span></a></li>
+      <li><a href="day0074/"><span class="d">第 74 天</span><span class="t">釋迦譜（五十二）：緣起偈；舍利弗與目犍連</span><span class="r">釋迦降生釋種成佛緣譜第四之五（5／9）</span></a></li>
+      <li><a href="day0075/"><span class="d">第 75 天</span><span class="t">釋迦譜（五十三）：《普曜》的舍利弗與目連；大迦葉出家</span><span class="r">釋迦降生釋種成佛緣譜第四之五（6／9）</span></a></li>
+      <li><a href="day0076/"><span class="d">第 76 天</span><span class="t">釋迦譜（五十四）：本生因緣；優陀耶回國</span><span class="r">釋迦降生釋種成佛緣譜第四之五（7／9）</span></a></li>
+      <li><a href="day0077/"><span class="d">第 77 天</span><span class="t">釋迦譜（五十五）：佛回迦毘羅衛</span><span class="r">釋迦降生釋種成佛緣譜第四之五（8／9）</span></a></li>
+      <li><a href="day0078/"><span class="d">第 78 天</span><span class="t">釋迦譜（五十六）：難陀不禮家僕；羅云的指環</span><span class="r">釋迦降生釋種成佛緣譜第四之五（9／9）</span></a></li>
+      <li><a href="day0079/"><span class="d">第 79 天</span><span class="t">釋迦譜（五十七）：大愛道出家與八敬法</span><span class="r">釋迦姨母大愛道出家記第十四</span></a></li>
+      <li><a href="day0080/"><span class="d">第 80 天</span><span class="t">釋迦譜（五十八）：淨飯王之死；佛為父擔棺</span><span class="r">釋迦父淨飯王泥洹記第十五</span></a></li>
+      <li><a href="day0081/"><span class="d">第 81 天</span><span class="t">釋迦譜（五十九）：忉利天為母說法；大愛道入滅</span><span class="r">釋迦母摩訶摩耶夫人記第十六；釋迦姨母大愛道泥洹記第十七（1／2）</span></a></li>
+      <li><a href="day0082/"><span class="d">第 82 天</span><span class="t">釋迦譜（六十）：大愛道的葬禮</span><span class="r">釋迦姨母大愛道泥洹記第十七（2／2）</span></a></li>
+      <li><a href="day0083/"><span class="d">第 83 天</span><span class="t">釋迦譜（六十一）：毘琉璃王的出身與屈辱</span><span class="r">釋種滅宿業緣記第十八（1／3）</span></a></li>
+      <li><a href="day0084/"><span class="d">第 84 天</span><span class="t">釋迦譜（六十二）：迦毘羅衛城破</span><span class="r">釋種滅宿業緣記第十八（2／3）</span></a></li>
+      <li><a href="day0085/"><span class="d">第 85 天</span><span class="t">釋迦譜（六十三）：琉璃王的結局；業報不可免</span><span class="r">釋種滅宿業緣記第十八（3／3）</span></a></li>
+      <li><a href="day0086/"><span class="d">第 86 天</span><span class="t">釋迦譜（六十四）：調達出家與阿鼻地獄</span><span class="r">釋迦從弟調達出家緣記第十</span></a></li>
+      <li><a href="day0087/"><span class="d">第 87 天</span><span class="t">釋迦譜（六十五）：優波離為上座；難陀被帶去出家</span><span class="r">釋迦從弟阿那律跋提出家緣記第十一；釋迦從弟孫陀羅難陀出家緣記第十二（1／2）</span></a></li>
+      <li><a href="day0088/"><span class="d">第 88 天</span><span class="t">釋迦譜（六十六）：羯羊鬪；獼猴王論欲</span><span class="r">釋迦從弟孫陀羅難陀出家緣記第十二（2／2）</span></a></li>
+      <li><a href="day0089/"><span class="d">第 89 天</span><span class="t">釋迦譜（六十七）：耶輸陀羅不肯放兒子</span><span class="r">釋迦子羅云出家緣記第十三（1／2）</span></a></li>
+      <li><a href="day0090/"><span class="d">第 90 天</span><span class="t">釋迦譜（六十八）：父母不聽不得出家</span><span class="r">釋迦子羅云出家緣記第十三（2／2）</span></a></li>
+      <li><a href="day0091/"><span class="d">第 91 天</span><span class="t">釋迦譜（六十九）：竹園精舍；須達聞佛名</span><span class="r">釋迦竹園精舍緣記第十九；釋迦祇洹精舍緣記第二十（1／4）</span></a></li>
+      <li><a href="day0092/"><span class="d">第 92 天</span><span class="t">釋迦譜（七十）：黃金布地</span><span class="r">釋迦祇洹精舍緣記第二十（2／4）</span></a></li>
+      <li><a href="day0093/"><span class="d">第 93 天</span><span class="t">釋迦譜（七十一）：舍利弗與勞度差鬥法</span><span class="r">釋迦祇洹精舍緣記第二十（3／4）</span></a></li>
+      <li><a href="day0094/"><span class="d">第 94 天</span><span class="t">釋迦譜（七十二）：螞蟻的九十一劫；祇園落成</span><span class="r">釋迦祇洹精舍緣記第二十（4／4）；釋迦髮爪塔緣記第二十一</span></a></li>
+      <li><a href="day0095/"><span class="d">第 95 天</span><span class="t">釋迦譜（七十三）：最早的佛像；阿育王的計謀</span><span class="r">釋迦天上四塔記第二十二；優填王造釋迦栴檀像記第二十三；波斯匿王造釋迦金像記第二十四；阿育王弟出家造石像記第二十五（1／2）</span></a></li>
+      <li><a href="day0096/"><span class="d">第 96 天</span><span class="t">釋迦譜（七十四）：七天的死期；佛影窟</span><span class="r">阿育王弟出家造石像記第二十五（2／2）；釋迦留影在石室記第二十六</span></a></li>
+      <li><a href="day0097/"><span class="d">第 97 天</span><span class="t">釋迦譜（七十五）：雙樹間的最後宣告</span><span class="r">釋迦雙樹般涅槃記第二十七（1／7）</span></a></li>
+      <li><a href="day0098/"><span class="d">第 98 天</span><span class="t">釋迦譜（七十六）：最後的供養</span><span class="r">釋迦雙樹般涅槃記第二十七（2／7）</span></a></li>
+      <li><a href="day0099/"><span class="d">第 99 天</span><span class="t">釋迦譜（七十七）：純陀的最後供養</span><span class="r">釋迦雙樹般涅槃記第二十七（3／7）</span></a></li>
+      <li><a href="day0100/"><span class="d">第 100 天</span><span class="t">釋迦譜（七十八）：右脇而臥</span><span class="r">釋迦雙樹般涅槃記第二十七（4／7）</span></a></li>
+    </ol>
+    <p class="ld-license">原文：失譯《撰集三藏及雜藏傳》（T49n2026）、後漢 安世高譯《迦葉結經》（T49n2027）、失譯《迦丁比丘說當來變經》（T49n2028）、失譯《佛使比丘迦旃延說法沒盡偈百二十章》（T49n2029）、唐 玄奘譯《大阿羅漢難提蜜多羅所說法住記》（T49n2030）、世友菩薩造 唐 玄奘譯《異部宗輪論》（T49n2031）、陳 真諦譯《十八部論》（T49n2032）、天友菩薩造 陳 真諦譯《部執異論》（T49n2033）、梁 僧祐撰《釋迦譜》（T50n2040）、唐 道宣撰《釋迦氏譜》（T50n2041）、西晉 安法欽譯《阿育王傳》（T50n2042）、梁 僧伽婆羅譯《阿育王經》（T50n2043）、失譯《天尊說阿育王譬喻經》（T50n2044）、符秦 曇摩難提譯《阿育王息壞目因緣經》（T50n2045）、後秦 鳩摩羅什譯《馬鳴菩薩傳》（T50n2046）、姚秦 鳩摩羅什譯《龍樹菩薩傳》（T50n2047a）、姚秦 鳩摩羅什譯《龍樹菩薩傳》（T50n2047b）、姚秦 鳩摩羅什譯《提婆菩薩傳》（T50n2048）、陳 真諦譯《婆藪槃豆法師傳》（T50n2049）、元魏 吉迦夜共曇曜譯《付法藏因緣傳》（T50n2058）、東晉 法顯記《高僧法顯傳》（T51n2085）、《北魏僧惠生使西域記》（T51n2086）、唐 玄奘譯．辯機撰《大唐西域記》（T51n2087）、唐 道宣撰《釋迦方志》（T51n2088）、新羅 慧超唐圓照等撰《遊方記抄》（T51n2089）、唐 法成譯《釋迦牟尼如來像法滅盡之記》（T51n2090）、《燉煌錄》（T51n2091）、元魏 楊衒之撰《洛陽伽藍記》（T51n2092）、唐 段成式撰《寺塔記》（T51n2093）、《梁京寺記》（T51n2094）、宋 陳舜俞撰《廬山記》（T51n2095）、唐 徐靈府撰《天台山記》（T51n2096）、宋 陳田夫撰《南嶽總勝集》（T51n2097）、唐 慧祥撰《古清涼傳》（T51n2098）、宋 延一編《廣清涼傳》（T51n2099）、宋 張商英述《續清涼傳》（T51n2100）、元 盛熙明述《補陀洛迦山傳》（T51n2101）、隋 灌頂撰《隋天台智者大師別傳》（T50n2050）、唐 彥琮撰《唐護法沙門法琳別傳》（T50n2051）、唐 冥詳撰《大唐故三藏玄奘法師行狀》（T50n2052）、唐 慧立本．彥悰箋《大唐大慈恩寺三藏法師傳》（T50n2053）、新羅 崔致遠撰《唐大薦福寺故寺主翻經大德法藏和尚傳》（T50n2054）、唐 李華撰《玄宗朝翻經三藏善無畏贈鴻臚卿行狀》（T50n2055）、唐 趙遷撰《大唐故大德贈司空大辨正廣智不空三藏行狀》（T50n2056）、《大唐青龍寺三朝供奉大德行狀》（T50n2057）、梁 慧皎撰《高僧傳》（T50n2059）、唐 道宣撰《續高僧傳》（T50n2060）、宋 贊寧等撰《宋高僧傳》（T50n2061）、明 如惺撰《大明高僧傳》（T50n2062）、梁 寶唱撰《比丘尼傳》（T50n2063）、《神僧傳》（T50n2064）、高麗 覺訓撰《海東高僧傳》（T50n2065）、唐 義淨撰《大唐西域求法高僧傳》（T51n2066）、唐 惠詳撰《弘贊法華傳》（T51n2067）、唐 僧詳撰《法華傳記》（T51n2068）、宋 士衡編《天台九祖傳》（T51n2069）、《往生西方淨土瑞應傳》（T51n2070）、宋 戒珠敘《淨土往生傳》（T51n2071）、明 袾宏輯《往生集》（T51n2072）、唐 法藏集《華嚴經傳記》（T51n2073）、唐 惠英撰．胡幽貞纂《大方廣佛華嚴經感應傳》（T51n2074）、《曆代法寶記》（T51n2075）、唐 唐臨撰《冥報記》（T51n2082）、唐 懷信述《釋門自鏡錄》（T51n2083）、宋 非濁集《三寶感應要略錄》（T51n2084）、宋 道原纂《景德傳燈錄》（T51n2076）、明 居頂輯《續傳燈錄》（T51n2077）、宋 契嵩編《傳法正宗記》（T51n2078）、宋 契嵩撰《傳法正宗定祖圖》（T51n2079）、宋 契嵩編《傳法正宗論》（T51n2080）、唐 海雲記《兩部大法相承師資付法記》（T51n2081）、隋 費長房撰《歷代三寶紀》（T49n2034）、宋 志磐撰《佛祖統紀》（T49n2035）、元 念常集《佛祖歷代通載》（T49n2036）、元 覺岸編《釋氏稽古略》（T49n2037）、明 幻輪編《釋鑑稽古略續集》（T49n2038）、高麗 一然撰《三國遺事》（T49n2039）、梁 僧祐撰《弘明集》（T52n2102）、唐 道宣撰《廣弘明集》（T52n2103）、唐 道宣撰《集古今佛道論衡》（T52n2104）、唐 智昇撰《續集古今佛道論衡》（T52n2105）、唐 道宣撰《集神州三寶感通錄》（T52n2106）、唐 道宣撰《道宣律師感通錄》（T52n2107）、唐 彥悰纂錄《集沙門不應拜俗等事》（T52n2108）、唐 法琳撰《破邪論》（T52n2109）、唐 法琳撰《辯正論》（T52n2110）、唐 復禮撰《十門辯惑論》（T52n2111）、唐 玄嶷撰《甄正論》（T52n2112）、唐 神清撰．慧寶注《北山錄》（T52n2113）、宋 張商英述《護法論》（T52n2114）、宋 契嵩撰《鐔津文集》（T52n2115）、元 祥邁撰《辯偽錄》（T52n2116）、元 劉謐撰《三教平心論》（T52n2117）、師子比丘述註《折疑論》（T52n2118）、《寺沙門玄奘上表記》（T52n2119）、唐 圓照集《代宗朝贈司空大辨正廣智三藏和上表制集》（T52n2120），依 CBETA 電子佛典一字不改（CBETA 採用的校正讀法與新式標點），〔　〕內為大正藏行號。CBETA 以 CC BY-NC-SA 4.0 授權非營利使用。白話、大意與註解為讀書會研讀用的自撰整理，以原文為準。本頁同樣以 CC BY-NC-SA 4.0 分享。</p>
+  </div></main>
+  <script>
+  (function(){
+    var root=document.documentElement,FK='sz-fs',v=1;
+    try{v=parseFloat(localStorage.getItem(FK))||1}catch(e){}
+    function set(x){v=Math.min(1.5,Math.max(.85,Math.round(x*100)/100));root.style.setProperty('--ld-fs',v);try{localStorage.setItem(FK,v)}catch(e){}}
+    set(v);
+    var tb=document.querySelector('.topbar'),tl=document.querySelector('.ld-tools');
+    function pin(){if(tb&&tl&&getComputedStyle(tb).position!=='static')tl.style.top=tb.getBoundingClientRect().height+'px'}
+    pin();window.addEventListener('resize',pin);
+    document.getElementById('fsDown').onclick=function(){set(v-.1)};
+    document.getElementById('fsUp').onclick=function(){set(v+.1)};
+    function off(){return (tl?(parseFloat(tl.style.top)||0)+tl.offsetHeight:0)+12}
+    var m=location.pathname.match(/day(\d+)\/?$/),last=null;
+    try{if(m)localStorage.setItem('sz-last',m[1]);last=localStorage.getItem('sz-last')}catch(e){}
+    var go=document.getElementById('ldResume');
+    if(go&&last&&!m){var a=document.querySelector('a[href="day'+last+'/"]');
+      if(a){var ps=null;try{ps=localStorage.getItem('sz-pos-'+last)}catch(e){}
+        var sec=ps&&/^p\d+$/.test(ps)&&ps!=='p1';
+        go.href='day'+last+'/'+(ps&&ps!=='p1'?'#'+ps:'');
+        go.querySelector('b').textContent='第 '+(+last)+' 天'+(sec?' §'+ps.slice(1):(ps==='ldQuiz'?' 自我檢測':(ps==='ldFocus'?' 今日重點':'')));
+        go.hidden=false;a.classList.add('cur')}}
+    if(m){var PK='sz-pos-'+m[1],rows=[].slice.call(document.querySelectorAll('.ld-row,#ldFocus,#ldQuiz')),tm=null,pill=null,y0=0;
+      function cur(){var y=off()+60,c=null;for(var i=0;i<rows.length;i++){if(rows[i].getBoundingClientRect().top<=y)c=rows[i];else break}return c}
+      window.addEventListener('scroll',function(){clearTimeout(tm);tm=setTimeout(function(){var c=cur();try{if(c)localStorage.setItem(PK,c.id)}catch(e){}},500);
+        if(pill&&Math.abs(scrollY-y0)>400){pill.remove();pill=null}},{passive:true});
+      var sv=null;try{sv=localStorage.getItem(PK)}catch(e){}
+      var el=sv&&document.getElementById(sv);
+      if(location.hash){var h=document.getElementById(location.hash.slice(1));
+        if(h)setTimeout(function(){window.scrollTo({top:h.getBoundingClientRect().top+scrollY-off(),behavior:'instant'})},0)}
+      else if(el&&sv!=='p1'){pill=document.createElement('button');pill.type='button';pill.className='ld-pill';
+        var ln=el.querySelector('.ln');
+        pill.innerHTML=(sv==='ldQuiz'?'上次讀到：自我檢測':(sv==='ldFocus'?'上次讀到：今日重點':'上次讀到 §'+sv.slice(1)+(ln?'　'+ln.textContent:'')))+'　→<small>點這裡接著讀</small>';
+        pill.onclick=function(){window.scrollTo({top:el.getBoundingClientRect().top+scrollY-off(),behavior:'instant'});pill.remove();pill=null};
+        document.body.appendChild(pill);y0=scrollY}}
+    var qz=document.getElementById('ldQuiz');
+    if(qz){var qs=qz.querySelectorAll('.qz');
+      qs.forEach(function(f){var ans=+f.dataset.ans,bs=f.querySelectorAll('button');
+        bs.forEach(function(b,i){b.onclick=function(){bs.forEach(function(x){x.disabled=true});
+          bs[ans].classList.add('ok');if(i!==ans)b.classList.add('ng');f.querySelector('.qz-why').hidden=false}})});
+      qz.querySelector('.qz-reset').onclick=function(){qs.forEach(function(f){f.querySelectorAll('button').forEach(function(b){b.disabled=false;b.classList.remove('ok','ng')});
+        f.querySelector('.qz-why').hidden=true});window.scrollTo({top:qz.getBoundingClientRect().top+scrollY-off(),behavior:'instant'})}}
+  })();
+  </script>
+  <script src="/assets/js/site.js"></script>
+</body>
+</html>
