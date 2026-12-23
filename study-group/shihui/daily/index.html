@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="icon" type="image/png" sizes="32x32" href="/study-group/kosha/icons/kosa-32.png">
+  <link rel="icon" type="image/svg+xml" href="/study-group/kosha/icons/kosa.svg">
+  <link rel="apple-touch-icon" href="/study-group/kosha/icons/kosa-180.png">
+  <link rel="manifest" href="/study-group/shihui/daily/manifest.webmanifest">
+  <meta name="theme-color" content="#6b4a2b">
+  <meta name="apple-mobile-web-app-title" content="事彙每日讀">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <title>事彙與雜部每日閱讀 · 如意精舍</title>
+  <meta name="description" content="大正藏事彙部（經律異相、法苑珠林、諸經要集、翻譯名義集等）、外教部（數論、勝論、摩尼教、景教文獻）、目錄部精選（出三藏記集、古今譯經圖紀）、古逸部與疑似部（敦煌寫本），每天一段，附白話、名相解釋、註解與自我檢測。">
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+  :root{--ld-ink:#24211d;--ld-muted:#6c6256;--ld-line:#e4dccf;--ld-paper:#fbf9f5;--ld-card:#fff;--ld-wash:#f5efe5;
+    --ld-accent:#8a5a14;--ld-leaf:#4f7460;--ld-font:'PingFang TC','Apple LiGothic Medium','Microsoft JhengHei',sans-serif;--ld-fs:1}
+  body{background:var(--ld-paper);color:var(--ld-ink);font-family:var(--ld-font)}
+  .ld-wrap{width:min(1120px,100%);margin:0 auto;padding:0 16px}
+  .ld-hero{padding:26px 0 22px;border-bottom:1px solid var(--ld-line);
+    background:radial-gradient(circle at 10% 0%,rgba(154,106,30,.13),transparent 42%),linear-gradient(160deg,rgba(79,116,96,.08),transparent 60%)}
+  .ld-crumb{font-size:.9rem;color:var(--ld-muted);display:flex;flex-wrap:wrap;gap:6px}
+  .ld-crumb a{color:var(--ld-muted)}
+  .ld-kicker{margin:14px 0 6px;color:var(--ld-leaf);font-weight:700;letter-spacing:.04em;font-size:1rem}
+  .ld-hero h1{margin:0;font-size:clamp(1.7rem,6vw,2.7rem);line-height:1.3;font-weight:800}
+  .ld-meta{margin:10px 0 0;color:var(--ld-muted);font-size:1rem}
+  .ld-lead{margin:14px 0 0;font-size:calc(1.12rem*var(--ld-fs));line-height:1.85;max-width:820px}
+  .ld-tools{position:sticky;top:0;z-index:20;background:rgba(251,249,245,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--ld-line)}
+  .ld-tools .ld-wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:6px;padding-bottom:6px}
+  .ld-tools span{color:var(--ld-muted);font-size:.95rem}
+  .ld-tools a{color:var(--ld-leaf);font-weight:700;text-decoration:none;font-size:.95rem;display:inline-flex;align-items:center;min-height:44px}
+  .ld-fsbtns{display:flex;gap:8px}
+  .ld-fsbtns button{font:inherit;font-size:1rem;min-width:48px;min-height:44px;border:1px solid var(--ld-line);border-radius:10px;background:#fff;color:var(--ld-ink);cursor:pointer}
+  main.ld-main{padding:18px 0 70px}
+  .ld-row{margin:0 0 22px;background:var(--ld-card);border:1px solid var(--ld-line);border-radius:14px;overflow:hidden;box-shadow:0 4px 18px rgba(40,30,20,.05)}
+  .ld-pair{display:grid;grid-template-columns:1fr}
+  .ld-src,.ld-plain{padding:18px 18px 16px}
+  .ld-src{background:var(--ld-wash)}
+  .ld-label{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px;font-size:.9rem;color:var(--ld-muted);font-weight:600;letter-spacing:.03em}
+  .ld-label .ln{font-variant-numeric:tabular-nums}
+  .ld-src p{margin:0 0 .6em;font-size:calc(1.26rem*var(--ld-fs));line-height:1.95;letter-spacing:.02em}
+  .ld-src p:last-child{margin-bottom:0}
+  .ld-verse{margin:.2em 0 .8em;padding:8px 0 8px 12px;border-left:3px solid rgba(154,106,30,.45)}
+  .ld-verse:last-child{margin-bottom:0}
+  .ld-verse span{display:block;font-size:calc(1.26rem*var(--ld-fs));line-height:1.9;letter-spacing:.02em;color:#4a3410}
+  .ld-verse i{font-style:normal;display:inline-block;white-space:nowrap}
+  .ld-verse i+i{margin-left:.8em}
+  .ld-src .ld-pinhead{margin:0 0 .7em;font-weight:800;color:var(--ld-accent);letter-spacing:.12em}
+  .ld-plain h2{margin:0 0 8px;font-size:calc(1.12rem*var(--ld-fs));color:var(--ld-accent)}
+  .ld-plain p{margin:0;font-size:calc(1.16rem*var(--ld-fs));line-height:1.9}
+  .ld-notes{border-top:1px dashed var(--ld-line);padding:4px 18px 12px}
+  .ld-notes summary{list-style:none;cursor:pointer;padding:12px 0;color:var(--ld-accent);font-weight:700;font-size:1.02rem;display:flex;align-items:center;gap:8px;min-height:44px}
+  .ld-notes summary::-webkit-details-marker{display:none}
+  .ld-notes summary::before{content:"▸";transition:transform .2s}
+  .ld-notes[open] summary::before{transform:rotate(90deg)}
+  .ld-note{margin:2px 0 14px}
+  .ld-note h3{margin:0 0 4px;font-size:calc(1.06rem*var(--ld-fs))}
+  .ld-note p{margin:0;font-size:calc(1.04rem*var(--ld-fs));line-height:1.85;color:#38322b}
+  .ld-box{margin:26px 0 0;padding:20px;border-radius:14px;background:var(--ld-card);border:1px solid var(--ld-line);font-size:calc(1.05rem*var(--ld-fs));line-height:1.85}
+  .ld-box h2{margin:0 0 8px;font-size:1.2rem}
+  .ld-focus{border-left:4px solid var(--ld-accent)}
+  .ld-focus ol{margin:0;padding-left:1.3em}
+  .ld-focus h2+ol+h2{margin-top:16px}
+  .ld-quiz{line-height:1.75}
+  .ld-quiz .qz-sub{margin:0 0 14px;color:var(--ld-muted);font-size:.9em}
+  .qz{border:0;margin:0 0 22px;padding:0;min-width:0}
+  .qz legend{font-weight:700;margin-bottom:8px;padding:0}
+  .qz-opts{display:grid;gap:8px}
+  .qz-opts button{display:block;width:100%;text-align:left;min-height:48px;padding:10px 14px;border-radius:10px;border:1px solid var(--ld-line);background:#fff;color:var(--ld-ink);font:inherit;line-height:1.6;cursor:pointer}
+  .qz-opts button[disabled]{cursor:default}
+  .qz-opts button.ok{border-color:var(--ld-leaf);background:#e9f2ec}
+  .qz-opts button.ng{border-color:#b5523b;background:#f8e9e5}
+  .qz-opts button.ok::before{content:'✓ ';color:var(--ld-leaf);font-weight:700}
+  .qz-opts button.ng::before{content:'✗ ';color:#b5523b;font-weight:700}
+  .qz-why{margin:10px 0 0;padding:10px 14px;border-radius:10px;background:var(--ld-wash);font-size:.95em}
+  .qz-reset{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--ld-line);background:#fff;font:inherit;cursor:pointer}
+  .ld-daynav{display:flex;justify-content:space-between;gap:10px;margin-top:18px}
+  .ld-daynav a{flex:1;min-height:52px;display:flex;flex-direction:column;justify-content:center;padding:8px 14px;border-radius:12px;border:1px solid var(--ld-line);background:#fff;color:var(--ld-ink);text-decoration:none;line-height:1.4}
+  .ld-daynav a small{color:var(--ld-muted)}
+  .ld-daynav a.nx{text-align:right}
+  .ld-license{margin-top:22px;font-size:.9rem;color:var(--ld-muted);line-height:1.7}
+  .ld-row,#ldFocus,#ldQuiz{scroll-margin-top:130px}
+  .ld-pill{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));width:max-content;max-width:calc(100% - 32px);transform:translateX(-50%);z-index:40;
+    min-height:48px;padding:10px 20px;border:0;border-radius:999px;background:var(--ld-leaf);color:#fff;font:inherit;font-weight:700;font-size:1rem;line-height:1.4;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.22);cursor:pointer}
+  .ld-pill small{display:block;font-weight:400;font-size:.82em;opacity:.9}
+  .ld-juan{margin:26px 0 10px;font-size:1.1rem;color:var(--ld-accent)}
+  .ld-juan:first-child{margin-top:6px}
+  .ld-days{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .ld-days a{display:grid;gap:3px;padding:14px 18px;border-radius:14px;background:var(--ld-card);border:1px solid var(--ld-line);color:var(--ld-ink);text-decoration:none;font-size:calc(1.05rem*var(--ld-fs))}
+  .ld-days .d{color:var(--ld-accent);font-weight:700;font-size:.9em}
+  .ld-days .t{font-weight:700;font-size:1.1em;line-height:1.45}
+  .ld-days .r{color:var(--ld-muted);font-size:.85em}
+  .ld-days a.cur{border-color:var(--ld-leaf);box-shadow:0 0 0 2px rgba(79,116,96,.25)}
+  .ld-resume{display:inline-flex;align-items:center;min-height:48px;margin-top:16px;padding:0 20px;border-radius:999px;background:var(--ld-leaf);color:#fff;text-decoration:none;font-weight:700}
+  .ld-resume[hidden]{display:none}
+  .ag-sutta{margin:30px 0 14px;padding:18px 20px;border-radius:14px;background:linear-gradient(160deg,rgba(79,116,96,.10),rgba(154,106,30,.06));border:1px solid var(--ld-line)}
+  .ag-sutta:first-child{margin-top:4px}
+  .ag-no{margin:0;color:var(--ld-leaf);font-weight:700;font-size:.95rem;letter-spacing:.03em}
+  .ag-sutta h2{margin:4px 0 8px;font-size:calc(1.35rem*var(--ld-fs));color:var(--ld-ink)}
+  .ag-gist{margin:0;font-size:calc(1.1rem*var(--ld-fs));line-height:1.85}
+  .ag-gist b{color:var(--ld-accent)}
+  .ag-par{margin:8px 0 0;font-size:.92rem;color:var(--ld-muted);line-height:1.7}
+  .ag-par a{color:var(--ld-leaf)}
+  .ag-end{margin:-8px 0 22px;text-align:right;color:var(--ld-muted);font-size:.9rem}
+  .jt-care{margin:10px 0 0;padding:10px 14px;border-left:4px solid var(--ld-accent);background:rgba(154,106,30,.07);border-radius:8px;font-size:.95rem;line-height:1.75}
+  .jt-care b{color:var(--ld-accent)}
+  .ag-hb{margin:8px 0 0;font-size:.92rem;color:var(--ld-muted);line-height:1.7}
+  @media(min-width:900px){
+    .ld-pair{grid-template-columns:1fr 1fr}
+    .ld-src{border-right:1px solid var(--ld-line)}
+    .ld-src,.ld-plain{padding:22px 24px}
+    .ld-notes{padding:4px 24px 14px}
+    .ld-hero{padding:40px 0 30px}
+  }
+  </style>
+</head>
+<body>
+  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><img class="brand-logo" src="/assets/img/ruyi-logo.png" alt="如意精舍" width="42" height="42"><span>如意精舍<small>RU-YI MEDITATION</small></span></a><nav class="nav"><a href="/">首頁</a><a href="/bhikkhuni/">法師簡介</a><a href="/study-group/" class="active">讀書會</a><a href="/news/">法會資訊</a><a href="/videos/">影音</a><a href="/column/">專欄</a><a href="/learn/">學習園地</a></nav></div></header>
+  <section class="ld-hero"><div class="ld-wrap">
+    <div class="ld-crumb"><a href="/">首頁</a><span>›</span><a href="/study-group/">讀書會</a><span>›</span><span>事彙與雜部每日閱讀</span></div>
+    <p class="ld-kicker">事彙與雜部．每日閱讀</p>
+    <h1>佛教的百科、外教、經錄與敦煌寫本．每日一讀</h1>
+    <p class="ld-lead">大正藏第五十三至五十五冊與第八十五冊，收的不是一部部的經論，而是古人整理佛教知識的書，以及後來才重新出土的寫本，分五組讀。第一組事彙部：梁代寶唱的《經律異相》、唐代道世的《法苑珠林》與《諸經要集》（把經律裡的故事與教理分類編排的佛教百科）、《法門名義集》、義淨的《南海寄歸內法傳》（七世紀印度與南海寺院生活的實錄）、贊寧的《大宋僧史略》、道誠的《釋氏要覽》、法雲的《翻譯名義集》（梵漢名相辭典）。第二組外教部：佛教收錄的數論、勝論論書，以及摩尼教、景教的漢文文獻，還有佛道爭論中的偽作《老子化胡經》。第三組目錄部精選：僧祐《出三藏記集》的經序與譯經者傳記、靖邁《古今譯經圖紀》。第四組古逸部：敦煌出土、久已失傳的經疏、禪宗早期文獻、禮懺文與變文。第五組疑似部：歷代經錄判為「疑偽」的經典。全部約 3,369 天。每天約一千二百字原文（CBETA，附大正藏行號），逐段附白話與註解；書中引用的經文都譯出並註明出處，敦煌寫本的缺字照原樣標出；名相第一次出現時附梵文或英文。每天最後是今日重點、明天預告與五題自我檢測。目前已完成第 1–100 天。同一支手機或電腦會記住你讀到哪一天，下次打開這一頁，按「接著讀」就能回到上次的地方。</p>
+    <a id="ldResume" class="ld-resume" href="#" hidden>接著讀　<b></b>　→</a>
+  </div></section>
+  <div class="ld-tools"><div class="ld-wrap"><span>共 100 天</span><div class="ld-fsbtns"><button type="button" id="fsDown" aria-label="字縮小">A－</button><button type="button" id="fsUp" aria-label="字放大">A＋</button></div></div></div>
+  <main class="ld-main"><div class="ld-wrap">
+    <h2 class="ld-juan" style="border-bottom:2px solid var(--line,#ddd)">第一組　事彙部</h2>
+    <h3 class="ld-juan">經律異相<small>　梁 寶唱等集．T2121</small></h3>
+    <ol class="ld-days">
+      <li><a href="day0001/"><span class="d">第 1 天</span><span class="t">五十卷的佛教故事百科：序與四天王天</span><span class="r">序；四天王天一</span></a></li>
+      <li><a href="day0002/"><span class="d">第 2 天</span><span class="t">須彌山頂的天城與天人五衰</span><span class="r">忉利天第二；炎摩天第三～兜率天第四；化樂天第五～他化自在天第六；魔天第七～色界二十三天第二</span></a></li>
+      <li><a href="day0003/"><span class="d">第 3 天</span><span class="t">色界諸天：大梵天的自負與淨居天</span><span class="r">梵身天第一～大梵天第四；光天第五～遍淨天第十二；嚴飾天第十三～善見天第二十</span></a></li>
+      <li><a href="day0004/"><span class="d">第 4 天</span><span class="t">無色界與三小災</span><span class="r">大善見天第二十一～無色四天第三；三小災第一</span></a></li>
+      <li><a href="day0005/"><span class="d">第 5 天</span><span class="t">七日並出：世界怎麼毀壞，又怎麼重新開始</span><span class="r">三大災第二（1／2）</span></a></li>
+      <li><a href="day0006/"><span class="d">第 6 天</span><span class="t">第一位國王、阿修羅王與劫有多長</span><span class="r">三大災第二（2／2）；劫之修短第三～日四</span></a></li>
+      <li><a href="day0007/"><span class="d">第 7 天</span><span class="t">月亮的圓缺、日月蝕與占雨不準的五個理由</span><span class="r">月五～星六；雷七～風十；雨十一</span></a></li>
+      <li><a href="day0008/"><span class="d">第 8 天</span><span class="t">落井的野干為帝釋說法</span><span class="r">帝釋從野干受戒法一；帝釋受不報戒修羅攻之繫以五縛二～帝釋應生驢中歸依三寶從胎而殞還依本身三</span></a></li>
+      <li><a href="day0009/"><span class="d">第 9 天</span><span class="t">被分光的布施與會說南無佛的嬰兒</span><span class="r">悉鞞梨天子先身布施四；日天王問日月往行五～忉利天將終七瑞現遇佛得生人中六</span></a></li>
+      <li><a href="day0010/"><span class="d">第 10 天</span><span class="t">五指流出的甘水與坐在蓮花上的天女</span><span class="r">天人手出甘水濟五百賈人七～三十三天應生猪中轉入人道八；天女坐花資生之具盡從花出九～天女聞鹿牛彈琴下悉謌舞十一；閻浮提內方圓近遠及所出有一（1／2）</span></a></li>
+      <li><a href="day0011/"><span class="d">第 11 天</span><span class="t">王舍城為什麼叫王舍城；竹園精舍</span><span class="r">閻浮提內方圓近遠及所出有一（2／2）；精舍二～須達多買園以立精舍二（1／2）</span></a></li>
+      <li><a href="day0012/"><span class="d">第 12 天</span><span class="t">黃金鋪地與舍利弗鬥法</span><span class="r">精舍二～須達多買園以立精舍二（2／2）</span></a></li>
+      <li><a href="day0013/"><span class="d">第 13 天</span><span class="t">崑崙山、十大山王與大地震動的八種因緣</span><span class="r">山三～地大動有八種緣三；樹四～大藥樹三；五面益物大樹四～大象藏香五</span></a></li>
+      <li><a href="day0014/"><span class="d">第 14 天</span><span class="t">砍不死的毒樹與大海的八種德</span><span class="r">牛頭栴檀香六～毒樹八；河海五～大海有八德三；寶珠六～光明大寶三</span></a></li>
+      <li><a href="day0015/"><span class="d">第 15 天</span><span class="t">北方欝單曰：不種自生的粳米與「瞿曇」這個姓</span><span class="r">人飲乳多少及形壽不同七～欝單曰二；得道師宗一</span></a></li>
+      <li><a href="day0016/"><span class="d">第 16 天</span><span class="t">從右脅出生：託生王宮（上）</span><span class="r">現生王宮二（1／2）</span></a></li>
+      <li><a href="day0017/"><span class="d">第 17 天</span><span class="t">四門出遊與半夜踰城</span><span class="r">現生王宮二（2／2）；現迹成道三（1／2）</span></a></li>
+      <li><a href="day0018/"><span class="d">第 18 天</span><span class="t">降魔成道與如來的葬法</span><span class="r">現迹成道三（2／2）；阿難問葬法四</span></a></li>
+      <li><a href="day0019/"><span class="d">第 19 天</span><span class="t">娑羅雙樹間：純陀的最後供養</span><span class="r">現般涅槃五（1／2）</span></a></li>
+      <li><a href="day0020/"><span class="d">第 20 天</span><span class="t">大迦葉禮佛足；摩耶夫人從天上下來</span><span class="r">現般涅槃五（2／2）；摩耶五衰相六</span></a></li>
+      <li><a href="day0021/"><span class="d">第 21 天</span><span class="t">佛以一音演說法；三個月的馬麥</span><span class="r">胸萬字放光發音一～三種密二；受阿耆請三月食馬麥三</span></a></li>
+      <li><a href="day0022/"><span class="d">第 22 天</span><span class="t">馬麥與鐵槍的前因；摀住耳朵的四位梵志</span><span class="r">與五百僧食馬麥緣四～現鐵槍報五；化四梵志掩耳不受但各聞一句得道六～化作梵志度多味象王七</span></a></li>
+      <li><a href="day0023/"><span class="d">第 23 天</span><span class="t">兵器變成花；山中的五位沙門；慳貪的夫婦</span><span class="r">化盧至長者改兵杖為雜花八；化作沙門度五比丘九～現為沙門化慳貪夫婦十</span></a></li>
+      <li><a href="day0024/"><span class="d">第 24 天</span><span class="t">屠夫村改名賢里；踏水過江的人；五百盜賊</span><span class="r">化屠兒及諸梵志令得道迹十一；化大江邊諸無信人十二～濟五百賊出家得道十三</span></a></li>
+      <li><a href="day0025/"><span class="d">第 25 天</span><span class="t">黑暗林中的五百盲賊；淫女妙意</span><span class="r">吹香山藥入五百盲賊眼中還得清眼十四～化婬女令生厭苦十六</span></a></li>
+      <li><a href="day0026/"><span class="d">第 26 天</span><span class="t">五指化五獅子；八國分舍利</span><span class="r">現五指為五師子十七～以足指散巨石十八；天人龍分舍利起塔一</span></a></li>
+      <li><a href="day0027/"><span class="d">第 27 天</span><span class="t">阿育王的八萬四千塔與一個毀塔的國王</span><span class="r">阿育王造八萬四千塔二；阿難問八萬四千塔因三～弗沙蜜多羅王壞八萬四千塔四</span></a></li>
+      <li><a href="day0028/"><span class="d">第 28 天</span><span class="t">師子國的舍利與菩提樹（上）</span><span class="r">天愛帝須王起塔請舍利及菩提樹五（1／2）</span></a></li>
+      <li><a href="day0029/"><span class="d">第 29 天</span><span class="t">師子國的舍利與菩提樹（下）</span><span class="r">天愛帝須王起塔請舍利及菩提樹五（2／2）；迦羅越比丘共人起塔獨加供養故手雨七寶六～須達起髮爪塔十</span></a></li>
+      <li><a href="day0030/"><span class="d">第 30 天</span><span class="t">聚沙為塔的孩子與捨身飼虎的王子</span><span class="r">身去影存仙人從化起髮爪塔八～幼童聚沙為塔十；獼猴起土石塔十一～天上四塔十二；人中四塔十三～禁寐王為迦葉佛起塔十六</span></a></li>
+      <li><a href="day0031/"><span class="d">第 31 天</span><span class="t">多寶塔踊出；燒塔的人變成大魚</span><span class="r">治迦葉佛故塔十七～踊出寶塔十九；諸佛舍利在金剛塔二十～起塔中悔後生為大魚二十一</span></a></li>
+      <li><a href="day0032/"><span class="d">第 32 天</span><span class="t">最早的佛像；阿育王的弟弟</span><span class="r">造佛形像第二十二～優填王造金像二；波斯匿王造金像三～善容王造石像五</span></a></li>
+      <li><a href="day0033/"><span class="d">第 33 天</span><span class="t">石中的佛影；法滅之時</span><span class="r">佛影六～法滅盡二十三（1／2）</span></a></li>
+      <li><a href="day0034/"><span class="d">第 34 天</span><span class="t">法滅時燈火更明；釋迦族的由來</span><span class="r">佛影六～法滅盡二十三（2／2）；釋氏緣起一</span></a></li>
+      <li><a href="day0035/"><span class="d">第 35 天</span><span class="t">佛為父王抬棺；為母說法三個月</span><span class="r">淨飯王捨壽二；摩耶生忉利天三</span></a></li>
+      <li><a href="day0036/"><span class="d">第 36 天</span><span class="t">大愛道出家與入滅；羅睺羅在胎六年</span><span class="r">大愛道出家四；羅睺羅處胎六年五</span></a></li>
+      <li><a href="day0037/"><span class="d">第 37 天</span><span class="t">羅睺羅出家；洗腳盆的教誨</span><span class="r">羅睺出家六；羅云受佛戒得道七</span></a></li>
+      <li><a href="day0038/"><span class="d">第 38 天</span><span class="t">難陀出家；王子們出家</span><span class="r">難陀出家八；調達出家九～阿那律出家十</span></a></li>
+      <li><a href="day0039/"><span class="d">第 39 天</span><span class="t">「甚樂甚樂」；琉璃王滅釋種（上）</span><span class="r">跋提出家十一～琉璃王滅釋種十二（1／2）</span></a></li>
+      <li><a href="day0040/"><span class="d">第 40 天</span><span class="t">琉璃王的結局；華色比丘尼的一生</span><span class="r">跋提出家十一～琉璃王滅釋種十二（2／2）；五百釋女欲出家投請二師十三</span></a></li>
+      <li><a href="day0041/"><span class="d">第 41 天</span><span class="t">想活著升天的國王（上）</span><span class="r">佛奴車匿馬揵陟前世緣願十四（1／2）</span></a></li>
+      <li><a href="day0042/"><span class="d">第 42 天</span><span class="t">水中的戒指；賣心血骨髓的薩陀波崙</span><span class="r">佛奴車匿馬揵陟前世緣願十四（2／2）；薩陀波崙為聞法賣心血髓一</span></a></li>
+      <li><a href="day0043/"><span class="d">第 43 天</span><span class="t">藥王燃身；淨藏淨眼度父</span><span class="r">藥王今身捨臂先世燒形二；淨藏淨眼化其父母三</span></a></li>
+      <li><a href="day0044/"><span class="d">第 44 天</span><span class="t">忍辱仙人；無言童子；常悲求法</span><span class="r">羼提和山居遇於國王之所割截四；無言受天戒誨依義思惟獲得四禪五；常悲東行求法遇佛示道六</span></a></li>
+      <li><a href="day0045/"><span class="d">第 45 天</span><span class="t">半偈「諸惡莫作」；央掘魔羅</span><span class="r">善信東行為求半偈履泥不溺七；一切世間現為師婦所愛違命致苦八</span></a></li>
+      <li><a href="day0046/"><span class="d">第 46 天</span><span class="t">陶家女與㷿光；不讓太陽出來；樂法投坑</span><span class="r">㷿光行吉祥願遇女人退習家業九～題耆羅那賴提者二人共爭令五日闇冥十；樂法菩薩捨寶飾以易一偈十一</span></a></li>
+      <li><a href="day0047/"><span class="d">第 47 天</span><span class="t">雪山童子為半偈捨身；菩薩為何割截不憂</span><span class="r">為聞半偈捨身十二；久修忍辱割截不憂十三</span></a></li>
+      <li><a href="day0048/"><span class="d">第 48 天</span><span class="t">賣肉聽經；地涌菩薩；採花人；持戒之願</span><span class="r">賣身奉佛聽涅槃一偈割肉無痍十四；為聽法華經大地震裂踊現空中十五～為王採花遇佛供養十六；持戒發願防之十七</span></a></li>
+      <li><a href="day0049/"><span class="d">第 49 天</span><span class="t">初發心勝二乘；三小兒供佛；鬼妻；卷九目錄</span><span class="r">初發心便勝二乘十八～三小兒施佛二發小心一發大心十九；幼年為鬼欲所迷二十</span></a></li>
+      <li><a href="day0050/"><span class="d">第 50 天</span><span class="t">文殊與金光首女；文殊取鉢</span><span class="r">文殊變金光首女令成醜壞一；文殊現身諸剎取鉢弘教二</span></a></li>
+      <li><a href="day0051/"><span class="d">第 51 天</span><span class="t">普賢守護法師；淨精進八萬年；普施抒海</span><span class="r">普賢誓護五種法師三～淨精進化功德財久忍眾苦四；樹提摩納手出龍象五～普施求珠降伏海神以濟窮乏六</span></a></li>
+      <li><a href="day0052/"><span class="d">第 52 天</span><span class="t">重勝王與女人；捨身救商人；鳥巢頂上；入海求珠</span><span class="r">重勝王與女人一處為阿難所譏七；大薩他婆渡海船壞殺身濟眾八～入海採珠以濟貧苦十</span></a></li>
+      <li><a href="day0053/"><span class="d">第 53 天</span><span class="t">坐海救商人；廣長舌相；牧牛童子說般若；卷十目錄</span><span class="r">坐海以救估客[＊]十一；從地踊出現長舌相[＊]十二～牧牛小兒善說般若義弘廣大乘[＊]十三</span></a></li>
+      <li><a href="day0054/"><span class="d">第 54 天</span><span class="t">商人為什麼笑；割乳的淫女</span><span class="r">能仁為帝釋身度先友人一；能仁為婬女身轉身作國王捨飴鳥獸二</span></a></li>
+      <li><a href="day0055/"><span class="d">第 55 天</span><span class="t">割肉換鴿的薩婆達王；文殊化少年</span><span class="r">釋迦為薩婆達王身割肉貿鷹三；文殊為年少身化上金光首女四</span></a></li>
+      <li><a href="day0056/"><span class="d">第 56 天</span><span class="t">睒子：一箭殺三人</span><span class="r">一切妙見為盲父母子遇王獵所射五</span></a></li>
+      <li><a href="day0057/"><span class="d">第 57 天</span><span class="t">化身異類的菩薩；婆藪仙人</span><span class="r">曠野等為殊形化諸異類六；婆藪為仙人身度六百二十萬估客七</span></a></li>
+      <li><a href="day0058/"><span class="d">第 58 天</span><span class="t">轉輪王施盡一切；日月明王施眼；一口水的六年</span><span class="r">轉輪王身發願布施八；為國王身以眼施病人九～為國王身治梵志罪十</span></a></li>
+      <li><a href="day0059/"><span class="d">第 59 天</span><span class="t">施國的國王；普明王與阿群</span><span class="r">為國王身捨國城妻子十一；現為國王身化濟危厄十二</span></a></li>
+      <li><a href="day0060/"><span class="d">第 60 天</span><span class="t">取髓出血的太子；卷十一目錄；五仙人（上）</span><span class="r">為蓮華王太子身以髓施病人十三～為王太子身出血施病人十四；先給四仙人後世為國王一（1／2）</span></a></li>
+      <li><a href="day0061/"><span class="d">第 61 天</span><span class="t">一隻寶鞋；入境隨俗的叔叔</span><span class="r">先給四仙人後世為國王一（2／2）；為伯叔身意不同故行立殊別二</span></a></li>
+      <li><a href="day0062/"><span class="d">第 62 天</span><span class="t">化作肉山；救鼈、蛇、狐與落水的人</span><span class="r">為肉山以施眾生三；為大理家身濟鼈及蛇狐四</span></a></li>
+      <li><a href="day0063/"><span class="d">第 63 天</span><span class="t">獅子割肉換小猴；六牙白象；忍辱的龍；知恩的熊</span><span class="r">為師子身與獼猴為親友五～為白象身而現益物六；昔為龍身勸伴行忍七～為熊身濟迷路人八</span></a></li>
+      <li><a href="day0064/"><span class="d">第 64 天</span><span class="t">代母鹿受死的鹿王；威德鹿王；九色鹿</span><span class="r">為鹿王身代懷妊者受死九；為威德鹿王身落羅網為獵師所放十～為九色鹿身以救溺人十一</span></a></li>
+      <li><a href="day0065/"><span class="d">第 65 天</span><span class="t">雁王與蘇摩；鸚鵡救火；雀王；大魚</span><span class="r">為雁王身獵者得之而放求國報恩十二；為鸚鵡現身救山火以申報恩十三～為大魚身以濟飢渴十五</span></a></li>
+      <li><a href="day0066/"><span class="d">第 66 天</span><span class="t">忍痛的鼈王；卷十二目錄；無垢比丘；慧王</span><span class="r">為鼈王身化諸同類活眾賈人十六；無垢山居女人庇雨其舍眾仙稱穢升空自證一～慧王以百味飯化人入道二</span></a></li>
+      <li><a href="day0067/"><span class="d">第 67 天</span><span class="t">上首與恆伽；八歲的須摩提；普賢與善慧；龍施女</span><span class="r">上首受恒伽貨身施食三～須摩提始是八歲女轉身為男出家說法四；摩訶盧讀大乘經為聖所導五～善慧得五種夢請佛解釋六；女人高樓見佛化成男身出家利益七</span></a></li>
+      <li><a href="day0068/"><span class="d">第 68 天</span><span class="t">胎中聽經的女兒</span><span class="r">女人在胎聽法轉身為丈夫出家修道八</span></a></li>
+      <li><a href="day0069/"><span class="d">第 69 天</span><span class="t">沙門與小狗；卷十三目錄；大迦葉夫婦</span><span class="r">沙門慈狗轉身為人立不退地九；迦葉身黃金色婦亦同姿出家得道一</span></a></li>
+      <li><a href="day0070/"><span class="d">第 70 天</span><span class="t">迦葉與貧窮老母；第一次結集</span><span class="r">迦葉從貧母乞食二～迦葉結集三藏黜斥阿難使盡餘漏三</span></a></li>
+      <li><a href="day0071/"><span class="d">第 71 天</span><span class="t">雞足山的迦葉；被擯的賓頭盧；最先得度的五人</span><span class="r">迦葉結法藏竟入鷄足山待彌勒佛四～大迦葉賓頭盧君屠鉢歎羅云不般涅槃至佛法滅盡五；賓頭盧以神力取樹提鉢被擯拘耶尼六～憍陳拘隣等五人在先得道二緣七</span></a></li>
+      <li><a href="day0072/"><span class="d">第 72 天</span><span class="t">三迦葉歸依；須菩提的前世與出生</span><span class="r">欝鞞羅那提伽耶三迦葉受佛化悟道八；須菩提前身割口施僧得生天上九～須菩提初生及出家十</span></a></li>
+      <li><a href="day0073/"><span class="d">第 73 天</span><span class="t">阿那律的四則故事</span><span class="r">阿那律端正或謂美女欲意往向自成女人十一～阿那律化一婬女令得正信十二；阿那律先身為劫以箭挑佛燈得報無量十三～阿那律前生貧窮施緣覺食七生得道十四</span></a></li>
+      <li><a href="day0074/"><span class="d">第 74 天</span><span class="t">度化跋提長者和他的姊姊；卷十四目錄</span><span class="r">阿那律等共化跋提長者及姊十五</span></a></li>
+      <li><a href="day0075/"><span class="d">第 75 天</span><span class="t">被踩在地上的眼睛；舍利弗的出生與出家；請制戒；灌園人</span><span class="r">舍利弗退大乘而向小道一～舍利弗從生及出家得道二；舍利弗請佛制戒三～舍利弗受灌園人浴令生天上四</span></a></li>
+      <li><a href="day0076/"><span class="d">第 76 天</span><span class="t">人蟒；被鬼打頭的舍利弗</span><span class="r">舍利弗化人蟒令生天上五；舍利弗入金剛定為鬼所打不能毀傷六</span></a></li>
+      <li><a href="day0077/"><span class="d">第 77 天</span><span class="t">寧可投火的毒蛇；舍利弗先佛涅槃</span><span class="r">舍利弗性憋難求七～舍利弗先佛涅槃八（1／2）</span></a></li>
+      <li><a href="day0078/"><span class="d">第 78 天</span><span class="t">月光王施頭</span><span class="r">舍利弗性憋難求七～舍利弗先佛涅槃八（2／2）</span></a></li>
+      <li><a href="day0079/"><span class="d">第 79 天</span><span class="t">舍利弗的衣帶；寶橋；目連救母</span><span class="r">舍利弗目連角現神力九；目連使阿耆河水漲化寶橋渡佛十～目連為母造盆十一</span></a></li>
+      <li><a href="day0080/"><span class="d">第 80 天</span><span class="t">肚子裡的魔；目連的弟弟；被看成小蟲的目連；壓住大山</span><span class="r">目連為魔所嬈十二～目連勸弟施并示報處十三；目連伏菩薩慢十四；目連以神力降化梵志十五</span></a></li>
+      <li><a href="day0081/"><span class="d">第 81 天</span><span class="t">人身狗頭的神；降伏兩條龍；化作金翅鳥</span><span class="r">目連化諸鬼神神自說先惡十六～目連現二神足力降二龍王十七；目連遷無熱池現金翅鳥十八</span></a></li>
+      <li><a href="day0082/"><span class="d">第 82 天</span><span class="t">目連心實；卷十五目錄；優波離剃髮；賣掉貧窮</span><span class="r">目連三觀事不中其心皆實十九～目連心實事虛二十；優波離為佛剃髮得入第四禪一；迦旃延教老母賣貧遂得生天二</span></a></li>
+      <li><a href="day0083/"><span class="d">第 83 天</span><span class="t">難陀與柰女；像佛的難陀；牧女的衣服；狡猾的分衣</span><span class="r">難陀得柰女接足內愧閑居得道三；難陀有三十相與佛相似四～跋難陀為二長老分物佛說其本緣六</span></a></li>
+      <li><a href="day0084/"><span class="d">第 84 天</span><span class="t">迦留陀夷的第一千戶</span><span class="r">迦留陀夷非時教化致喪其命七</span></a></li>
+      <li><a href="day0085/"><span class="d">第 85 天</span><span class="t">孝順的陶工歡豫</span><span class="r">阿難與佛先世為善友八</span></a></li>
+      <li><a href="day0086/"><span class="d">第 86 天</span><span class="t">阿難作侍者；阿難的七個夢</span><span class="r">阿難奉佛勅受持經典供給左右九；阿難七夢佛為解說十</span></a></li>
+      <li><a href="day0087/"><span class="d">第 87 天</span><span class="t">摩鄧伽女；牛乳</span><span class="r">阿難為旃陀羅母以呪力所攝十一；阿難乞牛乳佛記其方來十二</span></a></li>
+      <li><a href="day0088/"><span class="d">第 88 天</span><span class="t">肚子派來的；考驗山向比丘；卷十六目錄</span><span class="r">阿難化波斯匿王施十三～阿難試山向比丘并問阿育王十四</span></a></li>
+      <li><a href="day0089/"><span class="d">第 89 天</span><span class="t">末田地與舍那婆私；優波笈多的出家（上）</span><span class="r">末田地龍興猛風不動衣角變火山為天花一～舍那婆私變雷電器仗為優鉢羅花二；優波笈多出家降魔三（1／2）</span></a></li>
+      <li><a href="day0090/"><span class="d">第 90 天</span><span class="t">優波笈多降魔；不肯接見的弒母者</span><span class="r">優波笈多出家降魔三（2／2）；優波笈多不化犯重人令眷屬滅憍慢四</span></a></li>
+      <li><a href="day0091/"><span class="d">第 91 天</span><span class="t">優波笈多入涅槃；小老虎；吃土的羅旬踰</span><span class="r">優波笈多付囑法藏入於涅槃五～優波笈多化諸虎子捨身得道六；羅旬踰乞食不得思惟結解食土入泥洹七</span></a></li>
+      <li><a href="day0092/"><span class="d">第 92 天</span><span class="t">五部五色；童子迦葉；末闡提與摩哂陀</span><span class="r">羅旬踰為乞食難得佛為分律以為五部八～童子迦葉從尼所產八歲成道九；末闡提降伏惡龍十～摩哂陀化天愛帝須王十一</span></a></li>
+      <li><a href="day0093/"><span class="d">第 93 天</span><span class="t">奴僕分那；摩訶迦的涼風</span><span class="r">分那先為下賤善知方宜遇佛得道十二；摩訶迦天時熱現涼風細雨十三</span></a></li>
+      <li><a href="day0094/"><span class="d">第 94 天</span><span class="t">口過的餓鬼；喝醉的沙曷；卷十七目錄</span><span class="r">願足化一餓鬼說其往昔惡口十四；沙曷降惡龍十五</span></a></li>
+      <li><a href="day0095/"><span class="d">第 95 天</span><span class="t">僧大出家；兄長的貪欲</span><span class="r">僧大不納其妻出家山澤賊害得道一（1／2）</span></a></li>
+      <li><a href="day0096/"><span class="d">第 96 天</span><span class="t">血書；金天的井</span><span class="r">僧大不納其妻出家山澤賊害得道一（2／2）；金天前生與婦共以水物施僧今身得井出物如意二</span></a></li>
+      <li><a href="day0097/"><span class="d">第 97 天</span><span class="t">比丘尼點醒上座；在胎中的好孩子；差摩；拘提</span><span class="r">阿娑陀為尼所悟得道度於商主三；脩羅陀在胎令母性溫和精進得道四～拘提六反退定害身取證六</span></a></li>
+      <li><a href="day0098/"><span class="d">第 98 天</span><span class="t">摩訶盧；周利槃特</span><span class="r">摩訶盧惜義招鈍改悔得道七；槃特誦掃忘篲誦篲忘掃八～朱利槃特誦一偈能解其義又以神力授鉢九</span></a></li>
+      <li><a href="day0099/"><span class="d">第 99 天</span><span class="t">鴦崛鬘；習氣；六識爭功</span><span class="r">鴦崛鬘暴害人民遇佛出家得羅漢道十；蜜婆和吒等有習氣十一～兄弟爭財請佛解競為說往事便得四果十二</span></a></li>
+      <li><a href="day0100/"><span class="d">第 100 天</span><span class="t">給事的比丘；兩個羅剎；兄弟與象；五百盲人</span><span class="r">常給事眾僧飲食衣服得道十三；見羅剎出家得道十四～有人避災出家見佛成道十五；羅漢與象先身兄弟行善不同十六～五百盲兒崎嶇見佛眼明悟道十七</span></a></li>
+    </ol>
+    <p class="ld-license">原文：大正藏第 53–55、85 冊（事彙部、外教部、目錄部、古逸部、疑似部），依 CBETA 電子佛典一字不改（CBETA 採用的校正讀法與新式標點），〔　〕內為大正藏行號；敦煌寫本的缺字、殘行照 CBETA 原樣。CBETA 以 CC BY-NC-SA 4.0 授權非營利使用。白話、大意與註解為讀書會研讀用的自撰整理（AI 初稿，待審），以原文為準。本頁同樣以 CC BY-NC-SA 4.0 分享。</p>
+  </div></main>
+  <script>
+  (function(){
+    var root=document.documentElement,FK='sh-fs',v=1;
+    try{v=parseFloat(localStorage.getItem(FK))||1}catch(e){}
+    function set(x){v=Math.min(1.5,Math.max(.85,Math.round(x*100)/100));root.style.setProperty('--ld-fs',v);try{localStorage.setItem(FK,v)}catch(e){}}
+    set(v);
+    var tb=document.querySelector('.topbar'),tl=document.querySelector('.ld-tools');
+    function pin(){if(tb&&tl&&getComputedStyle(tb).position!=='static')tl.style.top=tb.getBoundingClientRect().height+'px'}
+    pin();window.addEventListener('resize',pin);
+    document.getElementById('fsDown').onclick=function(){set(v-.1)};
+    document.getElementById('fsUp').onclick=function(){set(v+.1)};
+    function off(){return (tl?(parseFloat(tl.style.top)||0)+tl.offsetHeight:0)+12}
+    var m=location.pathname.match(/day(\d+)\/?$/),last=null;
+    try{if(m)localStorage.setItem('sh-last',m[1]);last=localStorage.getItem('sh-last')}catch(e){}
+    var go=document.getElementById('ldResume');
+    if(go&&last&&!m){var a=document.querySelector('a[href="day'+last+'/"]');
+      if(a){var ps=null;try{ps=localStorage.getItem('sh-pos-'+last)}catch(e){}
+        var sec=ps&&/^p\d+$/.test(ps)&&ps!=='p1';
+        go.href='day'+last+'/'+(ps&&ps!=='p1'?'#'+ps:'');
+        go.querySelector('b').textContent='第 '+(+last)+' 天'+(sec?' §'+ps.slice(1):(ps==='ldQuiz'?' 自我檢測':(ps==='ldFocus'?' 今日重點':'')));
+        go.hidden=false;a.classList.add('cur')}}
+    if(m){var PK='sh-pos-'+m[1],rows=[].slice.call(document.querySelectorAll('.ld-row,#ldFocus,#ldQuiz')),tm=null,pill=null,y0=0;
+      function cur(){var y=off()+60,c=null;for(var i=0;i<rows.length;i++){if(rows[i].getBoundingClientRect().top<=y)c=rows[i];else break}return c}
+      window.addEventListener('scroll',function(){clearTimeout(tm);tm=setTimeout(function(){var c=cur();try{if(c)localStorage.setItem(PK,c.id)}catch(e){}},500);
+        if(pill&&Math.abs(scrollY-y0)>400){pill.remove();pill=null}},{passive:true});
+      var sv=null;try{sv=localStorage.getItem(PK)}catch(e){}
+      var el=sv&&document.getElementById(sv);
+      if(location.hash){var h=document.getElementById(location.hash.slice(1));
+        if(h)setTimeout(function(){window.scrollTo({top:h.getBoundingClientRect().top+scrollY-off(),behavior:'instant'})},0)}
+      else if(el&&sv!=='p1'){pill=document.createElement('button');pill.type='button';pill.className='ld-pill';
+        var ln=el.querySelector('.ln');
+        pill.innerHTML=(sv==='ldQuiz'?'上次讀到：自我檢測':(sv==='ldFocus'?'上次讀到：今日重點':'上次讀到 §'+sv.slice(1)+(ln?'　'+ln.textContent:'')))+'　→<small>點這裡接著讀</small>';
+        pill.onclick=function(){window.scrollTo({top:el.getBoundingClientRect().top+scrollY-off(),behavior:'instant'});pill.remove();pill=null};
+        document.body.appendChild(pill);y0=scrollY}}
+    var qz=document.getElementById('ldQuiz');
+    if(qz){var qs=qz.querySelectorAll('.qz');
+      qs.forEach(function(f){var ans=+f.dataset.ans,bs=f.querySelectorAll('button');
+        bs.forEach(function(b,i){b.onclick=function(){bs.forEach(function(x){x.disabled=true});
+          bs[ans].classList.add('ok');if(i!==ans)b.classList.add('ng');f.querySelector('.qz-why').hidden=false}})});
+      qz.querySelector('.qz-reset').onclick=function(){qs.forEach(function(f){f.querySelectorAll('button').forEach(function(b){b.disabled=false;b.classList.remove('ok','ng')});
+        f.querySelector('.qz-why').hidden=true});window.scrollTo({top:qz.getBoundingClientRect().top+scrollY-off(),behavior:'instant'})}}
+  })();
+  </script>
+  <script src="/assets/js/site.js"></script>
+</body>
+</html>
