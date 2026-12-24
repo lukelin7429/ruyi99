@@ -1,0 +1,21 @@
+{
+ "name": "華嚴部每日閱讀",
+ "short_name": "華嚴部每日讀",
+ "start_url": "/study-group/huayanbu/daily/",
+ "scope": "/study-group/huayanbu/daily/",
+ "display": "standalone",
+ "background_color": "#fbf9f5",
+ "theme_color": "#2f5d73",
+ "icons": [
+  {
+   "src": "/study-group/kosha/icons/kosa-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/study-group/kosha/icons/kosa-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
