@@ -20,8 +20,18 @@ a:focus-visible, button:focus-visible { outline: 3px solid #4b6079; outline-offs
 .top { background: var(--accent); color: #fff9ed; }
 .bar { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; justify-content: space-between; padding-block: .65rem; }
 .bar a { color: inherit; font-weight: bold; text-decoration: none; }
-.sizes { display: flex; gap: .35rem; }
-.sizes button { background: transparent; color: inherit; border: 1px solid #e7cabc; border-radius: .4rem; min-width: 44px; min-height: 44px; }
+.reading-tools { background: #f9f7f3; border-block: 1px solid var(--border); }
+.sizes { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .5rem; padding-block: .5rem; }
+.sizes button {
+  min-inline-size: 3rem;
+  min-block-size: 44px;
+  padding: .35em .6em;
+  background: #fffdfb;
+  color: #30241e;
+  border: 1px solid var(--border);
+  border-radius: .65rem;
+  font-size: 1rem;
+}
 main { padding-block: 1.8rem; }
 footer { border-top: 1px solid var(--border); padding-block: 1rem 2rem; }
 h1, h2, h3 { line-height: 1.35; }
@@ -48,6 +58,10 @@ p:last-child { margin-bottom: 0; }
 blockquote { margin: .75rem 0 0; padding-inline-start: .8rem; border-inline-start: 3px solid #b18765; }
 aside { margin-top: 1rem; padding: .7rem .85rem; border-radius: .35rem; background: #f6ecde; }
 aside h3 { margin-top: 0; }
+#glossary dl { margin: 0; }
+#glossary dt { font-weight: bold; }
+#glossary dd { margin: .15em 0 .85em; }
+#glossary dd:last-child { margin-bottom: 0; }
 fieldset { min-inline-size: 0; margin: 1.1rem 0; padding: .55rem 0 .9rem; border: 0; border-bottom: 1px solid var(--border); }
 legend { padding: 0; font-weight: bold; }
 .options { display: grid; gap: .45rem; }

@@ -16,6 +16,9 @@ def import_originals(xml_path, lessons):
     xml = re.sub(r"<!--.*?-->", "", xml_path.read_text(encoding="utf-8"), flags=re.S)
     originals = []
     for lesson in lessons:
+        if "transcript" in lesson:
+            originals.append("\n".join(lesson["transcript"]))
+            continue
         ranges = lesson["excerpts"] if "excerpts" in lesson else [[lesson["range"]]]
         paragraphs = []
         for paragraph in ranges:
@@ -50,11 +53,11 @@ def page(title, base, content, current="", score_key=""):
 <body data-lesson="{current}" data-score-key="{score_key}">
   <header class="top"><div class="wrap bar">
     <a href="{base}">如意精舍 · 《大智度論》每日一課</a>
-    <div class="sizes" role="group" aria-label="調整字級">
-      <button id="smaller" type="button" aria-label="縮小字級">A−</button>
-      <button id="larger" type="button" aria-label="放大字級">A＋</button>
-    </div>
   </div></header>
+  <div class="reading-tools"><div class="wrap sizes" role="group" aria-label="調整字級">
+    <button id="smaller" type="button" aria-label="縮小文字">A −</button>
+    <button id="larger" type="button" aria-label="放大文字">A +</button>
+  </div></div>
   <main class="wrap">
     {content}
   </main>
@@ -73,6 +76,44 @@ def lesson_page(lessons, lesson, no, original):
     )
     paragraphs = "".join(f"<p>{escape(part)}</p>" for part in original.splitlines())
     plain = "".join(f"<p>{escape(part)}</p>" for part in lesson["plain"])
+    lesson_sections = f"""
+    <section class="panel original" id="original">
+      <h2>原文</h2>
+      <p class="source"><a href="{SOURCE_URL}">《大智度論》卷一 · {escape(lesson["source"])}</a></p>
+      {('<p class="hint">原文依課程主題節錄，「……」表示中間有省略。</p>' if "excerpts" in lesson else "")}
+      <blockquote>{paragraphs}</blockquote>
+    </section>
+    <section class="panel" id="plain"><h2>白話</h2>{plain}</section>
+    <section class="panel" id="guide"><h2>導讀</h2>{section}</section>
+    """
+    jumps = '<a href="#original">原文</a><a href="#plain">白話</a><a href="#guide">導讀</a>'
+    if "topics" in lesson:
+        lesson_sections = ""
+        jumps = ""
+        for index, topic in enumerate(lesson["topics"], 1):
+            anchor = f"topic-{index}"
+            heading = escape(topic["title"])
+            start, end = topic["paragraphs"]
+            excerpt = "".join(f"<p>{escape(part)}</p>" for part in original.splitlines()[start:end])
+            translation = "".join(f"<p>{escape(part)}</p>" for part in lesson["plain"][start:end])
+            notes = "".join(f"<p>{escape(part)}</p>" for part in topic["guide"])
+            jumps += f'<a href="#{anchor}">{heading}</a>'
+            lesson_sections += f"""
+    <section class="panel" id="{anchor}">
+      <h2>{heading}</h2>
+      <h3>原文</h3>
+      <p class="source"><a href="{SOURCE_URL}">《大智度論》卷一 · {escape(topic["source"])}</a></p>
+      <blockquote>{excerpt}</blockquote>
+      <h3>白話</h3>
+      {translation}
+      <h3>導讀</h3>
+      {notes}
+    </section>
+    """
+    glossary = "".join(
+        f"<dt>{escape(term)}</dt><dd>{escape(definition)}</dd>"
+        for term, definition in lesson["glossary"]
+    )
     questions = []
     for qno, (prompt, options, answer, why) in enumerate(lesson["quiz"], 1):
         buttons = "".join(
@@ -91,24 +132,16 @@ def lesson_page(lessons, lesson, no, original):
     <p class="eyebrow">{escape(lesson.get("unit", "卷一"))} · 第 {no} 課</p>
     <h1>{escape(lesson["title"])}</h1>
     <p class="lead">{escape(lesson["summary"])}</p>
+    {f'<p class="hint">{escape(lesson["intro"])}</p>' if "intro" in lesson else ""}
     <nav class="jumps" aria-label="本課段落">
-      <a href="#original">原文</a><a href="#plain">白話</a><a href="#guide">導讀</a><a href="#quiz">五題小考</a>
+      {jumps}<a href="#glossary">名相</a><a href="#quiz">五題小考</a>
     </nav>
-    <section class="panel original" id="original">
-      <h2>原文</h2>
-      <p class="source"><a href="{SOURCE_URL}">《大智度論》卷一 · {escape(lesson["source"])}</a></p>
-      {('<p class="hint">原文依課程主題節錄，「……」表示中間有省略。</p>' if "excerpts" in lesson else "")}
-      <blockquote>{paragraphs}</blockquote>
+    {lesson_sections}
+    <section class="panel" id="glossary" aria-labelledby="glossary-title">
+      <h2 id="glossary-title">名相</h2>
+      <dl>{glossary}</dl>
     </section>
-    <section class="panel" id="plain">
-      <h2>白話</h2>
-      {plain}
-    </section>
-    <section class="panel" id="guide">
-      <h2>導讀</h2>
-      {section}
-      <aside><h3>想一想</h3><p>{escape(lesson["reflect"])}</p></aside>
-    </section>
+    <aside class="panel"><h2>想一想</h2><p>{escape(lesson["reflect"])}</p></aside>
     <section class="panel" id="quiz">
       <h2>五題小考</h2>
       <p>每題選一個答案。作答後會顯示對錯與解析。</p>
@@ -154,7 +187,11 @@ def main():
     if len(originals) != len(lessons):
         raise ValueError("課數與原文段數不同")
     for no, (lesson, original) in enumerate(zip(lessons, originals), 1):
-        if "excerpts" in lesson:
+        if "transcript" in lesson:
+            if original.splitlines() != lesson["transcript"]:
+                raise ValueError(f"第 {no} 課原文與選文不符")
+            first, last = lesson["transcript"][0], lesson["transcript"][-1]
+        elif "excerpts" in lesson:
             first = lesson["excerpts"][0][0][2]
             last = lesson["excerpts"][-1][-1][3]
         else:

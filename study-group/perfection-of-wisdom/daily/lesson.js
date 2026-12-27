@@ -26,7 +26,12 @@ function updateTextSize(size) {
   write("text-size", boundedSize);
 }
 
-updateTextSize(Number(read("text-size")) || 112.5);
+function restoreTextSize() {
+  updateTextSize(Number(read("text-size")) || 112.5);
+}
+
+restoreTextSize();
+window.addEventListener("pageshow", restoreTextSize);
 document.querySelector("#smaller").addEventListener("click", () => {
   updateTextSize(Number(read("text-size")) - 12.5);
 });
