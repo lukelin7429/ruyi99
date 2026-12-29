@@ -47,6 +47,9 @@ def page(title, base, content, current="", score_key=""):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#6d3026">
   <title>{escape(title)}｜《大智度論》每日一課</title>
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="/assets/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="stylesheet" href="{base}lesson.css">
   <script src="{base}lesson.js" defer></script>
 </head>
