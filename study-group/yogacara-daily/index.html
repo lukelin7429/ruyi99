@@ -223,6 +223,10 @@
     <p class="yd-note">業論、陳那短論、真諦系異譯、如來藏系論典、楞伽與密嚴等，陸續上線。</p>
     <ol class="yd-works">
       <li><a href="/study-group/yelun/daily/"><span class="t">大乘成業論</span><span class="b">世親造．對讀業成就論（異譯）</span><span class="r">全 9 天已上線</span></a></li>
+      <li><a href="/study-group/wuxiang-sichen/daily/"><span class="t">無相思塵論</span><span class="b">陳那造．真諦譯．對讀觀所緣緣論</span><span class="r">全 3 天已上線</span></a></li>
+      <li><a href="/study-group/zhangzhong/daily/"><span class="t">掌中論</span><span class="b">陳那造．義淨譯．對讀解捲論（異譯）</span><span class="r">全 2 天已上線</span></a></li>
+      <li><a href="/study-group/quyin-jiashe/daily/"><span class="t">取因假設論</span><span class="b">陳那造．義淨譯</span><span class="r">全 5 天已上線</span></a></li>
+      <li><a href="/study-group/guan-zongxiang/daily/"><span class="t">觀總相論頌</span><span class="b">陳那造．義淨譯</span><span class="r">全 1 天已上線</span></a></li>
     </ol>
   </div></main>
   <script>
@@ -234,6 +238,7 @@
     var tb=document.querySelector('.topbar'),tl=document.querySelector('.ld-tools');
     function pin(){if(tb&&tl&&getComputedStyle(tb).position!=='static')tl.style.top=tb.getBoundingClientRect().height+'px'}
     pin();window.addEventListener('resize',pin);
+    if(!document.getElementById('fsDown'))return;
     document.getElementById('fsDown').onclick=function(){set(v-.1)};
     document.getElementById('fsUp').onclick=function(){set(v+.1)};
     function off(){return (tl?(parseFloat(tl.style.top)||0)+tl.offsetHeight:0)+12}
