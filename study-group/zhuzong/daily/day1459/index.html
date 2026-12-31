@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="icon" type="image/png" sizes="32x32" href="/study-group/kosha/icons/kosa-32.png">
+  <link rel="icon" type="image/svg+xml" href="/study-group/kosha/icons/kosa.svg">
+  <link rel="apple-touch-icon" href="/study-group/kosha/icons/kosa-180.png">
+  <link rel="manifest" href="/study-group/zhuzong/daily/manifest.webmanifest">
+  <meta name="theme-color" content="#3d5266">
+  <meta name="apple-mobile-web-app-title" content="諸宗部每日讀">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <title>第 1459 天　止觀輔行（十二）：三種止觀同與不同——十二、九、十三的算法；湛然七破「三觀配無漏」之說；四教是慧文以來所傳 · 如意精舍</title>
+  <meta name="description" content="這段是算帳：漸次中有幾種不同、不定中有幾種、合起來是十二、九、還是十三？湛然先解釋再治本，再用第二本對照，最後連破七點，批評別人把「無漏總中三」解成空假中三觀的">
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+  :root{--ld-ink:#24211d;--ld-muted:#6c6256;--ld-line:#e4dccf;--ld-paper:#fbf9f5;--ld-card:#fff;--ld-wash:#f5efe5;
+    --ld-accent:#8a5a14;--ld-leaf:#4f7460;--ld-font:'PingFang TC','Apple LiGothic Medium','Microsoft JhengHei',sans-serif;--ld-fs:1}
+  body{background:var(--ld-paper);color:var(--ld-ink);font-family:var(--ld-font)}
+  .ld-wrap{width:min(1120px,100%);margin:0 auto;padding:0 16px}
+  .ld-hero{padding:26px 0 22px;border-bottom:1px solid var(--ld-line);
+    background:radial-gradient(circle at 10% 0%,rgba(154,106,30,.13),transparent 42%),linear-gradient(160deg,rgba(79,116,96,.08),transparent 60%)}
+  .ld-crumb{font-size:.9rem;color:var(--ld-muted);display:flex;flex-wrap:wrap;gap:6px}
+  .ld-crumb a{color:var(--ld-muted)}
+  .ld-kicker{margin:14px 0 6px;color:var(--ld-leaf);font-weight:700;letter-spacing:.04em;font-size:1rem}
+  .ld-hero h1{margin:0;font-size:clamp(1.7rem,6vw,2.7rem);line-height:1.3;font-weight:800}
+  .ld-meta{margin:10px 0 0;color:var(--ld-muted);font-size:1rem}
+  .ld-lead{margin:14px 0 0;font-size:calc(1.12rem*var(--ld-fs));line-height:1.85;max-width:820px}
+  .ld-tools{position:sticky;top:0;z-index:20;background:rgba(251,249,245,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--ld-line)}
+  .ld-tools .ld-wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:6px;padding-bottom:6px}
+  .ld-tools span{color:var(--ld-muted);font-size:.95rem}
+  .ld-tools a{color:var(--ld-leaf);font-weight:700;text-decoration:none;font-size:.95rem;display:inline-flex;align-items:center;min-height:44px}
+  .ld-fsbtns{display:flex;gap:8px}
+  .ld-fsbtns button{font:inherit;font-size:1rem;min-width:48px;min-height:44px;border:1px solid var(--ld-line);border-radius:10px;background:#fff;color:var(--ld-ink);cursor:pointer}
+  main.ld-main{padding:18px 0 70px}
+  .ld-row{margin:0 0 22px;background:var(--ld-card);border:1px solid var(--ld-line);border-radius:14px;overflow:hidden;box-shadow:0 4px 18px rgba(40,30,20,.05)}
+  .ld-pair{display:grid;grid-template-columns:1fr}
+  .ld-src,.ld-plain{padding:18px 18px 16px}
+  .ld-src{background:var(--ld-wash)}
+  .ld-label{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px;font-size:.9rem;color:var(--ld-muted);font-weight:600;letter-spacing:.03em}
+  .ld-label .ln{font-variant-numeric:tabular-nums}
+  .ld-src p{margin:0 0 .6em;font-size:calc(1.26rem*var(--ld-fs));line-height:1.95;letter-spacing:.02em}
+  .ld-src p:last-child{margin-bottom:0}
+  .ld-verse{margin:.2em 0 .8em;padding:8px 0 8px 12px;border-left:3px solid rgba(154,106,30,.45)}
+  .ld-verse:last-child{margin-bottom:0}
+  .ld-verse span{display:block;font-size:calc(1.26rem*var(--ld-fs));line-height:1.9;letter-spacing:.02em;color:#4a3410}
+  .ld-verse i{font-style:normal;display:inline-block;white-space:nowrap}
+  .ld-verse i+i{margin-left:.8em}
+  .ld-src .ld-pinhead{margin:0 0 .7em;font-weight:800;color:var(--ld-accent);letter-spacing:.12em}
+  .ld-plain h2{margin:0 0 8px;font-size:calc(1.12rem*var(--ld-fs));color:var(--ld-accent)}
+  .ld-plain p{margin:0;font-size:calc(1.16rem*var(--ld-fs));line-height:1.9}
+  .ld-notes{border-top:1px dashed var(--ld-line);padding:4px 18px 12px}
+  .ld-notes summary{list-style:none;cursor:pointer;padding:12px 0;color:var(--ld-accent);font-weight:700;font-size:1.02rem;display:flex;align-items:center;gap:8px;min-height:44px}
+  .ld-notes summary::-webkit-details-marker{display:none}
+  .ld-notes summary::before{content:"▸";transition:transform .2s}
+  .ld-notes[open] summary::before{transform:rotate(90deg)}
+  .ld-note{margin:2px 0 14px}
+  .ld-note h3{margin:0 0 4px;font-size:calc(1.06rem*var(--ld-fs))}
+  .ld-note p{margin:0;font-size:calc(1.04rem*var(--ld-fs));line-height:1.85;color:#38322b}
+  .ld-box{margin:26px 0 0;padding:20px;border-radius:14px;background:var(--ld-card);border:1px solid var(--ld-line);font-size:calc(1.05rem*var(--ld-fs));line-height:1.85}
+  .ld-box h2{margin:0 0 8px;font-size:1.2rem}
+  .ld-focus{border-left:4px solid var(--ld-accent)}
+  .ld-focus ol{margin:0;padding-left:1.3em}
+  .ld-focus h2+ol+h2{margin-top:16px}
+  .ld-quiz{line-height:1.75}
+  .ld-quiz .qz-sub{margin:0 0 14px;color:var(--ld-muted);font-size:.9em}
+  .qz{border:0;margin:0 0 22px;padding:0;min-width:0}
+  .qz legend{font-weight:700;margin-bottom:8px;padding:0}
+  .qz-opts{display:grid;gap:8px}
+  .qz-opts button{display:block;width:100%;text-align:left;min-height:48px;padding:10px 14px;border-radius:10px;border:1px solid var(--ld-line);background:#fff;color:var(--ld-ink);font:inherit;line-height:1.6;cursor:pointer}
+  .qz-opts button[disabled]{cursor:default}
+  .qz-opts button.ok{border-color:var(--ld-leaf);background:#e9f2ec}
+  .qz-opts button.ng{border-color:#b5523b;background:#f8e9e5}
+  .qz-opts button.ok::before{content:'✓ ';color:var(--ld-leaf);font-weight:700}
+  .qz-opts button.ng::before{content:'✗ ';color:#b5523b;font-weight:700}
+  .qz-why{margin:10px 0 0;padding:10px 14px;border-radius:10px;background:var(--ld-wash);font-size:.95em}
+  .qz-reset{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--ld-line);background:#fff;font:inherit;cursor:pointer}
+  .ld-daynav{display:flex;justify-content:space-between;gap:10px;margin-top:18px}
+  .ld-daynav a{flex:1;min-height:52px;display:flex;flex-direction:column;justify-content:center;padding:8px 14px;border-radius:12px;border:1px solid var(--ld-line);background:#fff;color:var(--ld-ink);text-decoration:none;line-height:1.4}
+  .ld-daynav a small{color:var(--ld-muted)}
+  .ld-daynav a.nx{text-align:right}
+  .ld-license{margin-top:22px;font-size:.9rem;color:var(--ld-muted);line-height:1.7}
+  .ld-row,#ldFocus,#ldQuiz{scroll-margin-top:130px}
+  .ld-pill{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));width:max-content;max-width:calc(100% - 32px);transform:translateX(-50%);z-index:40;
+    min-height:48px;padding:10px 20px;border:0;border-radius:999px;background:var(--ld-leaf);color:#fff;font:inherit;font-weight:700;font-size:1rem;line-height:1.4;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.22);cursor:pointer}
+  .ld-pill small{display:block;font-weight:400;font-size:.82em;opacity:.9}
+  .ld-juan{margin:26px 0 10px;font-size:1.1rem;color:var(--ld-accent)}
+  .ld-juan:first-child{margin-top:6px}
+  .ld-days{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .ld-days a{display:grid;gap:3px;padding:14px 18px;border-radius:14px;background:var(--ld-card);border:1px solid var(--ld-line);color:var(--ld-ink);text-decoration:none;font-size:calc(1.05rem*var(--ld-fs))}
+  .ld-days .d{color:var(--ld-accent);font-weight:700;font-size:.9em}
+  .ld-days .t{font-weight:700;font-size:1.1em;line-height:1.45}
+  .ld-days .r{color:var(--ld-muted);font-size:.85em}
+  .ld-days a.cur{border-color:var(--ld-leaf);box-shadow:0 0 0 2px rgba(79,116,96,.25)}
+  .ld-resume{display:inline-flex;align-items:center;min-height:48px;margin-top:16px;padding:0 20px;border-radius:999px;background:var(--ld-leaf);color:#fff;text-decoration:none;font-weight:700}
+  .ld-resume[hidden]{display:none}
+  .ag-sutta{margin:30px 0 14px;padding:18px 20px;border-radius:14px;background:linear-gradient(160deg,rgba(79,116,96,.10),rgba(154,106,30,.06));border:1px solid var(--ld-line)}
+  .ag-sutta:first-child{margin-top:4px}
+  .ag-no{margin:0;color:var(--ld-leaf);font-weight:700;font-size:.95rem;letter-spacing:.03em}
+  .ag-sutta h2{margin:4px 0 8px;font-size:calc(1.35rem*var(--ld-fs));color:var(--ld-ink)}
+  .ag-gist{margin:0;font-size:calc(1.1rem*var(--ld-fs));line-height:1.85}
+  .ag-gist b{color:var(--ld-accent)}
+  .ag-par{margin:8px 0 0;font-size:.92rem;color:var(--ld-muted);line-height:1.7}
+  .ag-par a{color:var(--ld-leaf)}
+  .ag-end{margin:-8px 0 22px;text-align:right;color:var(--ld-muted);font-size:.9rem}
+  .jt-care{margin:10px 0 0;padding:10px 14px;border-left:4px solid var(--ld-accent);background:rgba(154,106,30,.07);border-radius:8px;font-size:.95rem;line-height:1.75}
+  .jt-care b{color:var(--ld-accent)}
+  .ag-hb{margin:8px 0 0;font-size:.92rem;color:var(--ld-muted);line-height:1.7}
+  @media(min-width:900px){
+    .ld-pair{grid-template-columns:1fr 1fr}
+    .ld-src{border-right:1px solid var(--ld-line)}
+    .ld-src,.ld-plain{padding:22px 24px}
+    .ld-notes{padding:4px 24px 14px}
+    .ld-hero{padding:40px 0 30px}
+  }
+  </style>
+</head>
+<body>
+  <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><img class="brand-logo" src="/assets/img/ruyi-logo.png" alt="如意精舍" width="42" height="42"><span>如意精舍<small>RU-YI MEDITATION</small></span></a><nav class="nav"><a href="/">首頁</a><a href="/bhikkhuni/">法師簡介</a><a href="/study-group/" class="active">讀書會</a><a href="/news/">法會資訊</a><a href="/videos/">影音</a><a href="/column/">專欄</a><a href="/learn/">學習園地</a></nav></div></header>
+  <section class="ld-hero"><div class="ld-wrap">
+    <div class="ld-crumb"><a href="/">首頁</a><span>›</span><a href="/study-group/">讀書會</a><span>›</span><a href="../">諸宗部每日閱讀</a></div>
+    <p class="ld-kicker">諸宗部．每日閱讀　第 1459 天</p>
+    <h1>止觀輔行（十二）：三種止觀同與不同——十二、九、十三的算法；湛然七破「三觀配無漏」之說；四教是慧文以來所傳</h1>
+    <p class="ld-meta">《止觀輔行傳弘決》．卷一．原文約 1,615 字</p>
+    <p class="ld-lead">這段是算帳：漸次中有幾種不同、不定中有幾種、合起來是十二、九、還是十三？湛然先解釋再治本，再用第二本對照，最後連破七點，批評別人把「無漏總中三」解成空假中三觀的說法。數字看似瑣碎，卻說明兩件要緊事：第一，三種止觀所緣的理是同的，只有修行的相狀有別，《金剛經》說「一切賢聖皆以無為法而有差別」就是證據；第二，有人說四教是神僧傳授給智者的，湛然反駁：慧文依《大智度論》、慧思立四十二字，都已用了幾教的分判，智者只是把它說得更清楚。遇到數字算不順的地方，可先抓住結論。</p>
+  </div></section>
+  <div class="ld-tools"><div class="ld-wrap"><a href="../">← 目錄</a><div class="ld-fsbtns"><button type="button" id="fsDown" aria-label="字縮小">A－</button><button type="button" id="fsUp" aria-label="字放大">A＋</button></div></div></div>
+  <main class="ld-main"><div class="ld-wrap">
+    <section class="ag-sutta" id="T1912-02">
+      <p class="ag-no">《止觀輔行傳弘決》卷一〈釋緣起（止觀明靜）〉．分 17 天讀，今天第 11 份</p>
+      <h2>止觀輔行傳弘決（十一）</h2>
+      <p class="ag-gist"><b>本份</b>　疑問與答：同與不同；十二、九、十三的數法；以無為法而有差別；七破異說；四教的來源。</p>
+    </section>
+    <article class="ld-row" id="p1">
+      <div class="ld-pair">
+        <div class="ld-src"><div class="ld-label"><span>原文</span><span class="ln">〔0150c18〕</span></div><p>「疑者云」去，料簡前文。初疑問中言「教境」等者，同是大乘教、同緣實相境、同名為止觀，此三既同，何故三種行相頓是差別？次從「然」下，答。先總答。云「同不同」等者，行相各別，何妨三同？雖曰三同，何妨行別？「漸次中」去，別答中應名漸次，與不定相對於圓頓以辨同異。今文但釋漸次行相，漸後結云故言不定者，以不定法無階位故，故寄漸後而結不定。漸中即有十二不同，如前分別。兩教二乘是無漏四，而今乃云無漏總中三者，何耶？別而言之，離為四人。若總名無漏，則合却三人但存一位。今舉總合開、一中兼三，故名無漏總中三也。若沒本位離開為四，并善惡各三及以禪定慈悲各一，故成十二。若准無漏離為四別，慈悲亦應有三不同，文無者略。言「從多」者，以漸不定十二不同，行相多故，名漸不定。約理則非多非少，約相則頓少二多。漸中實相及以圓頓，其相是同，不須別說。故但結二不同於圓，而用釋向同不同等。次從「此章同大乘」去，重問者，向雖明漸不定不同，復重更問三番差別，故更將同問三差別，故結難云何名辨差。又初問者，許有三異，將同問異，故結文云相頓爾異。後問意者，由前答異，將異問同，是故結云何故名為辨差。二問雖並三同居先，文意實以二義互舉，是故二答並云同與不同等也。又由前答中但出漸相以對於頓，不定行相寄漸明之，今欲具辨三種相別，故更還以三同問起，故下答中具出二相。言此章者，此中舊名辨差章故。既曰三同，何故此章辨三差別？章名雖廢，問亦何傷。「然」下，重答。同義如前。「九不同」者，於前十二，合三無漏依總為一，故但有九。并不定四，故有十三。將此漸次及以不定對頓，即成三差別也。理而言之，漸不定中所緣實相與頓理同，為答來問，故對二說俱名不同，故云從多。次「一切」下，證同不同。以無為法證不同而同，而有差別證同而不同。良由諸聖證無為法，用此無為而能分別，故云差別。如諸羅漢得小無為尚分別小，故諸菩薩得大無為能分別大，所以分別是無為用，故云「以無為法」。</p></div>
+        <div class="ld-plain"><div class="ld-label"><span>白話</span><span>§1</span></div><h2>三同為何三別</h2><p>「疑者云」以下，料簡前文。最初疑問中說「教境」等，同是大乘教、同緣實相境、同名為止觀，這三項既然相同，為什麼三種行相頓然差別？
+其次從「然」以下，是答。先總答。說「同不同」等，是行相各別，何妨三種相同？雖說三種相同，何妨行相有別？「漸次中」以下，別答中應名漸次，與不定相對，並對圓頓來辨別同異。現在文中只解釋漸次的行相，漸次之後結說「故言不定」，因為不定法沒有階位的緣故，所以寄在漸次之後結不定。漸次中就有十二種不同，如前面分別。兩教的二乘是無漏的四種，而現在說「無漏總中三」，為什麼？分別來說，離為四種人；如果總名無漏，就合去三種人，只存一位。現在舉總合開，一中兼三，所以名「無漏總中三」。如果去掉本位，分開為四，連同善惡各三，以及禪定、慈悲各一，所以成為十二。如果依無漏分為四別，慈悲也應該有三種不同，文中沒有就是簡略。
+說「從多」，是因為漸次、不定有十二種不同，行相多的緣故，名漸、不定。約理就非多非少，約相就頓少而漸、不定多。漸次中的實相以及圓頓，它的相是同，不必另外說。所以只結兩種不同於圓，而用來解釋前面的「同不同」等。
+其次從「此章同大乘」以下，重問：前面雖然說明漸次、不定不同，再重問三番差別，所以更拿相同來問三種差別，所以結難說「何名辨差」。又最初問的人，承認有三種不同，拿相同來問不同，所以結文說「相頓爾異」；後來問的意思，由前面的答不同，拿不同來問相同，所以結說「何故名為辨差」。兩問雖然都以三種相同居先，文意實際上以兩種義互相舉出，所以兩答都說「同與不同」等。又因前面答中只說出漸次的相對望頓，不定行相寄在漸次說明，現在想具足辨別三種相的差別，所以再以三種相同來問起，所以下面答中具足說出兩種相。說「此章」，因為這裡舊名「辨差章」的緣故。既然說三種相同，為什麼這章辨三種差別？章名雖然廢去，問也沒有妨害。
+「然」以下，再答。相同的義理如前。「九不同」：在前面十二種中，合三種無漏依總為一，所以只有九。連同不定的四種，所以有十三。拿這漸次以及不定對望頓，就成三種差別。就理來說，漸次與不定中所緣的實相與頓理相同，為了回答來問，所以對兩種說法都名不同，所以說「從多」。
+其次「一切」以下，證明同與不同。以無為法證明不同而同，而有差別證明同而不同。由於諸聖證無為法，用這無為而能分別，所以說差別。像諸羅漢得小乘的無為，尚且分別小法，所以諸菩薩得大乘的無為，能分別大法，所以分別是無為的作用，所以說「以無為法」。</p></div>
+      </div><details class="ld-notes" open><summary>註解（1）</summary><div class="ld-note"><h3>以無為法而有差別</h3><p>《金剛經》「一切賢聖皆以無為法而有差別」。英文 All worthies and sages are distinguished by the unconditioned dharma。</p></div></details>
+    </article>
+    <article class="ld-row" id="p2">
+      <div class="ld-pair">
+        <div class="ld-src"><div class="ld-label"><span>原文</span><span class="ln">〔0151b02〕</span></div><p>依第二本，答云漸次中十二不同，不定中有四不同，總有十三不同。若無第三重修本文，第二本文何由可解？十二與四乃有十六，而云十三。標乃從開、會數從合，應知十二約開無漏，十三約合無漏對不定說。問：無漏開四，慈悲不開？答：開亦不違。玄漸觀中列四慈悲，開合隨便不可一准。有人云：無漏總中三者，即三觀也。無漏空也，總假中中。自濫參聽眾有逾一紀，實未曾聞有斯異釋。中即實相，實相是同，如何數為不同之限？一不可也。一宗教門，文無說假以為總者，二不可也。漸次九中已有無漏，慈悲與假其義又同，不應重數以三足九，三不可也。借使以三足善惡六，但應成九，今云十二，四不可也。縱兼實相但成一十，今云十二，五不可也。又第二本文無無漏總中之言亦云十二，今以此三配於三觀，復含漸次亦但十二，六不可也。或云：諸番達即是觀、止即是止者，三途何故但止無觀？常住何故但觀無止？借使以此為止觀者，中間四番四止四觀，初後二番一止一觀，則但有十。若開善惡各立止觀，則九不同十八止觀；若數常住復為現文，文云漸九，七不可也。復應思擇漸初雖復知圓，不同但中及十行中時長行遠。略知此二已異別教，故知此三知圓理同而行相小別。當知南岳唯授天台圓頓之理，約行須以漸不定助。問：南岳大師知四教不？答：南岳委知而不細判。何者：如智者釋位而引南岳用《大品》文四十二字以為圓位，歡喜等地以為別位，乾慧等地以為通位。又南岳自釋四十二字門兼申《大品經》文，亦作三教義釋。既知三教《大品》文中處處以衍對藏為小，故知南岳亦知四教。又此四教非始南岳，慧文禪師既依《大論》，《大論》釋經經明三教，當知此教傳來久矣，至天台來分別始盛。有云：四教神僧授與。此語無憑，神僧但云：「自今已去，自行化他，吾常影響。」三昧既天機秀發，四教何待神僧？承躡有由，深符聖旨，是故三觀總攝四教。又此三止觀名字雖似八教中三，其相永別。彼八教中指《華嚴》為頓，鹿苑去為漸，不定寄在前四味中。下料簡中但是借名，以將祕密對三為難，非正意也。</p></div>
+        <div class="ld-plain"><div class="ld-label"><span>白話</span><span>§2</span></div><h2>破異說；四教的傳承</h2><p>依第二本，答說：漸次中有十二不同，不定中有四不同，總共有十三不同。如果沒有第三本重修，第二本的文字怎能理解？十二加四有十六，卻說十三。標示時依「開」，計數時依「合」，應當知道十二是約開無漏，十三是約合無漏、對不定來說。問：無漏開為四，慈悲不開嗎？答：開也不違背。《玄義》的漸觀中列四種慈悲，開合隨方便，不可一概而論。
+有人說：「無漏總中三」就是三觀：無漏是空，總是假，中是中道。我自從濫竽參與聽眾，已經超過十二年，實在沒有聽過有這種異說。
+中道就是實相，實相是相同的，怎麼數作不同的範圍？這是第一不可。一宗的教門，文中沒有說假就是「總」，這是第二不可。漸次的九種中已有無漏，慈悲與假的義理又相同，不應重複計數，以三足九，這是第三不可。假使以三加善惡六種，只應成九，現在說十二，這是第四不可。縱然兼實相，只成十種，現在說十二，這是第五不可。又第二本文沒有「無漏總中」的話，也說十二，現在拿這三種配三觀，又含漸次也只有十二，這是第六不可。
+或者說：諸番通達就是觀，止就是止。那麼三惡道為什麼只有止沒有觀？常住為什麼只有觀沒有止？假使以這作為止觀，中間四番有四止四觀，前後兩番有一止一觀，就只有十種。如果開善惡各立止觀，九種不同就有十八止觀；如果數常住又為現文，文中說「漸九」，這是第七不可。
+再應思惟：漸次最初雖然也知圓，不同於但中，以及十行中長時間遠行。略知這兩點已經異於別教，所以知道這三種是知圓理相同而行相稍有差別。應當知道南岳只傳授天台圓頓的理，約修行須以漸次與不定輔助。
+問：南岳大師知道四教嗎？答：南岳詳細知道而不細判。為什麼？像智者解釋位次，引南岳用《大品般若經》文中四十二字作為圓位，歡喜等地作為別位，乾慧等地作為通位。又南岳自己解釋四十二字門，兼申《大品經》文，也作三教義來解釋。既然知道三教，《大品》文中處處以衍門對三藏為小，所以知道南岳也知四教。又這四教不是始於南岳，慧文禪師既然依《大智度論》，《大論》解釋經明三教，應當知道這教傳來已久，到天台來分別才盛。有人說：四教是神僧傳授的。這話沒有依據，神僧只說：「從今以後，你自行化他，我常如影如響隨護。」智者的三昧既然天機秀發，四教何必等待神僧？繼承有來由，深深符合聖旨，所以三觀總攝四教。
+又這三種止觀名字雖像八教中的三種，相貌永遠有別。那八教中指《華嚴》為頓，鹿苑以下為漸，不定寄在前四味中。下面料簡中只是借名，拿祕密對三種來作難，不是正意。</p></div>
+      </div><details class="ld-notes" open><summary>註解（3）</summary><div class="ld-note"><h3>四十二字</h3><p>《大品般若經》四十二字門，慧思用來配圓教四十二位。</p></div><div class="ld-note"><h3>八教</h3><p>化儀四教（頓、漸、祕密、不定）與化法四教（藏、通、別、圓）。三種止觀與化儀的「頓漸不定」名字相同，意思不同。</p></div><div class="ld-note"><h3>神僧</h3><p>相傳智者在天台見一老僧，授以法門，湛然不取四教由神僧所授之說。</p></div></details>
+    </article>
+    <section class="ld-box ld-focus" id="ldFocus"><h2>今日重點</h2><ol><li>雖曰三同，何妨行別</li><li>約理則非多非少，約相則頓少二多</li><li>以無為法證不同而同，而有差別證同而不同</li><li>南岳唯授天台圓頓之理，約行須以漸不定助</li><li>是故三觀總攝四教</li></ol>
+      <h2>明天預告</h2><p>明天：圓頓止觀——「一色一香無非中道」；無情有佛性的十個理由；圓信如渡河。</p></section>
+    <section class="ld-box ld-quiz" id="ldQuiz"><h2>今日自我檢測</h2>
+      <p class="qz-sub">點選答案就會顯示對錯與說明。只是幫自己檢查讀懂了沒有，不記分、不送出。</p><fieldset class="qz" data-ans="1"><legend>1．三種止觀有哪「三同」？</legend><div class="qz-opts"><button type="button">A．同一老師、同一時、同一處</button><button type="button">B．同大乘教、同緣實相、同名止觀</button><button type="button">C．同修戒、定、慧</button><button type="button">D．同教、同位、同果</button></div><p class="qz-why" hidden><b>答案：B</b>　經文說：「同是大乘教、同緣實相境、同名為止觀」〔《止觀輔行傳弘決》卷一〈釋緣起（止觀明靜）〉　0150c18〕</p></fieldset><fieldset class="qz" data-ans="2"><legend>2．湛然說約「理」與約「相」，三種止觀如何？</legend><div class="qz-opts"><button type="button">A．約理頓多，約相漸少</button><button type="button">B．約理三種各異，約相完全相同</button><button type="button">C．約理非多非少，約相頓少二多</button><button type="button">D．約理約相都不可知</button></div><p class="qz-why" hidden><b>答案：C</b>　經文說：「約理則非多非少，約相則頓少二多」〔《止觀輔行傳弘決》卷一〈釋緣起（止觀明靜）〉　0150c18〕</p></fieldset><fieldset class="qz" data-ans="3"><legend>3．湛然如何看待「四教是神僧授與」的說法？</legend><div class="qz-opts"><button type="button">A．是龍樹所傳</button><button type="button">B．確實如此</button><button type="button">C．是南岳親見</button><button type="button">D．沒有依據</button></div><p class="qz-why" hidden><b>答案：D</b>　經文說：「此語無憑」〔《止觀輔行傳弘決》卷一〈釋緣起（止觀明靜）〉　0151b02〕</p></fieldset><fieldset class="qz" data-ans="0"><legend>4．八教中的「頓」指哪部經？</legend><div class="qz-opts"><button type="button">A．《華嚴經》</button><button type="button">B．《阿含經》</button><button type="button">C．《大般涅槃經》</button><button type="button">D．《法華經》</button></div><p class="qz-why" hidden><b>答案：A</b>　經文說：「彼八教中指《華嚴》為頓」〔《止觀輔行傳弘決》卷一〈釋緣起（止觀明靜）〉　0151b02〕</p></fieldset><fieldset class="qz" data-ans="1"><legend>5．南岳用什麼作為圓教的位次？</legend><div class="qz-opts"><button type="button">A．乾慧等地</button><button type="button">B．四十二字</button><button type="button">C．歡喜等地</button><button type="button">D．五停心</button></div><p class="qz-why" hidden><b>答案：B</b>　經文說：「用《大品》文四十二字以為圓位」〔《止觀輔行傳弘決》卷一〈釋緣起（止觀明靜）〉　0151b02〕</p></fieldset>
+      <p><button type="button" class="qz-reset">重新作答</button></p></section>
+    <nav class="ld-daynav" aria-label="前後天"><a class="pv" href="../day1458/"><small>← 前一天</small>第 1458 天　止觀輔行（十一）：漸如梯隥、不定如金剛寶、圓頓如通者騰空；漸次五番十三義；不定的互為前後</a><a class="nx" href="../day1460/"><small>後一天 →</small>第 1460 天　止觀輔行（十三）：圓頓止觀——一色一香無非中道；無情有佛性的十義；圓信：信三道即三德</a></nav>
+    <p class="ld-license">原文：唐毘陵沙門湛然述，唐毗陵沙門湛然述《止觀輔行傳弘決》（T46n1912），依 CBETA 電子佛典一字不改（CBETA 採用的校正讀法與新式標點），〔　〕內為大正藏行號。CBETA 以 CC BY-NC-SA 4.0 授權非營利使用。白話、大意與註解為讀書會研讀用的自撰整理，以原文為準。本頁同樣以 CC BY-NC-SA 4.0 分享。</p>
+  </div></main>
+  <script>
+  (function(){
+    var root=document.documentElement,FK='zz-fs',v=1;
+    try{v=parseFloat(localStorage.getItem(FK))||1}catch(e){}
+    function set(x){v=Math.min(1.5,Math.max(.85,Math.round(x*100)/100));root.style.setProperty('--ld-fs',v);try{localStorage.setItem(FK,v)}catch(e){}}
+    set(v);
+    var tb=document.querySelector('.topbar'),tl=document.querySelector('.ld-tools');
+    function pin(){if(tb&&tl&&getComputedStyle(tb).position!=='static')tl.style.top=tb.getBoundingClientRect().height+'px'}
+    pin();window.addEventListener('resize',pin);
+    document.getElementById('fsDown').onclick=function(){set(v-.1)};
+    document.getElementById('fsUp').onclick=function(){set(v+.1)};
+    function off(){return (tl?(parseFloat(tl.style.top)||0)+tl.offsetHeight:0)+12}
+    var m=location.pathname.match(/day(\d+)\/?$/),last=null;
+    try{if(m)localStorage.setItem('zz-last',m[1]);last=localStorage.getItem('zz-last')}catch(e){}
+    var go=document.getElementById('ldResume');
+    if(go&&last&&!m){var a=document.querySelector('a[href="day'+last+'/"]');
+      if(a){var ps=null;try{ps=localStorage.getItem('zz-pos-'+last)}catch(e){}
+        var sec=ps&&/^p\d+$/.test(ps)&&ps!=='p1';
+        go.href='day'+last+'/'+(ps&&ps!=='p1'?'#'+ps:'');
+        go.querySelector('b').textContent='第 '+(+last)+' 天'+(sec?' §'+ps.slice(1):(ps==='ldQuiz'?' 自我檢測':(ps==='ldFocus'?' 今日重點':'')));
+        go.hidden=false;a.classList.add('cur')}}
+    if(m){var PK='zz-pos-'+m[1],rows=[].slice.call(document.querySelectorAll('.ld-row,#ldFocus,#ldQuiz')),tm=null,pill=null,y0=0;
+      function cur(){var y=off()+60,c=null;for(var i=0;i<rows.length;i++){if(rows[i].getBoundingClientRect().top<=y)c=rows[i];else break}return c}
+      window.addEventListener('scroll',function(){clearTimeout(tm);tm=setTimeout(function(){var c=cur();try{if(c)localStorage.setItem(PK,c.id)}catch(e){}},500);
+        if(pill&&Math.abs(scrollY-y0)>400){pill.remove();pill=null}},{passive:true});
+      var sv=null;try{sv=localStorage.getItem(PK)}catch(e){}
+      var el=sv&&document.getElementById(sv);
+      if(location.hash){var h=document.getElementById(location.hash.slice(1));
+        if(h)setTimeout(function(){window.scrollTo({top:h.getBoundingClientRect().top+scrollY-off(),behavior:'instant'})},0)}
+      else if(el&&sv!=='p1'){pill=document.createElement('button');pill.type='button';pill.className='ld-pill';
+        var ln=el.querySelector('.ln');
+        pill.innerHTML=(sv==='ldQuiz'?'上次讀到：自我檢測':(sv==='ldFocus'?'上次讀到：今日重點':'上次讀到 §'+sv.slice(1)+(ln?'　'+ln.textContent:'')))+'　→<small>點這裡接著讀</small>';
+        pill.onclick=function(){window.scrollTo({top:el.getBoundingClientRect().top+scrollY-off(),behavior:'instant'});pill.remove();pill=null};
+        document.body.appendChild(pill);y0=scrollY}}
+    var qz=document.getElementById('ldQuiz');
+    if(qz){var qs=qz.querySelectorAll('.qz');
+      qs.forEach(function(f){var ans=+f.dataset.ans,bs=f.querySelectorAll('button');
+        bs.forEach(function(b,i){b.onclick=function(){bs.forEach(function(x){x.disabled=true});
+          bs[ans].classList.add('ok');if(i!==ans)b.classList.add('ng');f.querySelector('.qz-why').hidden=false}})});
+      qz.querySelector('.qz-reset').onclick=function(){qs.forEach(function(f){f.querySelectorAll('button').forEach(function(b){b.disabled=false;b.classList.remove('ok','ng')});
+        f.querySelector('.qz-why').hidden=true});window.scrollTo({top:qz.getBoundingClientRect().top+scrollY-off(),behavior:'instant'})}}
+  })();
+  </script>
+  <script src="/assets/js/site.js"></script>
+</body>
+</html>
