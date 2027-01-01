@@ -100,6 +100,16 @@ def lesson_page(lessons, lesson, no, original):
             excerpt = "".join(f"<p>{escape(part)}</p>" for part in original.splitlines()[start:end])
             translation = "".join(f"<p>{escape(part)}</p>" for part in lesson["plain"][start:end])
             notes = "".join(f"<p>{escape(part)}</p>" for part in topic["guide"])
+            if "time_examples" in topic:
+                rows = "".join(
+                    f'<tr><th scope="row">{escape(period)}</th><td>{escape(example)}</td></tr>'
+                    for period, example in topic["time_examples"]
+                )
+                notes = (
+                    '<table class="reading-table"><caption>原文的三世對照</caption>'
+                    '<thead><tr><th scope="col">時間</th><th scope="col">譬喻</th></tr></thead>'
+                    f'<tbody>{rows}</tbody></table>{notes}'
+                )
             jumps += f'<a href="#{anchor}">{heading}</a>'
             lesson_sections += f"""
     <section class="panel" id="{anchor}">

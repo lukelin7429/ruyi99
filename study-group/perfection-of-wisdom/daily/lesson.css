@@ -32,6 +32,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid #4b6079; outline-offs
   border-radius: .65rem;
   font-size: 1rem;
 }
+.reading-table { width: 100%; border-collapse: collapse; margin-block: .7rem 1rem; }
+.reading-table caption { text-align: left; font-weight: bold; padding-bottom: .3rem; }
+.reading-table th, .reading-table td { border: 1px solid var(--border); padding: .35em .55em; text-align: left; }
 main { padding-block: 1.8rem; }
 footer { border-top: 1px solid var(--border); padding-block: 1rem 2rem; }
 h1, h2, h3 { line-height: 1.35; }
