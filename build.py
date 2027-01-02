@@ -349,6 +349,7 @@ HANDMADE_PAGES=[
     "/news/shuwen/",
     "/news/ulambana-2026/",
     "/news/buddhist-wedding-2026/",
+    "/news/wuliangshou-sharing-2027/",
 ]
 
 out2path={}
